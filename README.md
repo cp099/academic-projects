@@ -27,7 +27,7 @@ academic-projects/
 
 | # | Project | Stack | Status |
 | :- | :------ | :---- | :----- |
-| 1 | [Semiconductor Materials & Specialty Electronic Chemicals in India](./semiconductor-materials-india-deep-dive/) | Excel · Python (`pandas`, `matplotlib`) · Word | In Progress |
+| 1 | [Semiconductor Materials & Specialty Electronic Chemicals in India](./semiconductor-materials-india-deep-dive/) | Excel · Python (`pandas`, `matplotlib`) · PDF | Completed |
 
 > See [PROJECT_TRACKER.md](./PROJECT_TRACKER.md) for detailed scope, skills learned, and audit verdicts.
 
