@@ -15,6 +15,7 @@ academic-projects/
 ├── AGENTS.md                  # Mentor-first engineering & quality standards
 ├── BASELINE_PROMPT.md         # Standardized kickoff template
 ├── INDUSTRY_AUDIT.md          # Strict read-only industry audit rubric
+├── REPORT_DESIGN_SYSTEM.md    # Unified report typography, layout & chart color SOP
 └── <project-slug>/            # One self-contained folder per project
     ├── README.md              # Problem → Architecture → Setup → Results
     ├── LEARNING_LOG.md        # Concepts, decisions & lessons learned
@@ -28,6 +29,7 @@ academic-projects/
 | # | Project | Stack | Status |
 | :- | :------ | :---- | :----- |
 | 1 | [Semiconductor Materials & Specialty Electronic Chemicals in India](./semiconductor-materials-india-deep-dive/) | Excel · Python (`pandas`, `matplotlib`) · PDF | Completed |
+| 2 | [Equity Research Initiation Report — HCL Technologies Ltd](./equity-research-initiation-report/) | Excel · Python (`pandas`, `matplotlib`, `openpyxl`, `pytest`) · PDF | Completed |
 
 > See [PROJECT_TRACKER.md](./PROJECT_TRACKER.md) for detailed scope, skills learned, and audit verdicts.
 

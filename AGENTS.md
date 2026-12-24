@@ -55,6 +55,7 @@ Every `<project-slug>/` must be **clean, reproducible, and LinkedIn-ready**:
 | `PROJECT_TRACKER.md` | Mandatory project log + user skill profile (read on start, update on start/end). |
 | `BASELINE_PROMPT.md` | Copy-paste starter prompt template for launching new projects. |
 | `INDUSTRY_AUDIT.md` | Strict read-only industry rubric + Fix-and-Teach prompt generator. |
+| `REPORT_DESIGN_SYSTEM.md` | Unified institutional report & chart design SOP (`Helvetica Neue` + `Georgia`, A4 2-col layout, `#1D4E89` / `#00A6A6` palette). |
 | `README.md` | Portfolio monorepo overview (`cp099/academic-projects`). |
 | `.gitignore` | Root ignore rules (secrets, `.venv/`, `node_modules/`, Office lock files, OS junk). |
 

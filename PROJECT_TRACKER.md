@@ -10,14 +10,15 @@
 | # | Project Name | Folder | Status | Stack | Core Skills Learned | LinkedIn |
 | :- | :----------- | :----- | :----- | :---- | :------------------ | :------- |
 | 1 | Industry Deep Dive: Semiconductor Materials & Specialty Electronic Chemicals in India | `semiconductor-materials-india-deep-dive/` | Completed | Excel + Python (`pandas`, `matplotlib`) + PDF | Value-chain mapping, ISM policy/capex analysis, CAGR modeling, Python charting, executive reporting | Ready to Post |
+| 2 | Equity Research Initiation Report (HCL Technologies) | `equity-research-initiation-report/` | Completed | Excel + Python (`pandas`, `matplotlib`, `openpyxl`, `pytest`) + PDF | 3-statement modeling, DCF & comps valuation, thesis building, `pytest` financial validation, institutional report writing | Ready to Post |
 
 ## Cumulative Skill Profile
 
 *(Read before teaching so you calibrate to the user's actual level. Update on project completion.)*
 
-- **Languages / Frameworks:** Python (`pandas`, `matplotlib`, `openpyxl`)
-- **Mastered Concepts:** Git & GitHub (repos, commits, pushing, monorepo workflow), front-end vs. back-end semiconductor value chain, qualification moat analysis, cross-currency unit hygiene (`₹8,400 Cr = $1 Bn`), 5-year CAGR modeling, reproducible Excel-to-Python charting
-- **Next Skills to Build:** Automated data-validation tests (`pytest`), dependency hygiene (removing unused packages), running strict `INDUSTRY_AUDIT.md` before final publish
+- **Languages / Frameworks:** Python (`pandas`, `matplotlib`, `openpyxl`, `pytest`)
+- **Mastered Concepts:** Git & GitHub (repos, commits, pushing, monorepo workflow), front-end vs. back-end semiconductor value chain, qualification moat analysis, cross-currency unit hygiene (`₹8,400 Cr = $1 Bn`), 5-year CAGR modeling, reproducible Excel-to-Python charting, consolidated 3-statement modeling (Wall Street color coding), common-size margin analysis, 5-year FCFF DCF & Gordon Growth Terminal Value, ex-subject peer comps median, automated Excel data-validation tests (`pytest` 8/8)
+- **Next Skills to Build:** Aligning all future charts strictly to `REPORT_DESIGN_SYSTEM.md` palette (`#1D4E89` / `#00A6A6`), adding `MODEL_PATH.exists()` input guards, keeping PDF tables unsplit on single pages
 
 ## Detailed Project Entries
 
@@ -42,3 +43,22 @@
   - Project initialized and completed under `semiconductor-materials-india-deep-dive/`; fixed INR-to-USD factor-of-10 unit error (`=E2/84000` → `=E2/8400`), fixed Chart 2 column/axis/legend issues, verified all Excel numbers against PDF report (`$19.56B`, `78.43%` Gujarat share, CAGRs `7.96%` / `16.12%` / `18.47%`).
 - **Audit Result:** Quick review PASS with 2 minor hygiene notes (unused `seaborn` in `requirements.txt`; no automated `pytest` checks yet) — 2026-12-24
 ```
+
+### Equity Research Initiation Report
+- **Folder:** `equity-research-initiation-report/`
+- **Status:** Completed
+- **Started:** 2026-12-24 | **Completed:** 2026-12-24
+- **LinkedIn:** Ready to Post
+- **Tech Stack:** Excel (`.xlsx` 3-statement & valuation model) + Python (`pandas`, `matplotlib`, `openpyxl`, `pytest`) + PDF/Markdown report
+- **Brief Details:** Personal portfolio project building an institutional-style Equity Research Initiation Report from scratch on **HCL Technologies Ltd (`NSE: HCLTECH`, India, INR `₹ Cr`)** — covering business model, industry positioning, financial analysis, valuation (DCF & comps), investment thesis, catalysts, and key risks. *(No personal holdings/account data included.)*
+- **Description:** End-to-end initiation-of-coverage dossier modeled after sell-side equity research reports: executive summary with rating/target price, company & business-model breakdown, competitive moat & industry context, historical financial statement analysis, forward projections, DCF and trading-comps valuation with sensitivity analysis, and risk/catalyst framework — backed by clean reproducible charts, automated validation tests, and portfolio-ready documentation.
+- **Target Skills:**
+  - Reading & normalizing financial statements (Income Statement, Balance Sheet, Cash Flow Statement)
+  - Ratio analysis & unit-economics decomposition (margins, ROE/ROIC, leverage, working capital)
+  - Discounted Cash Flow (DCF) & Relative Valuation (trading comps / multiples) + sensitivity tables
+  - Investment thesis, catalysts, bull/base/bear scenarios & risk framing
+  - Automated financial-data validation tests (`pytest`) & clean dependency hygiene
+  - Institutional equity-research report writing & portfolio storytelling
+- **Decisions & Bugs Solved:**
+  - Project initialized under `equity-research-initiation-report/`; selected **HCL Technologies (`NSE: HCLTECH`)** over banks (`ICICIBANK`, `FEDERALBNK`) because IT services supports a textbook 3-statement + FCFF DCF + clean peer comps (`TCS`, `INFY`, `WIPRO`, `TECHM`).
+- **Audit Result:** PASS (8/8 `pytest` passing; DCF/IS/BS/CF/Comps independently verified; PDF `Disclosure` & scenario headers fixed; `LEARNING_LOG.md` updated to `19.9×` / `15.1×`; Issue 1 ROE `22.0%` vs `30.0%` noted & waived by author — statement export vs. live Screener snapshot) — 2026-12-24

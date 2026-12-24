@@ -31,7 +31,7 @@ Constraints:
 | 3 | **Code Quality & Architecture** | Separation of concerns; small readable functions; clear naming; consistent style/types; no duplicated logic or unexplained magic numbers. |
 | 4 | **Testing & Verification** | Automated tests cover core logic + key edge cases; pass via one documented command. (Data/ML: reproducible seed, no leakage, baseline comparison.) |
 | 5 | **Security, Config & Hygiene** | Zero hardcoded secrets/tokens/passwords; zero hardcoded local paths; pinned deps; proper `.gitignore`; untrusted inputs validated. |
-| 6 | **Docs & LinkedIn Readiness** | `README.md` (Problem → Architecture → Stack → Setup → Usage → Results/Visuals → Learnings) understandable in 30s & runnable in <5 min; updated `LEARNING_LOG.md`; honest, hype-free LinkedIn angle. |
+| 6 | **Docs & LinkedIn Readiness** | `README.md` (Problem → Architecture → Stack → Setup → Usage → Results/Visuals → Learnings) understandable in 30s & runnable in <5 min; updated `LEARNING_LOG.md`; honest, hype-free LinkedIn angle; report & charts follow `REPORT_DESIGN_SYSTEM.md` (uniform palette/fonts, no orphan pages, no wrapped/split tables, zero typos). |
 
 ## Required Audit Report Format
 
