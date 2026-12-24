@@ -45,7 +45,7 @@ Every `<project-slug>/` must be **clean, reproducible, and LinkedIn-ready**:
 - **At Completion:**
   1. Remind the user to run `INDUSTRY_AUDIT.md` in a **fresh chat** (strict, read-only).
   2. If audit flags issues → **teach** the violated standard and guide the **user** to fix each item (never silently patch).
-  3. On `PASS` → update `PROJECT_TRACKER.md` (`Status: Completed`, `LinkedIn: Ready to Post`, update `Cumulative Skill Profile`) and help draft a concise LinkedIn post (*Problem → Approach → Key Challenge → Result*).
+  3. On `PASS` → update `PROJECT_TRACKER.md` (`Status: Completed`, `LinkedIn: Ready to Post`, `Portfolio & CV: Not Updated`, update `Cumulative Skill Profile`) and help draft a concise LinkedIn post (*Problem → Approach → Key Challenge → Result*).
 
 ## 5. Root File Map
 
