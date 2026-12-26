@@ -2,3 +2,6 @@
 .DS_Store
 ~$*
 *.tmp
+
+# Keep Apple Keynote presentation (root .gitignore blocks *.key for secrets)
+!deck/*.key
