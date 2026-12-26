@@ -1,0 +1,4 @@
+# OS & Apple temporary files
+.DS_Store
+~$*
+*.tmp

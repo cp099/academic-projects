@@ -12,7 +12,7 @@
 | :- | :----------- | :----- | :----- | :---- | :------------------ | :------- | :------------- |
 | 1 | Industry Deep Dive: Semiconductor Materials & Specialty Electronic Chemicals in India | `semiconductor-materials-india-deep-dive/` | Completed | Excel + Python (`pandas`, `matplotlib`) + PDF | Value-chain mapping, ISM policy/capex analysis, CAGR modeling, Python charting, executive reporting | Ready to Post | Not Updated |
 | 2 | Equity Research Initiation Report (HCL Technologies) | `equity-research-initiation-report/` | Completed | Excel + Python (`pandas`, `matplotlib`, `openpyxl`, `pytest`) + PDF | 3-statement modeling, DCF & comps valuation, thesis building, `pytest` financial validation, institutional report writing | Ready to Post | Not Updated |
-| 3 | Stock Pitch Deck | *TBD* | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
+| 3 | Stock Pitch Deck (HCL Technologies) | `stock-pitch-deck/` | Completed | Apple Keynote (100% native charts & layout) + PDF | Native Keynote design, slide storytelling, action titles, Football Field valuation visual, pitch framing | Ready to Post | Not Updated |
 | 4 | Comparable Company Valuation | *TBD* | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
 | 5 | Moving Average Crossover Backtester | *TBD* | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
 | 6 | Three Statement Financial Model | *TBD* | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
@@ -36,7 +36,7 @@
 *(Read before teaching so you calibrate to the user's actual level. Update on project completion.)*
 
 - **Languages / Frameworks:** Python (`pandas`, `matplotlib`, `openpyxl`, `pytest`)
-- **Mastered Concepts:** Git & GitHub (repos, commits, pushing, monorepo workflow), front-end vs. back-end semiconductor value chain, qualification moat analysis, cross-currency unit hygiene (`₹8,400 Cr = $1 Bn`), 5-year CAGR modeling, reproducible Excel-to-Python charting, consolidated 3-statement modeling (Wall Street color coding), common-size margin analysis, 5-year FCFF DCF & Gordon Growth Terminal Value, ex-subject peer comps median, automated Excel data-validation tests (`pytest` 8/8)
+- **Mastered Concepts:** Git & GitHub (repos, commits, pushing, monorepo workflow), front-end vs. back-end semiconductor value chain, qualification moat analysis, cross-currency unit hygiene (`₹8,400 Cr = $1 Bn`), 5-year CAGR modeling, reproducible Excel-to-Python charting, consolidated 3-statement modeling (Wall Street color coding), common-size margin analysis, 5-year FCFF DCF & Gordon Growth Terminal Value, ex-subject peer comps median, automated Excel data-validation tests (`pytest` 8/8), Pyramid Principle & action titles, 100% native Apple Keynote slide design & Football Field valuation bands, pre-committed rating triggers
 - **Next Skills to Build:** Aligning all future charts strictly to `REPORT_DESIGN_SYSTEM.md` palette (`#1D4E89` / `#00A6A6`), adding `MODEL_PATH.exists()` input guards, keeping PDF tables unsplit on single pages
 
 ## Detailed Project Entries
@@ -83,3 +83,23 @@
 - **Decisions & Bugs Solved:**
   - Project initialized under `equity-research-initiation-report/`; selected **HCL Technologies (`NSE: HCLTECH`)** over banks (`ICICIBANK`, `FEDERALBNK`) because IT services supports a textbook 3-statement + FCFF DCF + clean peer comps (`TCS`, `INFY`, `WIPRO`, `TECHM`).
 - **Audit Result:** PASS (8/8 `pytest` passing; DCF/IS/BS/CF/Comps independently verified; PDF `Disclosure` & scenario headers fixed; `LEARNING_LOG.md` updated to `19.9×` / `15.1×`; Issue 1 ROE `22.0%` vs `30.0%` noted & waived by author — statement export vs. live Screener snapshot) — 2026-12-24
+
+### Stock Pitch Deck (HCL Technologies)
+- **Folder:** `stock-pitch-deck/`
+- **Status:** Completed
+- **Started:** 2026-12-26 | **Completed:** 2026-12-26
+- **LinkedIn:** Ready to Post
+- **Portfolio & CV:** Not Updated
+- **Tech Stack:** Apple Keynote (`.key` — 100% native charts, tables, shapes & typography + exported `.pdf`), referencing verified numbers from `equity-research-initiation-report/model/HCLTECH_Financial_Model.xlsx`
+- **Brief Details:** Personal portfolio project turning the completed HCL Technologies Ltd (`NSE: HCLTECH`) Equity Research Initiation Report into an institutional, investment-committee-ready **Stock Pitch Deck** built **100% natively in Apple Keynote** (no Python charts; 16:9 widescreen, **HOLD** thesis).
+- **Description:** Concise 10–12 slide buy-side/sell-side stock pitch deck reusing verified numbers from `equity-research-initiation-report/model/HCLTECH_Financial_Model.xlsx` — structured with action titles, Pyramid Principle storytelling, visual data hierarchy, Bear/Base/Bull valuation framing, catalysts/risks, and an exportable PDF deck formatted to `REPORT_DESIGN_SYSTEM.md`.
+- **Target Skills:**
+  - Investment pitch storytelling (Pyramid Principle & SCQA opening)
+  - Writing **action titles** (insight-first headlines, not topic labels)
+  - Designing clean 16:9 widescreen slides in Apple Keynote (hierarchy, whitespace, alignment, contrast)
+  - Adapting report visuals & tables into scannable, presenter-ready slides
+  - Automated cross-project data-parity checks (`pytest`) & speaker notes
+- **Decisions & Bugs Solved:**
+  - Initialized under `stock-pitch-deck/`; built 11-slide **100% native Apple Keynote** pitch deck (`deck/HCLTECH_Stock_Pitch_Deck.key` + exported 11-page `deck/HCLTECH_Stock_Pitch_Deck.pdf`) strictly matching `REPORT_DESIGN_SYSTEM.md` (`#1D4E89`, `#00A6A6`, `#6C7A89`, `#EAF2F8`, `#B91C1C`) and verified Excel figures from Project 2 (`HOLD`, CMP `₹1,392`, DCF Base `₹1,112`, Range `₹879–₹1,549`, TTM P/E `19.9×` vs. peer median `15.1×`, Net Cash `₹18,210 Cr`).
+  - Replaced single-series DCF bar chart with proportional Investment Banking **Football Field** range visual; removed unused empty `charts/`, `src/`, `tests/` directories; visually verified all 11 exported PDF pages.
+- **Audit Result:** PASS (LinkedIn-Ready; 0 FAIL, 0 blocking NEEDS WORK; all 11 slides visually verified & reconciled to `HCLTECH_Financial_Model.xlsx`) — 2026-12-26
