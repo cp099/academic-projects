@@ -13,7 +13,7 @@
 | 1 | Industry Deep Dive: Semiconductor Materials & Specialty Electronic Chemicals in India | `semiconductor-materials-india-deep-dive/` | Completed | Excel + Python (`pandas`, `matplotlib`) + PDF | Value-chain mapping, ISM policy/capex analysis, CAGR modeling, Python charting, executive reporting | Ready to Post | Not Updated |
 | 2 | Equity Research Initiation Report (HCL Technologies) | `equity-research-initiation-report/` | Completed | Excel + Python (`pandas`, `matplotlib`, `openpyxl`, `pytest`) + PDF | 3-statement modeling, DCF & comps valuation, thesis building, `pytest` financial validation, institutional report writing | Ready to Post | Not Updated |
 | 3 | Stock Pitch Deck (HCL Technologies) | `stock-pitch-deck/` | Completed | Apple Keynote (100% native charts & layout) + PDF | Native Keynote design, slide storytelling, action titles, Football Field valuation visual, pitch framing | Ready to Post | Not Updated |
-| 4 | Comparable Company Valuation | *TBD* | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
+| 4 | Comparable Company Valuation (Lupin Ltd) | `comparable-company-valuation/` | Completed | Excel + Python (`openpyxl`, `matplotlib`, `pytest`) + PDF | Peer screening, EV bridge, ex-subject multiples, Football Field, Screener QA, `pytest` 8/8 | Ready to Post | Not Updated |
 | 5 | Moving Average Crossover Backtester | *TBD* | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
 | 6 | Three Statement Financial Model | *TBD* | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
 | 7 | DCF Valuation Model | *TBD* | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
@@ -36,7 +36,7 @@
 *(Read before teaching so you calibrate to the user's actual level. Update on project completion.)*
 
 - **Languages / Frameworks:** Python (`pandas`, `matplotlib`, `openpyxl`, `pytest`)
-- **Mastered Concepts:** Git & GitHub (repos, commits, pushing, monorepo workflow), front-end vs. back-end semiconductor value chain, qualification moat analysis, cross-currency unit hygiene (`₹8,400 Cr = $1 Bn`), 5-year CAGR modeling, reproducible Excel-to-Python charting, consolidated 3-statement modeling (Wall Street color coding), common-size margin analysis, 5-year FCFF DCF & Gordon Growth Terminal Value, ex-subject peer comps median, automated Excel data-validation tests (`pytest` 8/8), Pyramid Principle & action titles, 100% native Apple Keynote slide design & Football Field valuation bands, pre-committed rating triggers
+- **Mastered Concepts:** Git & GitHub (repos, commits, pushing, monorepo workflow), front-end vs. back-end semiconductor value chain, qualification moat analysis, cross-currency unit hygiene (`₹8,400 Cr = $1 Bn`), 5-year CAGR modeling, reproducible Excel-to-Python charting, consolidated 3-statement modeling (Wall Street color coding), common-size margin analysis, 5-year FCFF DCF & Gordon Growth Terminal Value, ex-subject peer comps median, automated Excel data-validation tests (`pytest` 8/8), Pyramid Principle & action titles, 100% native Apple Keynote slide design & Football Field valuation bands, pre-committed rating triggers, peer-group screening ("why in / why out"), Enterprise Value (EV) bridge, `PERCENTILE.INC` implied valuation Football Field, `PAT` vs. `PBT` regression testing
 - **Next Skills to Build:** Aligning all future charts strictly to `REPORT_DESIGN_SYSTEM.md` palette (`#1D4E89` / `#00A6A6`), adding `MODEL_PATH.exists()` input guards, keeping PDF tables unsplit on single pages
 
 ## Detailed Project Entries
@@ -103,3 +103,27 @@
   - Initialized under `stock-pitch-deck/`; built 11-slide **100% native Apple Keynote** pitch deck (`deck/HCLTECH_Stock_Pitch_Deck.key` + exported 11-page `deck/HCLTECH_Stock_Pitch_Deck.pdf`) strictly matching `REPORT_DESIGN_SYSTEM.md` (`#1D4E89`, `#00A6A6`, `#6C7A89`, `#EAF2F8`, `#B91C1C`) and verified Excel figures from Project 2 (`HOLD`, CMP `₹1,392`, DCF Base `₹1,112`, Range `₹879–₹1,549`, TTM P/E `19.9×` vs. peer median `15.1×`, Net Cash `₹18,210 Cr`).
   - Replaced single-series DCF bar chart with proportional Investment Banking **Football Field** range visual; removed unused empty `charts/`, `src/`, `tests/` directories; visually verified all 11 exported PDF pages.
 - **Audit Result:** PASS (LinkedIn-Ready; 0 FAIL, 0 blocking NEEDS WORK; all 11 slides visually verified & reconciled to `HCLTECH_Financial_Model.xlsx`) — 2026-12-26
+
+### Comparable Company Valuation
+- **Folder:** `comparable-company-valuation/`
+- **Status:** Completed
+- **Started:** 2026-12-28 | **Completed:** 2026-12-29
+- **LinkedIn:** Ready to Post
+- **Portfolio & CV:** Not Updated
+- **Tech Stack:** Excel (`.xlsx` dynamic comps model) + Python (`pandas`, `matplotlib`, `openpyxl`, `pytest`) + PDF executive memo
+- **Brief Details:** Personal portfolio project building an institutional-grade Comparable Company Analysis (Trading Comps) model on **Lupin Ltd (`NSE: LUPIN`, India, INR `₹ Cr`)** — finalized Indian Pharmaceuticals peer group: `SUNPHARMA`, `DRREDDY`, `CIPLA`, `AUROPHARMA`, `ZYDUSLIFE`.
+- **Description:** Dedicated sell-side/investment-banking style trading comps workbook featuring clean EV bridge calculations, standardized LTM/NTM multiples (`EV/Revenue`, `EV/EBITDA`, `EV/EBIT`, `P/E`), operating & profitability benchmarking, statistical spread (Min, 25th pct, Median, Mean, 75th pct, Max), implied valuation range & Football Field chart, backed by automated `pytest` validation tests and a concise executive memo.
+- **Target Skills:**
+  - Peer-group selection & "comps screening" criteria (business model, size, geography, margins)
+  - Enterprise Value (EV) bridge (Market Cap + Total Debt + Preferred + Minority Interest − Cash)
+  - Operating & profitability benchmarking (revenue growth, EBITDA/EBIT/net margins, ROE/ROIC)
+  - Statistical valuation multiples & implied share-price triangulation (25th/Median/75th percentiles)
+  - Calendarization / LTM alignment & outlier handling
+  - Automated validation tests (`pytest`) & `REPORT_DESIGN_SYSTEM.md`-compliant visuals
+- **Decisions & Bugs Solved:**
+  - Project initialized under `comparable-company-valuation/`; selected **Lupin Ltd (`NSE: LUPIN`)** in **Indian Pharmaceuticals** for portfolio sector breadth beyond IT Services (`HCLTECH`).
+  - Finalized peer group (Milestone 1): included `SUNPHARMA`, `DRREDDY`, `CIPLA`, `AUROPHARMA`, `ZYDUSLIFE`; excluded `DIVISLAB` (API/CDMO), `APOLLOHOSP` (hospitals), `TORNTPHARM` (minimal US generics). Saved rationale to `data/peer_rationale.md`.
+  - Cross-checked 66/66 consolidated inputs on Screener.in (Milestone 2): fixed `Snapshot Date` drag bug (`2026-12-32/33` → `2026-12-28`) and critical `LUPIN` `TTM Net Profit` (`7,047` PBT → `5,221` PAT).
+  - Built live, Wall Street color-coded Excel workbook `model/LUPIN_Trading_Comps_Model.xlsx` (Milestones 3–4): EV Bridge, Multiples (`EV/Rev`, `EV/EBITDA`, `EV/EBIT`, `P/E`), Ex-Lupin Peer Stats, Operating Benchmarks, and Implied Share-Price Valuation (`₹2,875–₹5,398` median range vs. CMP `₹2,110`).
+  - Generated 3 `REPORT_DESIGN_SYSTEM.md`-compliant charts (`charts/01..03`), `README.md`, `LEARNING_LOG.md`, pinned `requirements.txt`, and `pytest` suite (`8/8` passing with `MODEL_PATH.exists()` guard).
+- **Audit Result:** PASS (8/8 `pytest` passing in 0.18s; all EV/multiples/implied prices reconciled 100% to `Raw_Data`; `REPORT_DESIGN_SYSTEM.md` aligned; minor note: `Refrences` / `Screener. in` typo & stale `report/` note in `README.md`/`LEARNING_LOG.md` accepted by author) — 2026-12-29

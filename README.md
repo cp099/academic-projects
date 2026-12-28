@@ -31,6 +31,7 @@ academic-projects/
 | 1 | [Semiconductor Materials & Specialty Electronic Chemicals in India](./semiconductor-materials-india-deep-dive/) | Excel · Python (`pandas`, `matplotlib`) · PDF | Completed |
 | 2 | [Equity Research Initiation Report — HCL Technologies Ltd](./equity-research-initiation-report/) | Excel · Python (`pandas`, `matplotlib`, `openpyxl`, `pytest`) · PDF | Completed |
 | 3 | [Stock Pitch Deck — HCL Technologies Ltd](./stock-pitch-deck/) | Apple Keynote (100% native) · PDF | Completed |
+| 4 | [Comparable Company Valuation — Lupin Ltd](./comparable-company-valuation/) | Excel · Python (`openpyxl`, `matplotlib`, `pytest`) · PDF | Completed |
 
 > See [PROJECT_TRACKER.md](./PROJECT_TRACKER.md) for detailed scope, skills learned, and audit verdicts.
 
