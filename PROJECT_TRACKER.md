@@ -14,7 +14,7 @@
 | 2 | Equity Research Initiation Report (HCL Technologies) | `equity-research-initiation-report/` | Completed | Excel + Python (`pandas`, `matplotlib`, `openpyxl`, `pytest`) + PDF | 3-statement modeling, DCF & comps valuation, thesis building, `pytest` financial validation, institutional report writing | Ready to Post | Not Updated |
 | 3 | Stock Pitch Deck (HCL Technologies) | `stock-pitch-deck/` | Completed | Apple Keynote (100% native charts & layout) + PDF | Native Keynote design, slide storytelling, action titles, Football Field valuation visual, pitch framing | Ready to Post | Not Updated |
 | 4 | Comparable Company Valuation (Lupin Ltd) | `comparable-company-valuation/` | Completed | Excel + Python (`openpyxl`, `matplotlib`, `pytest`) + PDF | Peer screening, EV bridge, ex-subject multiples, Football Field, Screener QA, `pytest` 8/8 | Ready to Post | Not Updated |
-| 5 | Moving Average Crossover Backtester | *TBD* | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
+| 5 | Moving Average Crossover Backtester | `moving-average-crossover-backtester/` | Completed | Python (`pandas`, `numpy`, `matplotlib`, `pytest`) + Markdown | Time-series hygiene, leak-free SMA crossover backtesting, tx costs, Sharpe/MaxDD, sensitivity heatmap, `pytest` 9/9 | Ready to Post | Not Updated |
 | 6 | Three Statement Financial Model | *TBD* | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
 | 7 | DCF Valuation Model | *TBD* | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
 | 8 | Portfolio Construction & Optimisation | *TBD* | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
@@ -35,8 +35,8 @@
 
 *(Read before teaching so you calibrate to the user's actual level. Update on project completion.)*
 
-- **Languages / Frameworks:** Python (`pandas`, `matplotlib`, `openpyxl`, `pytest`)
-- **Mastered Concepts:** Git & GitHub (repos, commits, pushing, monorepo workflow), front-end vs. back-end semiconductor value chain, qualification moat analysis, cross-currency unit hygiene (`₹8,400 Cr = $1 Bn`), 5-year CAGR modeling, reproducible Excel-to-Python charting, consolidated 3-statement modeling (Wall Street color coding), common-size margin analysis, 5-year FCFF DCF & Gordon Growth Terminal Value, ex-subject peer comps median, automated Excel data-validation tests (`pytest` 8/8), Pyramid Principle & action titles, 100% native Apple Keynote slide design & Football Field valuation bands, pre-committed rating triggers, peer-group screening ("why in / why out"), Enterprise Value (EV) bridge, `PERCENTILE.INC` implied valuation Football Field, `PAT` vs. `PBT` regression testing
+- **Languages / Frameworks:** Python (`pandas`, `numpy`, `matplotlib`, `openpyxl`, `pytest`)
+- **Mastered Concepts:** Git & GitHub (repos, commits, pushing, monorepo workflow), front-end vs. back-end semiconductor value chain, qualification moat analysis, cross-currency unit hygiene (`₹8,400 Cr = $1 Bn`), 5-year CAGR modeling, reproducible Excel-to-Python charting, consolidated 3-statement modeling (Wall Street color coding), common-size margin analysis, 5-year FCFF DCF & Gordon Growth Terminal Value, ex-subject peer comps median, automated Excel data-validation tests (`pytest` 8/8), Pyramid Principle & action titles, 100% native Apple Keynote slide design & Football Field valuation bands, pre-committed rating triggers, peer-group screening ("why in / why out"), Enterprise Value (EV) bridge, `PERCENTILE.INC` implied valuation Football Field, `PAT` vs. `PBT` regression testing, OHLCV time-series hygiene & Diwali Muhurat deduplication, look-ahead bias prevention (`signal.shift(1)`), vectorized backtesting with transaction costs & prior-day equity cost accounting, Sharpe/CAGR/MaxDD & parameter sensitivity heatmaps
 - **Next Skills to Build:** Aligning all future charts strictly to `REPORT_DESIGN_SYSTEM.md` palette (`#1D4E89` / `#00A6A6`), adding `MODEL_PATH.exists()` input guards, keeping PDF tables unsplit on single pages
 
 ## Detailed Project Entries
@@ -127,3 +127,28 @@
   - Built live, Wall Street color-coded Excel workbook `model/LUPIN_Trading_Comps_Model.xlsx` (Milestones 3–4): EV Bridge, Multiples (`EV/Rev`, `EV/EBITDA`, `EV/EBIT`, `P/E`), Ex-Lupin Peer Stats, Operating Benchmarks, and Implied Share-Price Valuation (`₹2,875–₹5,398` median range vs. CMP `₹2,110`).
   - Generated 3 `REPORT_DESIGN_SYSTEM.md`-compliant charts (`charts/01..03`), `README.md`, `LEARNING_LOG.md`, pinned `requirements.txt`, and `pytest` suite (`8/8` passing with `MODEL_PATH.exists()` guard).
 - **Audit Result:** PASS (8/8 `pytest` passing in 0.18s; all EV/multiples/implied prices reconciled 100% to `Raw_Data`; `REPORT_DESIGN_SYSTEM.md` aligned; minor note: `Refrences` / `Screener. in` typo & stale `report/` note in `README.md`/`LEARNING_LOG.md` accepted by author) — 2026-12-29
+
+### Moving Average Crossover Backtester
+- **Folder:** `moving-average-crossover-backtester/`
+- **Status:** Completed
+- **Started:** 2026-12-29 | **Completed:** 2026-12-29
+- **LinkedIn:** Ready to Post
+- **Portfolio & CV:** Not Updated
+- **Tech Stack:** Python (`pandas==3.1.2`, `numpy==2.6.0`, `matplotlib==3.11.2`, `pytest==9.2.0`) + Markdown `README.md` / `LEARNING_LOG.md`
+- **Brief Details:** Personal portfolio project building a clean, modular **Moving Average Crossover Backtester** from scratch in Python to test whether simple trend-following rules (50/200 SMA Golden Cross / Death Cross) beat Buy-and-Hold on Indian equities (`NIFTY`, `RELIANCE`, `TCS`, `SBIN`, 2016–2026) after 10 bps/side transaction costs.
+- **Description:** Reproducible historical backtesting engine using local Bloomberg Terminal daily OHLCV snapshots (`2016-01-01` → `2026-12-14`), normalizing dates and catching hidden duplicates (`2022-10-24` Diwali Muhurat session), generating leak-free crossover signals (shifted +1 day), applying transaction costs, calculating CAGR/Volatility/Sharpe/Max Drawdown, comparing across 4 Indian tickers, rendering 3 `REPORT_DESIGN_SYSTEM.md`-compliant charts, and passing 9/9 `pytest` unit tests.
+- **Target Skills:**
+  - Time-series market data ingestion & hygiene (OHLCV, adjusted close, missing dates)
+  - Moving average mechanics (SMA vs. EMA) & crossover signal generation
+  - Avoiding **look-ahead bias** (shifting signals by 1 day before computing returns)
+  - Realistic backtesting friction (commission / slippage per trade)
+  - Risk-adjusted performance metrics (Equity Curve, CAGR, Volatility, Sharpe Ratio, Max Drawdown)
+  - Benchmark comparison (Strategy vs. Buy-and-Hold) & basic parameter sensitivity heatmap
+  - Modular Python architecture + automated `pytest` unit tests (including leak-free signal tests)
+- **Decisions & Bugs Solved:**
+  - Built modular engine under `moving-average-crossover-backtester/src/`: `data_loader.py`, `strategy.py`, `backtester.py`, `metrics.py` (user-authored core logic) + `charts.py` (`REPORT_DESIGN_SYSTEM.md` palette).
+  - Caught real-world Indian market data quirk: `2022-10-24` appeared twice (`09:15:00` regular session + `18:15:00` Diwali Muhurat session); dropped incomplete `2026-12-15` bar (`volume = 0`).
+  - Key finding: 50/200 SMA underperformed `NIFTY` Buy-and-Hold (`2.51%` vs. `11.59%` CAGR; `0.27` vs. `0.76` Sharpe; `-42.67%` vs. `-38.44%` Max DD), but beat `TCS` on Sharpe (`0.55` vs. `0.50`) and cut `TCS` Max DD by >21 pp (`-56.46%` → `-35.09%`).
+  - Sensitivity heatmap showed 15/16 SMA pairs failed to beat `NIFTY` Buy-and-Hold (`0.76` Sharpe); only `10/100` (`0.96`) outperformed.
+  - All 9/9 unit tests in `tests/test_backtester.py` pass in 0.24s.
+- **Audit Result:** PASS (LinkedIn-Ready; 0 FAIL, 0 NEEDS WORK; 9/9 `pytest` passing in 0.23s; leftover `# TODO`s removed; prior-day equity `Total Costs Paid: ₹1,851` verified; all metrics & 3 charts verified) — 2026-12-29
