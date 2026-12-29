@@ -15,7 +15,7 @@
 | 3 | Stock Pitch Deck (HCL Technologies) | `stock-pitch-deck/` | Completed | Apple Keynote (100% native charts & layout) + PDF | Native Keynote design, slide storytelling, action titles, Football Field valuation visual, pitch framing | Ready to Post | Not Updated |
 | 4 | Comparable Company Valuation (Lupin Ltd) | `comparable-company-valuation/` | Completed | Excel + Python (`openpyxl`, `matplotlib`, `pytest`) + PDF | Peer screening, EV bridge, ex-subject multiples, Football Field, Screener QA, `pytest` 8/8 | Ready to Post | Not Updated |
 | 5 | Moving Average Crossover Backtester | `moving-average-crossover-backtester/` | Completed | Python (`pandas`, `numpy`, `matplotlib`, `pytest`) + Markdown | Time-series hygiene, leak-free SMA crossover backtesting, tx costs, Sharpe/MaxDD, sensitivity heatmap, `pytest` 9/9 | Ready to Post | Not Updated |
-| 6 | Three Statement Financial Model | *TBD* | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
+| 6 | Three Statement Financial Model (Hindustan Unilever Ltd) | `three-statement-financial-model/` | Completed | Excel + Python (`openpyxl`, `matplotlib`, `numpy`, `pytest`) | Non-circular 3-statement integration, supporting schedules, `CHOOSE` scenarios, GSK merger normalization, `pytest` 8/8 | Ready to Post | Not Updated |
 | 7 | DCF Valuation Model | *TBD* | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
 | 8 | Portfolio Construction & Optimisation | *TBD* | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
 | 9 | Portfolio Rebalancer | *TBD* | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
@@ -36,7 +36,7 @@
 *(Read before teaching so you calibrate to the user's actual level. Update on project completion.)*
 
 - **Languages / Frameworks:** Python (`pandas`, `numpy`, `matplotlib`, `openpyxl`, `pytest`)
-- **Mastered Concepts:** Git & GitHub (repos, commits, pushing, monorepo workflow), front-end vs. back-end semiconductor value chain, qualification moat analysis, cross-currency unit hygiene (`₹8,400 Cr = $1 Bn`), 5-year CAGR modeling, reproducible Excel-to-Python charting, consolidated 3-statement modeling (Wall Street color coding), common-size margin analysis, 5-year FCFF DCF & Gordon Growth Terminal Value, ex-subject peer comps median, automated Excel data-validation tests (`pytest` 8/8), Pyramid Principle & action titles, 100% native Apple Keynote slide design & Football Field valuation bands, pre-committed rating triggers, peer-group screening ("why in / why out"), Enterprise Value (EV) bridge, `PERCENTILE.INC` implied valuation Football Field, `PAT` vs. `PBT` regression testing, OHLCV time-series hygiene & Diwali Muhurat deduplication, look-ahead bias prevention (`signal.shift(1)`), vectorized backtesting with transaction costs & prior-day equity cost accounting, Sharpe/CAGR/MaxDD & parameter sensitivity heatmaps
+- **Mastered Concepts:** Git & GitHub (repos, commits, pushing, monorepo workflow), front-end vs. back-end semiconductor value chain, qualification moat analysis, cross-currency unit hygiene (`₹8,400 Cr = $1 Bn`), 5-year CAGR modeling, reproducible Excel-to-Python charting, consolidated 3-statement modeling (Wall Street color coding), common-size margin analysis, 5-year FCFF DCF & Gordon Growth Terminal Value, ex-subject peer comps median, automated Excel data-validation tests (`pytest` 8/8), Pyramid Principle & action titles, 100% native Apple Keynote slide design & Football Field valuation bands, pre-committed rating triggers, peer-group screening ("why in / why out"), Enterprise Value (EV) bridge, `PERCENTILE.INC` implied valuation Football Field, `PAT` vs. `PBT` regression testing, OHLCV time-series hygiene & Diwali Muhurat deduplication, look-ahead bias prevention (`signal.shift(1)`), vectorized backtesting with transaction costs & prior-day equity cost accounting, Sharpe/CAGR/MaxDD & parameter sensitivity heatmaps, non-circular closed-loop 3-statement integration (`IS → CF → BS → IS`), supporting schedules (Working Capital DSO/DIO, PP&E/D&A, Debt/Treasury), `CHOOSE` scenario toggle, M&A/one-off tax normalization
 - **Next Skills to Build:** Aligning all future charts strictly to `REPORT_DESIGN_SYSTEM.md` palette (`#1D4E89` / `#00A6A6`), adding `MODEL_PATH.exists()` input guards, keeping PDF tables unsplit on single pages
 
 ## Detailed Project Entries
@@ -152,3 +152,22 @@
   - Sensitivity heatmap showed 15/16 SMA pairs failed to beat `NIFTY` Buy-and-Hold (`0.76` Sharpe); only `10/100` (`0.96`) outperformed.
   - All 9/9 unit tests in `tests/test_backtester.py` pass in 0.24s.
 - **Audit Result:** PASS (LinkedIn-Ready; 0 FAIL, 0 NEEDS WORK; 9/9 `pytest` passing in 0.23s; leftover `# TODO`s removed; prior-day equity `Total Costs Paid: ₹1,851` verified; all metrics & 3 charts verified) — 2026-12-29
+
+### Three Statement Financial Model
+- **Folder:** `three-statement-financial-model/`
+- **Status:** Completed
+- **Started:** 2026-12-29 | **Completed:** 2026-12-29
+- **LinkedIn:** Ready to Post
+- **Portfolio & CV:** Not Updated
+- **Tech Stack:** Excel (`.xlsx` fully dynamic, integrated 3-statement workbook) + Python (`openpyxl`, `pandas`, `matplotlib`, `pytest`) + Markdown (`README.md`, `LEARNING_LOG.md`)
+- **Brief Details:** Personal portfolio project building an institutional-grade, **100% dynamically linked Three-Statement Financial Model** (Income Statement, Balance Sheet, Cash Flow Statement + Supporting Schedules) from scratch for **Hindustan Unilever Ltd (`NSE: HINDUNILVR`, India, FMCG, INR `₹ Cr`)**.
+- **Description:** Wall Street-style integrated financial model featuring historical normalization, driver-based 5-year forecasts, dedicated supporting schedules (Working Capital, PP&E / Depreciation, Debt & Interest, Tax / Equity), Bear/Base/Bull scenario toggles, automated Balance Sheet & Cash Flow integrity checks (`Assets − (Liabilities + Equity) = 0.00`), `REPORT_DESIGN_SYSTEM.md`-compliant Python summary visuals, and automated `pytest` validation tests.
+- **Target Skills:**
+  - True 3-statement integration & accounting links (IS → CF → BS → IS)
+  - Supporting schedule architecture (Working Capital `DSO/DIO/DPO`, PP&E roll-forward, Debt & Cash Sweep, Interest circularity handling)
+  - Driver-based forecasting & Bear/Base/Bull scenario modeling (`CHOOSE` / toggle switch)
+  - Built-in error/balance checks & institutional Wall Street Excel hygiene (color coding, zero hardcodes inside formulas)
+  - Automated model verification (`pytest` balance-check & formula/sensitivity tests)
+- **Decisions & Bugs Solved:**
+  - Project initialized under `three-statement-financial-model/`; selected **Hindustan Unilever Ltd (`NSE: HINDUNILVR`)** in **FMCG / Consumer Staples** for portfolio sector breadth (IT Services `HCLTECH`, Pharma `LUPIN`) and textbook working-capital, PP&E, and dividend/cash-flow schedules.
+- **Audit Result:** PASS (LinkedIn-Ready; 0 FAIL, 0 blocking NEEDS WORK; 8/8 `pytest` passing in 0.07s; `BS Check = 0.00` across all 10 years & 3 scenarios; live formulas & 3 charts verified) — 2026-12-29
