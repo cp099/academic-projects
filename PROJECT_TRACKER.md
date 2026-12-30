@@ -10,8 +10,8 @@
 
 | # | Project Name | Folder | Status | Stack | Core Skills Learned | LinkedIn | Portfolio & CV |
 | :- | :----------- | :----- | :----- | :---- | :------------------ | :------- | :------------- |
-| 1 | Industry Deep Dive: Semiconductor Materials & Specialty Electronic Chemicals in India | `semiconductor-materials-india-deep-dive/` | Completed | Excel + Python (`pandas`, `matplotlib`) + PDF | Value-chain mapping, ISM policy/capex analysis, CAGR modeling, Python charting, executive reporting | Ready to Post | Not Updated |
-| 2 | Equity Research Initiation Report (HCL Technologies) | `equity-research-initiation-report/` | Completed | Excel + Python (`pandas`, `matplotlib`, `openpyxl`, `pytest`) + PDF | 3-statement modeling, DCF & comps valuation, thesis building, `pytest` financial validation, institutional report writing | Ready to Post | Not Updated |
+| 1 | Industry Deep Dive: Semiconductor Materials & Specialty Electronic Chemicals in India | `semiconductor-materials-india-deep-dive/` | Completed | Excel + Python (`pandas`, `matplotlib`) + PDF | Value-chain mapping, ISM policy/capex analysis, CAGR modeling, Python charting, executive reporting | Published | Not Updated |
+| 2 | Equity Research Initiation Report (HCL Technologies) | `equity-research-initiation-report/` | Completed | Excel + Python (`pandas`, `matplotlib`, `openpyxl`, `pytest`) + PDF | 3-statement modeling, DCF & comps valuation, thesis building, `pytest` financial validation, institutional report writing | Published | Not Updated |
 | 3 | Stock Pitch Deck (HCL Technologies) | `stock-pitch-deck/` | Completed | Apple Keynote (100% native charts & layout) + PDF | Native Keynote design, slide storytelling, action titles, Football Field valuation visual, pitch framing | Ready to Post | Not Updated |
 | 4 | Comparable Company Valuation (Lupin Ltd) | `comparable-company-valuation/` | Completed | Excel + Python (`openpyxl`, `matplotlib`, `pytest`) + PDF | Peer screening, EV bridge, ex-subject multiples, Football Field, Screener QA, `pytest` 8/8 | Ready to Post | Not Updated |
 | 5 | Moving Average Crossover Backtester | `moving-average-crossover-backtester/` | Completed | Python (`pandas`, `numpy`, `matplotlib`, `pytest`) + Markdown | Time-series hygiene, leak-free SMA crossover backtesting, tx costs, Sharpe/MaxDD, sensitivity heatmap, `pytest` 9/9 | Ready to Post | Not Updated |
@@ -48,7 +48,7 @@
 - **Folder:** `semiconductor-materials-india-deep-dive/`
 - **Status:** Completed
 - **Started:** 2026-12-23 | **Completed:** 2026-12-24
-- **LinkedIn:** Ready to Post
+- **LinkedIn:** Published
 - **Portfolio & CV:** Not Updated
 - **Tech Stack:** Excel (`.xlsx` data & analysis workbook) + Python (`pandas`/`matplotlib`/`openpyxl` for charts) + PDF report (`.pdf` exported from Apple Pages)
 - **Brief Details:** Personal portfolio industry deep dive (1-hour sprint, basics level) analyzing India's semiconductor materials and specialty electronic chemicals ecosystem — supply chain, import dependence, policy tailwinds, key players, and white-space opportunities.
@@ -68,7 +68,7 @@
 - **Folder:** `equity-research-initiation-report/`
 - **Status:** Completed
 - **Started:** 2026-12-24 | **Completed:** 2026-12-24
-- **LinkedIn:** Ready to Post
+- **LinkedIn:** Published
 - **Portfolio & CV:** Not Updated
 - **Tech Stack:** Excel (`.xlsx` 3-statement & valuation model) + Python (`pandas`, `matplotlib`, `openpyxl`, `pytest`) + PDF/Markdown report
 - **Brief Details:** Personal portfolio project building an institutional-style Equity Research Initiation Report from scratch on **HCL Technologies Ltd (`NSE: HCLTECH`, India, INR `₹ Cr`)** — covering business model, industry positioning, financial analysis, valuation (DCF & comps), investment thesis, catalysts, and key risks. *(No personal holdings/account data included.)*
