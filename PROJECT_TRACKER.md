@@ -16,7 +16,7 @@
 | 4 | Comparable Company Valuation (Lupin Ltd) | `comparable-company-valuation/` | Completed | Excel + Python (`openpyxl`, `matplotlib`, `pytest`) + PDF | Peer screening, EV bridge, ex-subject multiples, Football Field, Screener QA, `pytest` 8/8 | Ready to Post | Not Updated |
 | 5 | Moving Average Crossover Backtester | `moving-average-crossover-backtester/` | Completed | Python (`pandas`, `numpy`, `matplotlib`, `pytest`) + Markdown | Time-series hygiene, leak-free SMA crossover backtesting, tx costs, Sharpe/MaxDD, sensitivity heatmap, `pytest` 9/9 | Ready to Post | Not Updated |
 | 6 | Three Statement Financial Model (Hindustan Unilever Ltd) | `three-statement-financial-model/` | Completed | Excel + Python (`openpyxl`, `matplotlib`, `numpy`, `pytest`) | Non-circular 3-statement integration, supporting schedules, `CHOOSE` scenarios, GSK merger normalization, `pytest` 8/8 | Ready to Post | Not Updated |
-| 7 | DCF Valuation Model | *TBD* | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
+| 7 | DCF Valuation Model (Hindustan Unilever Ltd) | `dcf-valuation-model/` | Completed | Excel + Python (`openpyxl`, `matplotlib`, `numpy`, `pytest`) + Markdown | Bottom-up WACC, mid-year FCFF DCF, dual TV cross-check, 2D NPV sensitivity, `pytest` 8/8 | Ready to Post | Not Updated |
 | 8 | Portfolio Construction & Optimisation | *TBD* | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
 | 9 | Portfolio Rebalancer | *TBD* | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
 | 10 | Earnings Call Analyser | *TBD* | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
@@ -36,7 +36,7 @@
 *(Read before teaching so you calibrate to the user's actual level. Update on project completion.)*
 
 - **Languages / Frameworks:** Python (`pandas`, `numpy`, `matplotlib`, `openpyxl`, `pytest`)
-- **Mastered Concepts:** Git & GitHub (repos, commits, pushing, monorepo workflow), front-end vs. back-end semiconductor value chain, qualification moat analysis, cross-currency unit hygiene (`₹8,400 Cr = $1 Bn`), 5-year CAGR modeling, reproducible Excel-to-Python charting, consolidated 3-statement modeling (Wall Street color coding), common-size margin analysis, 5-year FCFF DCF & Gordon Growth Terminal Value, ex-subject peer comps median, automated Excel data-validation tests (`pytest` 8/8), Pyramid Principle & action titles, 100% native Apple Keynote slide design & Football Field valuation bands, pre-committed rating triggers, peer-group screening ("why in / why out"), Enterprise Value (EV) bridge, `PERCENTILE.INC` implied valuation Football Field, `PAT` vs. `PBT` regression testing, OHLCV time-series hygiene & Diwali Muhurat deduplication, look-ahead bias prevention (`signal.shift(1)`), vectorized backtesting with transaction costs & prior-day equity cost accounting, Sharpe/CAGR/MaxDD & parameter sensitivity heatmaps, non-circular closed-loop 3-statement integration (`IS → CF → BS → IS`), supporting schedules (Working Capital DSO/DIO, PP&E/D&A, Debt/Treasury), `CHOOSE` scenario toggle, M&A/one-off tax normalization
+- **Mastered Concepts:** Git & GitHub (repos, commits, pushing, monorepo workflow), front-end vs. back-end semiconductor value chain, qualification moat analysis, cross-currency unit hygiene (`₹8,400 Cr = $1 Bn`), 5-year CAGR modeling, reproducible Excel-to-Python charting, consolidated 3-statement modeling (Wall Street color coding), common-size margin analysis, 5-year FCFF DCF & Gordon Growth Terminal Value, ex-subject peer comps median, automated Excel data-validation tests (`pytest` 8/8), Pyramid Principle & action titles, 100% native Apple Keynote slide design & Football Field valuation bands, pre-committed rating triggers, peer-group screening ("why in / why out"), Enterprise Value (EV) bridge, `PERCENTILE.INC` implied valuation Football Field, `PAT` vs. `PBT` regression testing, OHLCV time-series hygiene & Diwali Muhurat deduplication, look-ahead bias prevention (`signal.shift(1)`), vectorized backtesting with transaction costs & prior-day equity cost accounting, Sharpe/CAGR/MaxDD & parameter sensitivity heatmaps, non-circular closed-loop 3-statement integration (`IS → CF → BS → IS`), supporting schedules (Working Capital DSO/DIO, PP&E/D&A, Debt/Treasury), `CHOOSE` scenario toggle, M&A/one-off tax normalization, bottom-up CAPM WACC, mid-year discounting, dual Terminal Value cross-check (GGM vs Exit Multiple), portable live 2D `NPV()` sensitivity grids
 - **Next Skills to Build:** Aligning all future charts strictly to `REPORT_DESIGN_SYSTEM.md` palette (`#1D4E89` / `#00A6A6`), adding `MODEL_PATH.exists()` input guards, keeping PDF tables unsplit on single pages
 
 ## Detailed Project Entries
@@ -171,3 +171,26 @@
 - **Decisions & Bugs Solved:**
   - Project initialized under `three-statement-financial-model/`; selected **Hindustan Unilever Ltd (`NSE: HINDUNILVR`)** in **FMCG / Consumer Staples** for portfolio sector breadth (IT Services `HCLTECH`, Pharma `LUPIN`) and textbook working-capital, PP&E, and dividend/cash-flow schedules.
 - **Audit Result:** PASS (LinkedIn-Ready; 0 FAIL, 0 blocking NEEDS WORK; 8/8 `pytest` passing in 0.07s; `BS Check = 0.00` across all 10 years & 3 scenarios; live formulas & 3 charts verified) — 2026-12-29
+
+### DCF Valuation Model
+- **Folder:** `dcf-valuation-model/`
+- **Status:** Completed
+- **Started:** 2026-12-30 | **Completed:** 2026-12-30
+- **LinkedIn:** Ready to Post
+- **Portfolio & CV:** Not Updated
+- **Tech Stack:** Excel (`.xlsx` dynamic institutional DCF workbook) + Python (`openpyxl`, `pandas`, `matplotlib`, `pytest`) + Markdown (`README.md`, `LEARNING_LOG.md`)
+- **Brief Details:** Personal portfolio project building a **standalone, institutional-grade Discounted Cash Flow (DCF) Valuation Model** from scratch for **Hindustan Unilever Ltd (`NSE: HINDUNILVR`, India, FMCG, INR `₹ Cr`)** — extending the verified 3-statement model from Project 6.
+- **Description:** Dedicated, Wall Street-style intrinsic valuation workbook featuring a bottom-up **WACC build** (CAPM Cost of Equity, Beta, ERP, Cost of Debt, Capital Structure), explicit **FCFF bridge** (EBIT → NOPAT + D&A − CapEx − ΔNWC), **mid-year discounting**, **dual Terminal Value cross-check** (Gordon Growth Method & Exit EV/EBITDA Multiple), **EV-to-Equity-Value bridge**, **2D Sensitivity Tables** (WACC vs. `g` and WACC vs. Exit Multiple), **Bear/Base/Bull scenarios**, `REPORT_DESIGN_SYSTEM.md`-compliant Python visuals, and automated `pytest` validation checks.
+- **Target Skills:**
+  - Bottom-up WACC derivation (risk-free rate, equity risk premium, levered/unlevered beta, pre-/after-tax cost of debt, capital structure weights)
+  - Explicit Free Cash Flow to Firm (FCFF) bridge & operating-driver forecasting
+  - Mid-year discounting convention vs. end-of-year discounting
+  - Dual Terminal Value methodology (Perpetuity Growth vs. Exit Multiple) & implied cross-check
+  - Enterprise Value → Implied Equity Value → Implied Share Price bridge (net debt, minority interest, diluted shares)
+  - Two-way sensitivity analysis (`WACC × g`, `WACC × Exit Multiple`) & scenario framing
+  - Automated model verification (`pytest` with `MODEL_PATH.exists()` guard) & `REPORT_DESIGN_SYSTEM.md` visuals
+- **Decisions & Bugs Solved:**
+  - Project initialized under `dcf-valuation-model/`; selected **Hindustan Unilever Ltd (`NSE: HINDUNILVR`)** to connect directly onto Project 6's verified 3-statement model (`three-statement-financial-model/model/HINDUNILVR_3Statement_Model.xlsx`).
+  - Built live, Wall Street color-coded Excel workbook `model/HINDUNILVR_DCF_Model.xlsx` (`Summary`, `DCF`, `WACC`, `Assumptions`, `Inputs`): `Ke = 10.70%`, `After-Tax Kd = 6.33%`, `WACC = 10.69%` (`99.7%` equity weight), 5-Yr `PV(FCFF) = ₹53,917 Cr`, GGM `₹1,008` (`13.6x` implied EV/EBITDA), Exit Multiple `38.0x` `₹2,359` (`8.6%` implied `g`), Blended `₹1,683` vs. CMP `₹2,104`.
+  - Generated 3 `REPORT_DESIGN_SYSTEM.md`-compliant charts (`charts/01..03`), `README.md`, `LEARNING_LOG.md`, and automated `pytest` suite (`8/8` passing in 0.09s with `MODEL_PATH.exists()` guard).
+- **Audit Result:** PASS (LinkedIn-Ready; 0 FAIL, 0 NEEDS WORK; 8/8 `pytest` passing in 0.12s; Chart 2 overlaps fixed & visually verified; all valuation metrics reconciled live) — 2026-12-30

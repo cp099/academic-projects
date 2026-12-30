@@ -1,0 +1,27 @@
+# macOS & OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets & environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Excel temporary lock files
+~$*.xlsx
+
+# Logs & temp artifacts
+*.log
+tmp/
+temp/

@@ -34,6 +34,7 @@ academic-projects/
 | 4 | [Comparable Company Valuation — Lupin Ltd](./comparable-company-valuation/) | Excel · Python (`openpyxl`, `matplotlib`, `pytest`) · PDF | Completed |
 | 5 | [Moving Average Crossover Backtester (Indian Equities)](./moving-average-crossover-backtester/) | Python (`pandas`, `numpy`, `matplotlib`, `pytest`) | Completed |
 | 6 | [Three-Statement Financial Model — Hindustan Unilever Ltd](./three-statement-financial-model/) | Excel · Python (`openpyxl`, `matplotlib`, `numpy`, `pytest`) | Completed |
+| 7 | [DCF Valuation Model — Hindustan Unilever Ltd](./dcf-valuation-model/) | Excel · Python (`openpyxl`, `matplotlib`, `numpy`, `pytest`) | Completed |
 
 > See [PROJECT_TRACKER.md](./PROJECT_TRACKER.md) for detailed scope, skills learned, and audit verdicts.
 
