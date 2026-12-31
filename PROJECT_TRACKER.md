@@ -18,7 +18,7 @@
 | 5 | Moving Average Crossover Backtester | `moving-average-crossover-backtester/` | `Pure Quant (No PDF)` | Completed | Python (`pandas`, `numpy`, `matplotlib`, `pytest`) + Markdown | Time-series hygiene, leak-free SMA crossover backtesting, tx costs, Sharpe/MaxDD, sensitivity heatmap, `pytest` 9/9 | Ready to Post | Not Updated |
 | 6 | Three Statement Financial Model (Hindustan Unilever Ltd) | `three-statement-financial-model/` | `Model (No PDF)` | Completed | Excel + Python (`openpyxl`, `matplotlib`, `numpy`, `pytest`) | Non-circular 3-statement integration, supporting schedules, `CHOOSE` scenarios, GSK merger normalization, `pytest` 8/8 | Ready to Post | Not Updated |
 | 7 | DCF Valuation Model (Hindustan Unilever Ltd) | `dcf-valuation-model/` | `Model (No PDF)` | Completed | Excel + Python (`openpyxl`, `matplotlib`, `numpy`, `pytest`) + Markdown | Bottom-up WACC, mid-year FCFF DCF, dual TV cross-check, 2D NPV sensitivity, `pytest` 8/8 | Ready to Post | Not Updated |
-| 8 | Portfolio Construction & Optimisation | `portfolio-construction-optimisation/` | `Pure Quant (No PDF)` | In Progress | Python (`pandas`, `numpy`, `scipy`, `matplotlib`, `pytest`) + Markdown | *TBD* | Not Ready | Not Updated |
+| 8 | Portfolio Construction & Optimisation | `portfolio-construction-optimisation/` | `Pure Quant (No PDF)` | Completed | Python (`pandas`, `numpy`, `scipy`, `matplotlib`, `pytest`) + Markdown | MPT covariance math, SLSQP optimisation (Min-Var, Max-Sharpe, Risk-Parity), OOS validation, `pytest` 7/7 | Ready to Post | Not Updated |
 | 9 | Portfolio Rebalancer | *TBD* | `Pure Quant (No PDF)` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
 | 10 | Earnings Call Analyser | *TBD* | `Report Required` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
 | 11 | Credit Risk Model | *TBD* | `Pure Quant (No PDF)` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
@@ -36,8 +36,8 @@
 
 *(Read before teaching so you calibrate to the user's actual level. Update on project completion.)*
 
-- **Languages / Frameworks:** Python (`pandas`, `numpy`, `matplotlib`, `openpyxl`, `pytest`)
-- **Mastered Concepts:** Git & GitHub (repos, commits, pushing, monorepo workflow), front-end vs. back-end semiconductor value chain, qualification moat analysis, cross-currency unit hygiene (`₹8,400 Cr = $1 Bn`), 5-year CAGR modeling, reproducible Excel-to-Python charting, consolidated 3-statement modeling (Wall Street color coding), common-size margin analysis, 5-year FCFF DCF & Gordon Growth Terminal Value, ex-subject peer comps median, automated Excel data-validation tests (`pytest` 8/8), Pyramid Principle & action titles, 100% native Apple Keynote slide design & Football Field valuation bands, pre-committed rating triggers, peer-group screening ("why in / why out"), Enterprise Value (EV) bridge, `PERCENTILE.INC` implied valuation Football Field, `PAT` vs. `PBT` regression testing, OHLCV time-series hygiene & Diwali Muhurat deduplication, look-ahead bias prevention (`signal.shift(1)`), vectorized backtesting with transaction costs & prior-day equity cost accounting, Sharpe/CAGR/MaxDD & parameter sensitivity heatmaps, non-circular closed-loop 3-statement integration (`IS → CF → BS → IS`), supporting schedules (Working Capital DSO/DIO, PP&E/D&A, Debt/Treasury), `CHOOSE` scenario toggle, M&A/one-off tax normalization, bottom-up CAPM WACC, mid-year discounting, dual Terminal Value cross-check (GGM vs Exit Multiple), portable live 2D `NPV()` sensitivity grids
+- **Languages / Frameworks:** Python (`pandas`, `numpy`, `scipy`, `matplotlib`, `openpyxl`, `pytest`)
+- **Mastered Concepts:** Git & GitHub (repos, commits, pushing, monorepo workflow), front-end vs. back-end semiconductor value chain, qualification moat analysis, cross-currency unit hygiene (`₹8,400 Cr = $1 Bn`), 5-year CAGR modeling, reproducible Excel-to-Python charting, consolidated 3-statement modeling (Wall Street color coding), common-size margin analysis, 5-year FCFF DCF & Gordon Growth Terminal Value, ex-subject peer comps median, automated Excel data-validation tests (`pytest` 8/8), Pyramid Principle & action titles, 100% native Apple Keynote slide design & Football Field valuation bands, pre-committed rating triggers, peer-group screening ("why in / why out"), Enterprise Value (EV) bridge, `PERCENTILE.INC` implied valuation Football Field, `PAT` vs. `PBT` regression testing, OHLCV time-series hygiene & Diwali Muhurat deduplication, look-ahead bias prevention (`signal.shift(1)`), vectorized backtesting with transaction costs & prior-day equity cost accounting, Sharpe/CAGR/MaxDD & parameter sensitivity heatmaps, non-circular closed-loop 3-statement integration (`IS → CF → BS → IS`), supporting schedules (Working Capital DSO/DIO, PP&E/D&A, Debt/Treasury), `CHOOSE` scenario toggle, M&A/one-off tax normalization, bottom-up CAPM WACC, mid-year discounting, dual Terminal Value cross-check (GGM vs Exit Multiple), portable live 2D `NPV()` sensitivity grids, Modern Portfolio Theory (MPT), constrained SLSQP optimisation (`Min-Variance`, `Max-Sharpe`, `Risk-Parity`/ERC), Efficient Frontier & CML, frozen-weight out-of-sample validation & Markowitz overfitting diagnostics
 - **Next Skills to Build:** Aligning all future charts strictly to `REPORT_DESIGN_SYSTEM.md` palette (`#1D4E89` / `#00A6A6`), adding `MODEL_PATH.exists()` input guards, keeping PDF tables unsplit on single pages
 
 ## Detailed Project Entries
@@ -198,9 +198,9 @@
 
 ### Portfolio Construction & Optimisation
 - **Folder:** `portfolio-construction-optimisation/`
-- **Status:** In Progress
-- **Started:** 2026-12-31 | **Completed:** *TBD*
-- **LinkedIn:** Not Ready
+- **Status:** Completed
+- **Started:** 2026-12-31 | **Completed:** 2026-12-31
+- **LinkedIn:** Ready to Post
 - **Portfolio & CV:** Not Updated
 - **Tech Stack:** Python (`pandas`, `numpy`, `scipy`, `matplotlib`, `pytest`) + Markdown (`README.md`, `LEARNING_LOG.md`)
 - **Brief Details:** Personal portfolio project building a reproducible **Modern Portfolio Theory (MPT) Portfolio Construction & Optimisation engine** from scratch in Python — finding optimal asset weights across a diversified multi-asset/Indian equity universe and comparing Equal-Weight, Minimum-Variance, Maximum-Sharpe (Tangency), and Risk-Parity portfolios out-of-sample against a benchmark.
@@ -216,4 +216,6 @@
 - **Decisions & Bugs Solved:**
   - Project initialized under `portfolio-construction-optimisation/` — 2026-12-31.
   - Created folder layout (`data/raw/`, `src/`, `charts/`, `tests/`) and saved **11 local OHLCV CSVs** in `data/raw/`: 7 NSE Bhavcopy multi-asset tickers (`NIFTYBEES`, `MID150BEES`, `MON100`, `GOLDBEES`, `SILVERBEES`, `LTGILTBEES`, `EMBASSY`) + 4 split-adjusted Bloomberg CSVs (`NIFTY`, `RELIANCE`, `TCS`, `SBIN`). Verified `get_corporate_actions` (0 splits/bonuses on all 7 NSE tickers; `EMBASSY` has 20 cash distributions, `adjustmentFactor = 1.0`). Common aligned window: `2022-05-10` → `2026-12-14`.
-- **Audit Result:** *Pending*
+  - Built modular engine (`src/data_loader.py`, `src/portfolio_math.py`, `src/optimiser.py`, `src/evaluator.py`, `src/charts.py`), pinned `requirements.txt`, generated 3 `REPORT_DESIGN_SYSTEM.md`-compliant charts (visually verified), wrote `README.md` & `LEARNING_LOG.md`, and passed `7/7` `pytest` tests in `0.30s`.
+  - Headline finding: `Max-Sharpe` Sharpe dropped 74% OOS (`1.79` → `0.46`; CAGR `22.01%` → `11.35%`), `1/N` Equal-Weight beat `Max-Sharpe` on OOS CAGR (`11.92%` vs. `11.35%`), and all 4 multi-asset strategies crushed `NIFTY 50` OOS (`4.97%` CAGR, `-0.05` Sharpe, `-15.56%` Max DD).
+- **Audit Result:** PASS (LinkedIn-Ready; 0 FAIL, 0 NEEDS WORK; 7/7 `pytest` passing in 0.32s; removed dead `...` stubs in `src/data_loader.py`; `Pure Quant (No PDF)` honored; all IS/OOS metrics & 3 charts verified) — 2026-12-31
