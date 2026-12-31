@@ -1,0 +1,11 @@
+symbol,asset_class,exchange,quantity,avg_price,current_price,market_value,holding_period_bucket,tax_class,notes
+HDFC_DIV_EQ_FOF,Equity MF,AMFI,4353.16,9.8168,10.306,44866.31,CHECK_LOTS,FOF_VERIFY,Regular Growth plan (as of 2026-12-30)
+LUPIN,Direct Equity,NSE,1,2226.00,2114.20,2114.20,STCG_OR_LTCG,EQUITY_LISTED,Pharma CNC holding
+COALINDIA,Direct Equity,NSE,5,387.22,387.00,1935.00,STCG_OR_LTCG,EQUITY_LISTED,Energy/Mining CNC holding
+ICICIBANK,Direct Equity,NSE,1,1631.60,1623.80,1623.80,STCG_OR_LTCG,EQUITY_LISTED,Banking CNC holding
+HCLTECH,Direct Equity,BSE,1,1442.20,1435.00,1435.00,STCG_OR_LTCG,EQUITY_LISTED,IT Services CNC holding
+FEDERALBNK,Direct Equity,NSE,4,337.85,343.25,1373.00,STCG_OR_LTCG,EQUITY_LISTED,Banking CNC holding
+JPL,Direct Equity,BSE,1,1377.00,1359.35,1359.35,STCG_OR_LTCG,EQUITY_LISTED,Direct equity CNC holding
+REDINGTON,Direct Equity,BSE,4,304.95,316.00,1264.00,STCG_OR_LTCG,EQUITY_LISTED,Tech Distribution CNC holding
+TORNTPOWER,Direct Equity,NSE,1,1156.40,1254.50,1254.50,STCG_OR_LTCG,EQUITY_LISTED,Power/Utilities CNC holding
+CASH,Cash,BROKER,1,1.00,1.00,986.30,LIQUID,CASH,Available investable cash balance

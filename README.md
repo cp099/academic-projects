@@ -36,6 +36,7 @@ academic-projects/
 | 6 | [Three-Statement Financial Model — Hindustan Unilever Ltd](./three-statement-financial-model/) | Excel · Python (`openpyxl`, `matplotlib`, `numpy`, `pytest`) | Completed |
 | 7 | [DCF Valuation Model — Hindustan Unilever Ltd](./dcf-valuation-model/) | Excel · Python (`openpyxl`, `matplotlib`, `numpy`, `pytest`) | Completed |
 | 8 | [Portfolio Construction & Optimisation (India)](./portfolio-construction-optimisation/) | Python (`pandas`, `numpy`, `scipy`, `matplotlib`, `pytest`) | Completed |
+| 9 | [Portfolio Rebalancer (Indian Multi-Asset Retail)](./portfolio-rebalancer/) | Python (`pandas`, `numpy`, `matplotlib`, `pytest`) | Completed |
 
 > See [PROJECT_TRACKER.md](./PROJECT_TRACKER.md) for detailed scope, skills learned, and audit verdicts.
 

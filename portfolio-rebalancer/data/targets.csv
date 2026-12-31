@@ -1,0 +1,13 @@
+symbol,asset_class,target_weight,tolerance_band,min_trade_inr,allow_fractional,role
+HDFC_DIV_EQ_FOF,Equity MF,0.45,0.05,500,true,Core Equity MF
+LUPIN,Direct Equity,0.025,0.02,500,false,Satellite Equity
+COALINDIA,Direct Equity,0.025,0.02,500,false,Satellite Equity
+ICICIBANK,Direct Equity,0.025,0.02,500,false,Satellite Equity
+HCLTECH,Direct Equity,0.025,0.02,500,false,Satellite Equity
+FEDERALBNK,Direct Equity,0.025,0.02,500,false,Satellite Equity
+JPL,Direct Equity,0.025,0.02,500,false,Satellite Equity
+REDINGTON,Direct Equity,0.025,0.02,500,false,Satellite Equity
+TORNTPOWER,Direct Equity,0.025,0.02,500,false,Satellite Equity
+LTGILTBEES,Debt ETF,0.15,0.03,500,false,Sovereign Debt Stability
+GOLDBEES,Gold ETF,0.10,0.03,500,false,Inflation and INR Hedge
+CASH,Cash,0.10,0.03,0,true,No-Paycheck Liquid Reserve

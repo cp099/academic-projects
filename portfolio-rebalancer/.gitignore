@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# OS & Editors
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets / Private Exports
+.env
+*.secret
+data/private_*.csv
