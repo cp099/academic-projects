@@ -36,6 +36,9 @@ Every `<project-slug>/` must be **clean, reproducible, and LinkedIn-ready**:
 
 - **Structure:** Modular source layout, `.gitignore`, pinned dependencies, no secrets, no hardcoded local paths.
 - **Docs:** `<project-slug>/README.md` (Problem → Architecture → Stack → Setup → Usage → Results/Visuals → Learnings) and `<project-slug>/LEARNING_LOG.md` (concepts mastered, design decisions, bugs fixed, next step).
+- **Deliverable Gate (check `PROJECT_TRACKER.md` → `Deliverable Type`):**
+  - `Report Required` / `Deck Required`: Build a PDF brief or Keynote deck following `REPORT_DESIGN_SYSTEM.md`.
+  - `Pure Quant (No PDF)` / `Model (No PDF)`: **Do NOT build a PDF/Pages report** — ship clean code/Excel model + `README.md` with embedded `REPORT_DESIGN_SYSTEM.md`-palette charts + `pytest` tests.
 - **Verification:** Input validation, clear error handling, and runnable tests for core logic + edge cases.
 
 ## 4. Milestone & Wrap-Up Protocol

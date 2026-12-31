@@ -3,33 +3,34 @@
 > **AI Rule:** Read this file BEFORE starting any project chat. Log every new project here (`Quick Overview` + `Detailed Project Entries`) and update it on milestone/audit/completion changes.
 
 **Status values:** `Planned` · `In Progress` · `Audit Pending` · `Completed`
+**Deliverable Type values:** `Report Required` · `Deck Required` · `Model (No PDF)` · `Pure Quant (No PDF)`
 **LinkedIn values:** `Not Ready` · `Ready to Post` · `Published`
 **Portfolio & CV values:** `Not Updated` · `Updated`
 
 ## Quick Overview
 
-| # | Project Name | Folder | Status | Stack | Core Skills Learned | LinkedIn | Portfolio & CV |
-| :- | :----------- | :----- | :----- | :---- | :------------------ | :------- | :------------- |
-| 1 | Industry Deep Dive: Semiconductor Materials & Specialty Electronic Chemicals in India | `semiconductor-materials-india-deep-dive/` | Completed | Excel + Python (`pandas`, `matplotlib`) + PDF | Value-chain mapping, ISM policy/capex analysis, CAGR modeling, Python charting, executive reporting | Published | Not Updated |
-| 2 | Equity Research Initiation Report (HCL Technologies) | `equity-research-initiation-report/` | Completed | Excel + Python (`pandas`, `matplotlib`, `openpyxl`, `pytest`) + PDF | 3-statement modeling, DCF & comps valuation, thesis building, `pytest` financial validation, institutional report writing | Published | Not Updated |
-| 3 | Stock Pitch Deck (HCL Technologies) | `stock-pitch-deck/` | Completed | Apple Keynote (100% native charts & layout) + PDF | Native Keynote design, slide storytelling, action titles, Football Field valuation visual, pitch framing | Ready to Post | Not Updated |
-| 4 | Comparable Company Valuation (Lupin Ltd) | `comparable-company-valuation/` | Completed | Excel + Python (`openpyxl`, `matplotlib`, `pytest`) + PDF | Peer screening, EV bridge, ex-subject multiples, Football Field, Screener QA, `pytest` 8/8 | Ready to Post | Not Updated |
-| 5 | Moving Average Crossover Backtester | `moving-average-crossover-backtester/` | Completed | Python (`pandas`, `numpy`, `matplotlib`, `pytest`) + Markdown | Time-series hygiene, leak-free SMA crossover backtesting, tx costs, Sharpe/MaxDD, sensitivity heatmap, `pytest` 9/9 | Ready to Post | Not Updated |
-| 6 | Three Statement Financial Model (Hindustan Unilever Ltd) | `three-statement-financial-model/` | Completed | Excel + Python (`openpyxl`, `matplotlib`, `numpy`, `pytest`) | Non-circular 3-statement integration, supporting schedules, `CHOOSE` scenarios, GSK merger normalization, `pytest` 8/8 | Ready to Post | Not Updated |
-| 7 | DCF Valuation Model (Hindustan Unilever Ltd) | `dcf-valuation-model/` | Completed | Excel + Python (`openpyxl`, `matplotlib`, `numpy`, `pytest`) + Markdown | Bottom-up WACC, mid-year FCFF DCF, dual TV cross-check, 2D NPV sensitivity, `pytest` 8/8 | Ready to Post | Not Updated |
-| 8 | Portfolio Construction & Optimisation | *TBD* | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
-| 9 | Portfolio Rebalancer | *TBD* | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
-| 10 | Earnings Call Analyser | *TBD* | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
-| 11 | Credit Risk Model | *TBD* | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
-| 12 | Fraud Detection Model | *TBD* | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
-| 13 | Financial Model Audit | *TBD* | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
-| 14 | Monte Carlo Portfolio Risk | *TBD* | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
-| 15 | LBO Model | *TBD* | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
-| 16 | Market Regime Clustering | *TBD* | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
-| 17 | Pairs Trading Statistical Arbitrage | *TBD* | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
-| 18 | Merger Model | *TBD* | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
-| 19 | Event-Driven Backtester | *TBD* | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
-| 20 | Implied Volatility Surface Builder | *TBD* | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
+| # | Project Name | Folder | Deliverable Type | Status | Stack | Core Skills Learned | LinkedIn | Portfolio & CV |
+| :- | :----------- | :----- | :--------------- | :----- | :---- | :------------------ | :------- | :------------- |
+| 1 | Industry Deep Dive: Semiconductor Materials & Specialty Electronic Chemicals in India | `semiconductor-materials-india-deep-dive/` | `Report Required` | Completed | Excel + Python (`pandas`, `matplotlib`) + PDF | Value-chain mapping, ISM policy/capex analysis, CAGR modeling, Python charting, executive reporting | Published | Not Updated |
+| 2 | Equity Research Initiation Report (HCL Technologies) | `equity-research-initiation-report/` | `Report Required` | Completed | Excel + Python (`pandas`, `matplotlib`, `openpyxl`, `pytest`) + PDF | 3-statement modeling, DCF & comps valuation, thesis building, `pytest` financial validation, institutional report writing | Published | Not Updated |
+| 3 | Stock Pitch Deck (HCL Technologies) | `stock-pitch-deck/` | `Deck Required` | Completed | Apple Keynote (100% native charts & layout) + PDF | Native Keynote design, slide storytelling, action titles, Football Field valuation visual, pitch framing | Ready to Post | Not Updated |
+| 4 | Comparable Company Valuation (Lupin Ltd) | `comparable-company-valuation/` | `Report Required` | Completed | Excel + Python (`openpyxl`, `matplotlib`, `pytest`) + PDF | Peer screening, EV bridge, ex-subject multiples, Football Field, Screener QA, `pytest` 8/8 | Ready to Post | Not Updated |
+| 5 | Moving Average Crossover Backtester | `moving-average-crossover-backtester/` | `Pure Quant (No PDF)` | Completed | Python (`pandas`, `numpy`, `matplotlib`, `pytest`) + Markdown | Time-series hygiene, leak-free SMA crossover backtesting, tx costs, Sharpe/MaxDD, sensitivity heatmap, `pytest` 9/9 | Ready to Post | Not Updated |
+| 6 | Three Statement Financial Model (Hindustan Unilever Ltd) | `three-statement-financial-model/` | `Model (No PDF)` | Completed | Excel + Python (`openpyxl`, `matplotlib`, `numpy`, `pytest`) | Non-circular 3-statement integration, supporting schedules, `CHOOSE` scenarios, GSK merger normalization, `pytest` 8/8 | Ready to Post | Not Updated |
+| 7 | DCF Valuation Model (Hindustan Unilever Ltd) | `dcf-valuation-model/` | `Model (No PDF)` | Completed | Excel + Python (`openpyxl`, `matplotlib`, `numpy`, `pytest`) + Markdown | Bottom-up WACC, mid-year FCFF DCF, dual TV cross-check, 2D NPV sensitivity, `pytest` 8/8 | Ready to Post | Not Updated |
+| 8 | Portfolio Construction & Optimisation | `portfolio-construction-optimisation/` | `Pure Quant (No PDF)` | In Progress | Python (`pandas`, `numpy`, `scipy`, `matplotlib`, `pytest`) + Markdown | *TBD* | Not Ready | Not Updated |
+| 9 | Portfolio Rebalancer | *TBD* | `Pure Quant (No PDF)` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
+| 10 | Earnings Call Analyser | *TBD* | `Report Required` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
+| 11 | Credit Risk Model | *TBD* | `Pure Quant (No PDF)` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
+| 12 | Fraud Detection Model | *TBD* | `Pure Quant (No PDF)` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
+| 13 | Financial Model Audit | *TBD* | `Report Required` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
+| 14 | Monte Carlo Portfolio Risk | *TBD* | `Pure Quant (No PDF)` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
+| 15 | LBO Model | *TBD* | `Report Required` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
+| 16 | Market Regime Clustering | *TBD* | `Pure Quant (No PDF)` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
+| 17 | Pairs Trading Statistical Arbitrage | *TBD* | `Pure Quant (No PDF)` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
+| 18 | Merger Model | *TBD* | `Report Required` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
+| 19 | Event-Driven Backtester | *TBD* | `Pure Quant (No PDF)` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
+| 20 | Implied Volatility Surface Builder | *TBD* | `Pure Quant (No PDF)` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
 
 ## Cumulative Skill Profile
 
@@ -194,3 +195,25 @@
   - Built live, Wall Street color-coded Excel workbook `model/HINDUNILVR_DCF_Model.xlsx` (`Summary`, `DCF`, `WACC`, `Assumptions`, `Inputs`): `Ke = 10.70%`, `After-Tax Kd = 6.33%`, `WACC = 10.69%` (`99.7%` equity weight), 5-Yr `PV(FCFF) = ₹53,917 Cr`, GGM `₹1,008` (`13.6x` implied EV/EBITDA), Exit Multiple `38.0x` `₹2,359` (`8.6%` implied `g`), Blended `₹1,683` vs. CMP `₹2,104`.
   - Generated 3 `REPORT_DESIGN_SYSTEM.md`-compliant charts (`charts/01..03`), `README.md`, `LEARNING_LOG.md`, and automated `pytest` suite (`8/8` passing in 0.09s with `MODEL_PATH.exists()` guard).
 - **Audit Result:** PASS (LinkedIn-Ready; 0 FAIL, 0 NEEDS WORK; 8/8 `pytest` passing in 0.12s; Chart 2 overlaps fixed & visually verified; all valuation metrics reconciled live) — 2026-12-30
+
+### Portfolio Construction & Optimisation
+- **Folder:** `portfolio-construction-optimisation/`
+- **Status:** In Progress
+- **Started:** 2026-12-31 | **Completed:** *TBD*
+- **LinkedIn:** Not Ready
+- **Portfolio & CV:** Not Updated
+- **Tech Stack:** Python (`pandas`, `numpy`, `scipy`, `matplotlib`, `pytest`) + Markdown (`README.md`, `LEARNING_LOG.md`)
+- **Brief Details:** Personal portfolio project building a reproducible **Modern Portfolio Theory (MPT) Portfolio Construction & Optimisation engine** from scratch in Python — finding optimal asset weights across a diversified multi-asset/Indian equity universe and comparing Equal-Weight, Minimum-Variance, Maximum-Sharpe (Tangency), and Risk-Parity portfolios out-of-sample against a benchmark.
+- **Description:** Clean, modular quant portfolio engine that ingests historical daily price data, computes log/simple returns, expected returns, volatility, and the covariance matrix, solves constrained portfolio optimisation problems (`sum(w) = 1`, long-only `0 <= w <= max_weight`), plots the Efficient Frontier, Capital Market Line (CML), and weight allocations, evaluates **in-sample vs. out-of-sample** performance (avoiding Markowitz overfitting), and verifies every constraint and calculation with automated `pytest` unit tests.
+- **Target Skills:**
+  - Modern Portfolio Theory (MPT) intuition: diversification, correlation vs. covariance, portfolio variance
+  - Computing expected returns, covariance matrices & annualising daily statistics (`252` trading days)
+  - Constrained numerical optimisation with `scipy.optimize.minimize` (SLSQP)
+  - Constructing **Equal-Weight**, **Minimum-Variance**, **Maximum-Sharpe**, and **Risk-Parity** portfolios
+  - Tracing the **Efficient Frontier** & **Capital Market Line (CML)**
+  - In-sample vs. out-of-sample validation (catching Markowitz estimation error / overfitting)
+  - Institutional `REPORT_DESIGN_SYSTEM.md`-compliant visuals & automated `pytest` constraint tests
+- **Decisions & Bugs Solved:**
+  - Project initialized under `portfolio-construction-optimisation/` — 2026-12-31.
+  - Created folder layout (`data/raw/`, `src/`, `charts/`, `tests/`) and saved **11 local OHLCV CSVs** in `data/raw/`: 7 NSE Bhavcopy multi-asset tickers (`NIFTYBEES`, `MID150BEES`, `MON100`, `GOLDBEES`, `SILVERBEES`, `LTGILTBEES`, `EMBASSY`) + 4 split-adjusted Bloomberg CSVs (`NIFTY`, `RELIANCE`, `TCS`, `SBIN`). Verified `get_corporate_actions` (0 splits/bonuses on all 7 NSE tickers; `EMBASSY` has 20 cash distributions, `adjustmentFactor = 1.0`). Common aligned window: `2022-05-10` → `2026-12-14`.
+- **Audit Result:** *Pending*
