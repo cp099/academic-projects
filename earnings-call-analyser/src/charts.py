@@ -199,7 +199,7 @@ def plot_topic_heatmap(topics_df: pd.DataFrame, out_path: Path) -> None:
     ax.set_yticklabels(theme_order, fontsize=8.5, fontweight="bold")
 
     ax.set_title(
-        "Analysts Pressed NIM 2×–3.5× Harder Than Management; Q4 Saw 4.2× Asset-Quality Spike",
+        "Analysts Pressed NIM 1.1×–3.5× Harder Than Management; Q4 Saw 4.2× Asset-Quality Spike",
         loc="left", fontsize=10.2, fontweight="bold", color=NAVY, pad=16,
     )
     ax.text(

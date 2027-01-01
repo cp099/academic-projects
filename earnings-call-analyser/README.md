@@ -75,7 +75,7 @@ python3 -m pytest -v
 
 1. **Tone improved nearly 3× since Q3 FY26:** Prepared Remarks `FinBERT` polarity rose from `+0.052` (Q3 FY26, RBI supervisory review provision quarter) to `+0.144` (Q1 FY27); negative Q&A sentence share fell **>50%** (`11.1% → 5.3%`).
 2. **Hedging spikes off-script:** Uncertainty words jumped **3.1× to 15.3× higher in Q&A** than Prepared Remarks, peaking at `0.884%` in Q4 FY26 Q&A.
-3. **Narrative gap:** Analysts pressed **`NIM & Margins`** `2×–3.5×` harder in Q&A (`3.27–4.10`/1k) than management scripted (`1.18–3.05`/1k), and Q4 FY26 saw a **4.2× spike** in `Asset Quality` Q&A mentions (`1.45 → 6.08`/1k).
+3. **Narrative gap:** Analysts pressed **`NIM & Margins`** `1.1×–3.5×` harder in Q&A (`3.27–4.10`/1k) than management scripted (`1.18–3.05`/1k; `3.5×` Q3 FY26, `1.1×` Q4 FY26, `2.0×` Q1 FY27), and Q4 FY26 saw a **4.2× spike** in `Asset Quality` Q&A mentions (`1.45 → 6.08`/1k).
 
 ### Honest Error Audit (`FinBERT` vs. `Loughran–McDonald`)
 
