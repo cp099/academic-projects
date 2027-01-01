@@ -1,0 +1,7 @@
+quarter,section,sentences,fb_polarity_mean,fb_pos_share_pct,fb_neg_share_pct,fb_neu_share_pct,total_words,lm_pos_pct,lm_neg_pct,lm_unc_pct,lm_net_tone
+ICICIBANK_FY26_Q3,Prepared,120,0.0517,32.5,30.8,36.7,2323,2.497,0.215,0.172,2.282
+ICICIBANK_FY26_Q3,Q&A,235,0.1263,23.8,11.1,65.1,4159,1.779,0.264,0.529,1.515
+ICICIBANK_FY26_Q4,Prepared,113,0.1593,39.8,26.5,33.6,2070,3.092,0.242,0.145,2.85
+ICICIBANK_FY26_Q4,Q&A,236,0.1395,27.1,10.6,62.3,4300,2.07,0.349,0.884,1.721
+ICICIBANK_FY27_Q1,Prepared,110,0.1436,39.1,27.3,33.6,1974,2.837,0.253,0.051,2.584
+ICICIBANK_FY27_Q1,Q&A,207,0.1955,23.7,5.3,71.0,3588,2.23,0.111,0.78,2.118

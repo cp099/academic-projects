@@ -1,0 +1,1022 @@
+quarter,section,lm_net_tone,lm_unc_pct,sentence,fb_label,fb_pos,fb_neg,fb_neu,fb_polarity
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,"Moderator: Ladies and gentlemen, good day and welcome to ICICI Bank Limited Q3-FY2026 Earnings Conference Call.",neutral,0.0728,0.0161,0.9111,0.0568
+ICICIBANK_FY26_Q3,Prepared,3.571,0.0,"As a reminder, all participant lines will be in the listen only mode and there will be an opportunity for you to ask questions after the presentation concludes.",neutral,0.0378,0.0166,0.9455,0.0212
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,"Should you need assistance during this conference call, please signal an operator by pressing “*” then “0” on your touchtone phone.",neutral,0.0411,0.0239,0.935,0.0172
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,Please note that this conference is being recorded.,neutral,0.0202,0.0334,0.9464,-0.0132
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,I now hand the conference over to Mr.,neutral,0.0613,0.0153,0.9234,0.046
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,Sandeep Bakhshi – Managing Director and Chief Executive Officer of ICICI Bank.,neutral,0.0389,0.0201,0.941,0.0188
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,"Thank you, and over to you, sir.",neutral,0.1592,0.0113,0.8295,0.148
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,Bakhshi’s opening remarks Thank you.,positive,0.5266,0.0131,0.4603,0.5134
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,Good evening to all of you and welcome to the ICICI Bank Earnings Call to discuss the results for Q3 of FY2026.,neutral,0.1723,0.0117,0.816,0.1606
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,"Joining us today on this call are Sandeep Batra, Rakesh, Ajay, Anindya and Abhinek.",neutral,0.0576,0.0171,0.9253,0.0404
+ICICIBANK_FY26_Q3,Prepared,10.0,0.0,"At ICICI Bank, our strategic focus continues to be on growing profit before tax excluding treasury through the 360-degree customer centric approach and by serving opportunities across ecosystems and micro-markets.",positive,0.688,0.0068,0.3052,0.6811
+ICICIBANK_FY26_Q3,Prepared,7.143,0.0,We continue to operate within the framework of our values to strengthen our franchise.,positive,0.8604,0.0076,0.132,0.8529
+ICICIBANK_FY26_Q3,Prepared,10.714,3.571,"Maintaining high standards of governance, deepening coverage and enhancing delivery capabilities with a focus on simplicity and operational resilience, are key drivers for our risk calibrated profitable growth.",positive,0.8548,0.0077,0.1375,0.8471
+ICICIBANK_FY26_Q3,Prepared,6.667,0.0,The core operating profit increased by 6.0% year-on-year and 2.5% quarter-on-quarter to 175.13 billion Rupees in this quarter.,positive,0.9558,0.0192,0.025,0.9366
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,The total provisions during the quarter were 25.56 billion Rupees.,neutral,0.0301,0.0391,0.9308,-0.009
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,"This includes additional standard asset provision of 12.83 billion Rupees made pursuant to Reserve Bank of India’s annual supervisory review, which Anindya will explain later on the call.",neutral,0.1076,0.0104,0.8821,0.0972
+ICICIBANK_FY26_Q3,Prepared,4.762,0.0,The profit before tax excluding treasury was 149.57 billion Rupees in this quarter compared to 152.89 billion Rupees in Q3 of last year.,negative,0.0674,0.9161,0.0165,-0.8487
+ICICIBANK_FY26_Q3,Prepared,5.263,0.0,The profit after tax was 113.18 billion Rupees in this quarter compared to 117.92 billion Rupees in Q3 of last year.,negative,0.0673,0.9151,0.0175,-0.8478
+ICICIBANK_FY26_Q3,Prepared,9.091,0.0,Average deposits grew by 8.7% year-on-year and 1.8% sequentially and average current and savings account deposits grew by 8.9% year-on-year and 1.5% sequentially in this quarter.,positive,0.9355,0.0233,0.0412,0.9122
+ICICIBANK_FY26_Q3,Prepared,11.765,0.0,The Bank continued to see healthy growth in current account deposits and individual term and savings deposits.,positive,0.9536,0.0174,0.029,0.9362
+ICICIBANK_FY26_Q3,Prepared,11.111,0.0,"Total deposits grew by 9.2% year-on-year and 2.9% sequentially at December 31, 2025.",positive,0.9074,0.0118,0.0808,0.8956
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,The Bank’s average LCR for the quarter was about 126%.,neutral,0.0282,0.1336,0.8382,-0.1054
+ICICIBANK_FY26_Q3,Prepared,6.25,0.0,"The domestic loan portfolio grew by 11.5% year-on-year and 4.0% sequentially at December 31, 2025 compared to 10.6% and 3.3% at September 30, 2025.",positive,0.948,0.0318,0.0203,0.9162
+ICICIBANK_FY26_Q3,Prepared,11.111,0.0,The retail loan portfolio grew by 7.2% year-on-year and 1.9% sequentially.,positive,0.9521,0.0179,0.03,0.9343
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,"Including non-fund based outstanding, the retail portfolio was 42.2% of the total portfolio.",neutral,0.0228,0.0432,0.9341,-0.0204
+ICICIBANK_FY26_Q3,Prepared,12.5,0.0,The rural portfolio grew by 4.9% year-on-year and 7.2% sequentially.,positive,0.9453,0.0172,0.0375,0.9281
+ICICIBANK_FY26_Q3,Prepared,11.111,0.0,The business banking portfolio grew by 22.8% year-on-year and 4.7% sequentially.,positive,0.9511,0.0167,0.0322,0.9344
+ICICIBANK_FY26_Q3,Prepared,11.111,0.0,The domestic corporate portfolio grew by 5.6% year-on-year and 6.5% sequentially.,positive,0.952,0.0184,0.0296,0.9335
+ICICIBANK_FY26_Q3,Prepared,6.25,0.0,"The overall loan portfolio including the international branches portfolio grew by 11.5% year-on-year and 4.1% sequentially at December 31, 2025.",positive,0.9394,0.014,0.0466,0.9254
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,"The overseas loan portfolio was 2.4% of the overall loan book at December 31, 2025.",neutral,0.0199,0.0455,0.9345,-0.0256
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,"The net NPA ratio was 0.37% at December 31, 2025 compared to 0.39% at September 30, 2025 and 0.42% at December 31, 2024.",negative,0.0691,0.9102,0.0207,-0.841
+ICICIBANK_FY26_Q3,Prepared,-5.882,0.0,"During the quarter, there were net additions of 20.74 billion Rupees to gross NPAs, excluding write-offs and sale.",positive,0.663,0.0204,0.3165,0.6426
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,"The provisioning coverage ratio on non-performing loans was 75.4% at December 31, 2025.",neutral,0.0714,0.0163,0.9123,0.0551
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,"In addition, the Bank continues to hold contingency provisions of 131.00 billion Rupees or about 0.9% of total advances at December 31, 2025.",neutral,0.0643,0.0214,0.9142,0.0429
+ICICIBANK_FY26_Q3,Prepared,3.704,0.0,"The capital position of the Bank continued to be strong with a CET-1 ratio of 16.46% and total capital adequacy ratio of 17.34% at December 31, 2025, including profits for 9M-2026.",positive,0.9416,0.0141,0.0443,0.9275
+ICICIBANK_FY26_Q3,Prepared,15.789,5.263,"Looking ahead, we see many opportunities to drive risk calibrated profitable growth and grow market share across key segments.",positive,0.89,0.0072,0.1028,0.8828
+ICICIBANK_FY26_Q3,Prepared,8.0,0.0,"We remain focused on maintaining a strong balance sheet, prudent provisioning and healthy levels of capital while delivering sustainable and predictable returns to our shareholders.",positive,0.8301,0.0092,0.1608,0.8209
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,I now hand the call over to Anindya.,neutral,0.043,0.0124,0.9446,0.0306
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,"Anindya’s opening remarks Thank you, Sandeep.",positive,0.4956,0.0133,0.4911,0.4824
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,Let me first talk about the additional standard asset provisions.,neutral,0.0474,0.0157,0.9369,0.0317
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,"Following its annual supervisory review, RBI has directed the Bank to make a standard asset provision of 12.83 billion Rupees in respect of a portfolio of agricultural priority sector credit facilities wherein the terms of the facilities were found to be not fully compliant with the regulatory requirements for classification as agricultural priority sector lending.",neutral,0.2324,0.3158,0.4518,-0.0833
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,There is no change in asset classification or in the terms and conditions applicable to the borrowers or in the repayment behaviour of borrowers as per these terms.,neutral,0.0225,0.0237,0.9538,-0.0012
+ICICIBANK_FY26_Q3,Prepared,0.0,4.762,The Bank has been originating this portfolio over some years and will work to bring it in conformity with regulatory expectations.,positive,0.7145,0.0076,0.2779,0.7068
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,This additional standard asset provision will continue until the loans are repaid or renewed in conformity with the PSL classification guidelines.,neutral,0.1637,0.0096,0.8267,0.154
+ICICIBANK_FY26_Q3,Prepared,11.765,0.0,"I will now talk about loan growth, credit quality, P&L details and the performance of subsidiaries.",neutral,0.0372,0.0159,0.9469,0.0213
+ICICIBANK_FY26_Q3,Prepared,20.0,0.0,Loan growth Sandeep covered the loan growth across various segments.,neutral,0.1651,0.0095,0.8254,0.1556
+ICICIBANK_FY26_Q3,Prepared,13.333,0.0,"Coming to the growth across retail products, the mortgage portfolio grew by 11.1% year-on-year and 3.2% sequentially.",positive,0.9501,0.0164,0.0336,0.9337
+ICICIBANK_FY26_Q3,Prepared,14.286,0.0,Auto loans grew by 0.7% year-on-year and 0.9% sequentially.,positive,0.9474,0.0237,0.0289,0.9237
+ICICIBANK_FY26_Q3,Prepared,9.091,0.0,The commercial vehicles and equipment portfolio grew by 7.9% year-on-year and 3.2% sequentially.,positive,0.9534,0.0182,0.0284,0.9352
+ICICIBANK_FY26_Q3,Prepared,14.286,0.0,Personal loans grew by 2.4% year-on-year and 1.7% sequentially.,positive,0.9487,0.0209,0.0305,0.9278
+ICICIBANK_FY26_Q3,Prepared,-11.111,0.0,The credit card portfolio declined by 3.5% year-on-year and 6.7% sequentially.,negative,0.0087,0.9751,0.0163,-0.9664
+ICICIBANK_FY26_Q3,Prepared,13.333,0.0,"During the quarter, we saw improved growth trends across the mortgage, rural and corporate portfolios.",positive,0.9576,0.0186,0.0238,0.939
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,"The sequential decline in the credit card portfolio was due to high festive spends towards the end of the previous quarter, which had resulted in high sequential book growth in that quarter, and saw repayments in the current quarter.",negative,0.0158,0.9675,0.0168,-0.9517
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,"Within the corporate portfolio: • The total outstanding to NBFCs and HFCs was 791.18 billion Rupees at December 31, 2025 compared to 794.33 billion Rupees at September 30, 2025.",negative,0.1061,0.8699,0.024,-0.7638
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,"The total outstanding loans to NBFCs and HFCs were about 4.3% of our advances at December 31, 2025.",neutral,0.0196,0.0318,0.9486,-0.0122
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,"• The builder portfolio including construction finance, lease rental discounting, term loans and working capital was 680.83 billion Rupees at December 31, 2025 compared to 635.83 billion Rupees at September 30, 2025.",negative,0.0699,0.9132,0.0169,-0.8434
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,The builder loan portfolio was 4.3% of our total loan portfolio.,neutral,0.0217,0.0419,0.9365,-0.0202
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,Our portfolio largely comprises well-established builders and this is also reflected in the sequential increase in the portfolio.,positive,0.9324,0.0136,0.054,0.9188
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,"About 1.1% of the builder portfolio at December 31, 2025 was either rated BB and below internally or was classified as non-performing.",neutral,0.0189,0.1236,0.8575,-0.1047
+ICICIBANK_FY26_Q3,Prepared,4.545,0.0,Credit quality The gross NPA additions were 53.56 billion Rupees in the current quarter compared to 60.85 billion Rupees in Q3 of last year.,negative,0.0607,0.9248,0.0145,-0.864
+ICICIBANK_FY26_Q3,Prepared,-3.846,0.0,"Recoveries and upgrades from gross NPAs, excluding write-offs and sale, were 32.82 billion Rupees in the current quarter compared to 33.92 billion Rupees in Q3 of last year.",negative,0.131,0.8522,0.0168,-0.7212
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,The net additions to gross NPAs were 20.74 billion Rupees in the current quarter compared to 26.93 billion Rupees in Q3 of last year.,negative,0.1588,0.8232,0.0181,-0.6644
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,The gross NPA additions from the retail and rural portfolios were 42.77 billion Rupees in the current quarter compared to 53.04 billion Rupees in Q3 of last year.,negative,0.0931,0.8866,0.0203,-0.7935
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,There were gross NPA additions of about 7.36 billion Rupees from the kisan credit card portfolio in the current quarter compared to 7.14 billion Rupees in Q3 of last year.,negative,0.1763,0.782,0.0417,-0.6057
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,We typically see higher NPA additions from the kisan credit card portfolio in the first and third quarter of a fiscal year.,positive,0.919,0.0492,0.0318,0.8699
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,Recoveries and upgrades from the retail and rural portfolios were 25.39 billion Rupees in the current quarter compared to 27.86 billion Rupees in Q3 of last year.,negative,0.1061,0.8745,0.0194,-0.7684
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,The net additions to gross NPAs in the retail and rural portfolios were 17.38 billion Rupees in the current quarter compared to 25.18 billion Rupees in Q3 of last year.,negative,0.1834,0.7908,0.0258,-0.6075
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,The gross NPA additions from the corporate and business banking portfolios were 10.79 billion Rupees in the current quarter compared to 7.81 billion Rupees in Q3 of last year.,negative,0.106,0.8719,0.0221,-0.766
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,Recoveries and upgrades from the corporate and business banking portfolios were 7.43 billion Rupees in the current quarter compared to 6.06 billion Rupees in Q3 of last year.,negative,0.0954,0.8851,0.0195,-0.7898
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,There were net additions to gross NPAs of 3.36 billion Rupees in the current quarter in the corporate and business banking portfolios compared to 1.75 billion Rupees in Q3 of last year.,positive,0.8307,0.1414,0.0279,0.6893
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,The gross NPAs written off during the quarter were 20.46 billion Rupees.,negative,0.0083,0.9539,0.0378,-0.9456
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,"Further, there was sale of NPAs of 1.20 billion Rupees for cash in the current quarter.",neutral,0.0791,0.0173,0.9035,0.0618
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,"The non-fund based outstanding to borrowers classified as non-performing was 22.29 billion Rupees as of December 31, 2025.",neutral,0.0189,0.0517,0.9294,-0.0327
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,"The loans and non-fund based outstanding to performing corporate borrowers rated BB and below was 33.92 billion Rupees at December 31, 2025.",neutral,0.0236,0.0413,0.9351,-0.0177
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,"This portfolio was about 0.2% of our advances at December 31, 2025.",neutral,0.0191,0.0528,0.9281,-0.0337
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,"The total fund based outstanding to all standard borrowers under resolution as per various guidelines were 16.66 billion Rupees or about 0.1% of the total loan portfolio at December 31, 2025.",neutral,0.022,0.0366,0.9414,-0.0145
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,"At the end of December, the total provisions, other than specific provisions on fund-based outstanding to borrowers classified as non-performing, were 226.57 billion Rupees or 1.5% of loans.",neutral,0.0253,0.0525,0.9221,-0.0272
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,"This includes the contingency provisions of 131.00 billion Rupees as well as general provision on standard assets, provisions held for non-fund based outstanding to borrowers classified as non-performing, fund and non-fund based outstanding to standard borrowers under resolution and BB and below portfolio.",neutral,0.0236,0.0272,0.9492,-0.0035
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,These provisions do not include additional standard asset provision as directed by RBI in respect of a portfolio of agricultural priority sector credit facilities.,neutral,0.0364,0.0168,0.9468,0.0196
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,Moving on to the P&L details: C.,neutral,0.0263,0.0263,0.9474,0.0
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,P&L details Net interest income increased by 7.7% year-on-year and 1.9% sequentially to 219.32 billion Rupees in this quarter.,positive,0.9544,0.0203,0.0252,0.9341
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,The net interest margin was 4.30% in this quarter compared to 4.30% in the previous quarter and 4.25% in Q3 of last year.,negative,0.1234,0.8574,0.0193,-0.734
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,The cost of deposits was 4.55% in this quarter compared to 4.64% in the previous quarter and 4.91% in Q3 of last year.,negative,0.0383,0.941,0.0207,-0.9027
+ICICIBANK_FY26_Q3,Prepared,3.448,0.0,The benefit of interest on tax refund was 1 basis point in the current quarter compared to nil in the previous quarter and 1 basis point in Q3 of last year.,negative,0.29,0.6304,0.0796,-0.3405
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,"Of the total domestic loans, interest rates on about 56% of the loans are linked to the repo rate and other external benchmarks, 13% to MCLR and other older benchmarks and the remaining 31% of loans have fixed interest rates.",neutral,0.0296,0.027,0.9434,0.0026
+ICICIBANK_FY26_Q3,Prepared,6.25,0.0,"Non-interest income, excluding treasury, grew by 12.4% year-on-year and 2.3% sequentially to 75.25 billion Rupees in Q3 of FY2026.",positive,0.9461,0.0196,0.0343,0.9265
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,• Fee income increased by 6.3% year-on-year and 1.2% sequentially to 65.72 billion Rupees in this quarter.,positive,0.9544,0.0184,0.0272,0.936
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,"Fees from retail, rural and business banking customers constituted about 78% of the total fees in this quarter.",neutral,0.0317,0.0332,0.9351,-0.0015
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,• Dividend income from subsidiaries was 6.81 billion Rupees in this quarter compared to 8.10 billion Rupees in the previous quarter and 5.09 billion Rupees in Q3 of last year.,negative,0.0948,0.8891,0.0161,-0.7943
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,The year-on-year increase in dividend income was primarily due to receipt of interim dividend from ICICI Securities On Costs: The Bank’s operating expenses increased by 13.2% year-on-year and 1.2% sequentially in this quarter.,positive,0.954,0.0253,0.0207,0.9288
+ICICIBANK_FY26_Q3,Prepared,0.0,3.571,"Employee expenses increased by 12.5% year-on-year and 1.8% sequentially in this quarter, including the impact of 1.45 billion Rupees of provisions on an estimated basis pursuant to the new Labour Codes.",positive,0.8641,0.1143,0.0216,0.7498
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,Non-employee expenses increased by 13.6% year-on-year and 0.8% sequentially in this quarter.,positive,0.9225,0.0582,0.0194,0.8643
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,Our branch count has increased by 402 in 9M of the current year.,positive,0.9555,0.0162,0.0283,0.9394
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,"We had 7,385 branches as of December 31, 2025.",neutral,0.0315,0.0167,0.9518,0.0149
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,The technology expenses were about 11% of our operating expenses in 9M of the current year.,neutral,0.0415,0.1436,0.8149,-0.1021
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,The total provisions during the quarter were 25.56 billion Rupees.,neutral,0.0301,0.0391,0.9308,-0.009
+ICICIBANK_FY26_Q3,Prepared,3.03,0.0,"Excluding the additional standard asset provision, the total provisions were 12.73 billion Rupees or 7.3% of core operating profit and 0.36% of average advances compared to the provisions of 12.27 billion Rupees in Q3 of last year.",negative,0.2222,0.7014,0.0764,-0.4793
+ICICIBANK_FY26_Q3,Prepared,4.762,0.0,The profit before tax excluding treasury was 149.57 billion Rupees in this quarter compared to 152.89 billion Rupees in Q3 of last year.,negative,0.0674,0.9161,0.0165,-0.8487
+ICICIBANK_FY26_Q3,Prepared,2.439,0.0,There was a treasury loss of 1.57 billion Rupees in Q3 of the current year as compared to gain of 2.20 billion Rupees in Q2 of current year and gain of 3.71 billion Rupees in Q3 of the previous year primarily reflecting market movements.,negative,0.0434,0.9428,0.0138,-0.8995
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,The tax expense was 34.82 billion Rupees in this quarter compared to 38.68 billion Rupees in the corresponding quarter last year.,negative,0.0432,0.9414,0.0154,-0.8982
+ICICIBANK_FY26_Q3,Prepared,5.263,0.0,The profit after tax was 113.18 billion Rupees in this quarter compared to 117.92 billion Rupees in Q3 of last year.,negative,0.0673,0.9151,0.0175,-0.8478
+ICICIBANK_FY26_Q3,Prepared,5.0,0.0,"Adjusting for additional standard asset provisioning, the profit before tax excluding treasury would have increased by 6.2% year on year to 162.40 billion Rupees and similarly, profit after tax would have increased by 4.1% year on year to 122.80 billion Rupees in this quarter.",positive,0.9506,0.0157,0.0337,0.9349
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,Return on average assets and standalone RoE would have been 2.3% and 15.5% respectively in this quarter.,neutral,0.0289,0.0946,0.8764,-0.0657
+ICICIBANK_FY26_Q3,Prepared,4.545,0.0,Consolidated results The consolidated profit after tax was 125.38 billion Rupees in this quarter compared to 128.83 billion Rupees in Q3 of last year.,negative,0.0961,0.8871,0.0168,-0.791
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,The details of the financial performance of key subsidiaries are covered in slides 33 to 36 and 55 to 60 in the investor presentation.,neutral,0.0203,0.0316,0.9481,-0.0113
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,"The annualised premium equivalent of ICICI Life was 68.11 billion Rupees in nine months ended December 31, 2025 compared to 69.05 billion Rupees in nine months of last year.",negative,0.15,0.8286,0.0214,-0.6785
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,"The value of new business increased to 16.64 billion Rupees in nine months ended December 31, 2025 from 15.75 billion Rupees in nine months of last year.",positive,0.9456,0.0258,0.0286,0.9198
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,"The value of new business margin was 24.4% in nine months ended December 31, 2025 compared to 22.8% in FY2025 and in nine months of last year.",negative,0.1111,0.8663,0.0226,-0.7552
+ICICIBANK_FY26_Q3,Prepared,2.5,0.0,"The profit after tax of ICICI Life was 9.92 billion Rupees in nine months ended December 31, 2025 compared to 8.03 billion Rupees in nine months of last year and 3.90 billion Rupees in this quarter compared to 3.26 billion Rupees in Q3 of last year.",negative,0.0614,0.9215,0.0171,-0.8601
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,Gross Direct Premium Income of ICICI General increased to 70.41 billion Rupees in this quarter from 62.14 billion Rupees in Q3 of last year.,positive,0.9515,0.0247,0.0238,0.9268
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,The combined ratio stood at 104.5% in this quarter compared to 102.7% in Q3 of last year.,negative,0.3838,0.5885,0.0277,-0.2046
+ICICIBANK_FY26_Q3,Prepared,5.263,0.0,The profit after tax was 6.59 billion Rupees in this quarter compared to 7.24 billion Rupees in Q3 of last year.,negative,0.0538,0.9296,0.0166,-0.8758
+ICICIBANK_FY26_Q3,Prepared,3.846,0.0,"The profit after tax of ICICI AMC, as per Ind AS, was 9.17 billion Rupees in this quarter compared to 6.32 billion Rupees in Q3 of last year.",negative,0.0596,0.9194,0.0211,-0.8598
+ICICIBANK_FY26_Q3,Prepared,3.333,0.0,"The profit after tax of ICICI Securities, as per Ind AS on a consolidated basis, was 4.75 billion Rupees in this quarter compared to 5.04 billion Rupees in Q3 of last year.",negative,0.0908,0.887,0.0222,-0.7962
+ICICIBANK_FY26_Q3,Prepared,4.0,0.0,ICICI Bank Canada had a profit after tax of 5.4 million Canadian dollars in this quarter compared to 19.6 million Canadian dollars in Q3 of last year.,negative,0.1161,0.8649,0.019,-0.7487
+ICICIBANK_FY26_Q3,Prepared,4.0,0.0,ICICI Bank UK had a profit after tax of 5.0 million US dollars in this quarter compared to 5.1 million US dollars in Q3 of last year.,negative,0.1843,0.7955,0.0201,-0.6112
+ICICIBANK_FY26_Q3,Prepared,3.571,0.0,"As per Ind AS, ICICI Home Finance had a profit after tax of 1.95 billion Rupees in the current quarter compared to 2.03 billion Rupees in Q3 of last year.",negative,0.2875,0.6908,0.0217,-0.4033
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,"With this, we conclude our opening remarks and we will now be happy to take your questions.",neutral,0.0835,0.0125,0.904,0.0711
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,Moderator: Thank you very much.,positive,0.7691,0.0124,0.2186,0.7567
+ICICIBANK_FY26_Q3,Prepared,0.0,0.0,We will now begin the question-and-answer session.,neutral,0.0283,0.0257,0.946,0.0025
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,take our first question from the line of Mahrukh Adajania from Nuvama.,neutral,0.0457,0.0267,0.9277,0.019
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,Mahrukh Adajania: My first question is on the standard asset provision.,neutral,0.0472,0.0202,0.9326,0.027
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"So, what is the size of the portfolio on which these provisions were to be made?",neutral,0.0227,0.0389,0.9384,-0.0163
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,And what will be the impact on operating expenses now that you have that much lower priority portfolio?,neutral,0.0306,0.3093,0.6601,-0.2787
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"Also, what was the classification issue?",neutral,0.0282,0.137,0.8348,-0.1088
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"As in, I mean, what was non-compliant about the classification?",neutral,0.0393,0.0932,0.8674,-0.0539
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"So, that's my first question.",neutral,0.0533,0.0385,0.9082,0.0148
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,And my second question is on margins.,neutral,0.0428,0.0447,0.9126,-0.0019
+ICICIBANK_FY26_Q3,Q&A,16.667,0.0,"So, obviously, margins are held steady.",positive,0.9411,0.0267,0.0322,0.9145
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,There is a rate cut and there is again aggressive competition in mortgage pricing.,positive,0.801,0.1387,0.0603,0.6623
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"So, how do you view your margins from here on?",neutral,0.0723,0.0135,0.9142,0.0588
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"Is there some amount of deposit repricing still left, which will help hold up margins at these levels in the near future?",positive,0.735,0.021,0.244,0.7141
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"So, those were my questions.",neutral,0.0496,0.0774,0.873,-0.0278
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"Anindya Banerjee: So, coming to the first set of questions, I think, as we have said, following the supervisory review, the regulator has directed us to make this provision of Rs.",neutral,0.1091,0.0181,0.8728,0.0909
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"12.83 billion, and that is what has been communicated and we have made it.",neutral,0.185,0.012,0.803,0.173
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"The underlying portfolio that we need to work out and resolve in terms of ensuring conformity with the PSL guidelines would be between, Rs.",neutral,0.0741,0.0106,0.9153,0.0635
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,200 to 250 billion or so.,neutral,0.0356,0.0313,0.9331,0.0043
+ICICIBANK_FY26_Q3,Q&A,0.0,3.03,"And as far as the cost aspect is concerned, we will be working to bring this portfolio into conformity with the regulatory expectations and thereby minimize both the provisioning and the PSL impact.",positive,0.7606,0.0099,0.2295,0.7507
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"On the underlying issues, I think those are really observations made by the regulator as part of its inspection process.",neutral,0.0332,0.0653,0.9016,-0.0321
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"So, we wouldn't want to go into those details, but the outcomes are what we have reported.",neutral,0.0347,0.0315,0.9339,0.0032
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"Coming to your next question on margin, as you rightly said, if we look at the current quarter, Q3, which has gone by, we did have the impact of repricing of loans, both on account of repo and MCLR.",neutral,0.3374,0.0736,0.589,0.2638
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,And we also had the seasonally higher non-accrual impact on the KCC NPAs.,negative,0.0848,0.8784,0.0368,-0.7937
+ICICIBANK_FY26_Q3,Q&A,5.882,0.0,This was offset by some amount of deposit repricing and also the benefit of the CRR cut.,positive,0.9364,0.0307,0.0329,0.9057
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"If we look ahead into Q4, I think that level of non-accrual will not be there.",neutral,0.0952,0.1934,0.7114,-0.0983
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"We will see the impact of the repo repricing as well as MCLR on the floating rate loan book, the repo cut which happened in December in particular.",neutral,0.0514,0.0879,0.8607,-0.0365
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"But at the same time, we should continue to see some amount of repricing of the retail deposits.",positive,0.8917,0.0107,0.0976,0.8811
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"So, overall, we would stay with our view that the NIM should be range-bound from here on.",neutral,0.0975,0.0246,0.878,0.0729
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,We'll take our next question from the line of Rikin Shah from IIFL Capital.,neutral,0.0355,0.0241,0.9404,0.0114
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,Rikin Shah: I had three questions.,neutral,0.0588,0.0343,0.907,0.0245
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"So, the first one is on, I just wanted to understand, was there any additional PSL cost due to the declassification of this agri-loans as non-PSL?",neutral,0.0321,0.1023,0.8656,-0.0702
+ICICIBANK_FY26_Q3,Q&A,0.0,4.545,Was there any cost in the P&L this quarter or any potential cost in operating expenses in the quarters to come?,negative,0.0255,0.696,0.2785,-0.6705
+ICICIBANK_FY26_Q3,Q&A,14.286,0.0,The second one is on the growth.,neutral,0.0408,0.0331,0.9262,0.0077
+ICICIBANK_FY26_Q3,Q&A,13.043,0.0,"So, just wanted to get a sense, are you seeing any momentum of growth improving, i.e., even on month-on-month basis during Q3?",positive,0.7186,0.0297,0.2517,0.6889
+ICICIBANK_FY26_Q3,Q&A,13.636,9.091,"And would you expect now the growth to improve from the current levels, within the constraints of your quality and risk framework?",positive,0.9346,0.0089,0.0566,0.9257
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"And the third one, specifically on the credit card.",neutral,0.0293,0.0284,0.9423,0.0008
+ICICIBANK_FY26_Q3,Q&A,9.091,0.0,"So, what is weighing on the overall credit card book growth?",neutral,0.044,0.3068,0.6492,-0.2628
+ICICIBANK_FY26_Q3,Q&A,-4.0,0.0,"Is it merely a decline in the share of transactor loans following the festive pick-up in Q2, or there is more to read into it?",negative,0.0512,0.7951,0.1537,-0.7439
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"Anindya Banerjee: So, first, in general, the cost of PSL compliance has been going up.",positive,0.7285,0.1663,0.1052,0.5623
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"We do meet a part of our PSL obligations by buying the priority sector lending certificates, and the cost of those has steadily gone up over the last few quarters.",positive,0.9104,0.0485,0.0411,0.8618
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"So, part of the increase, for example, or the level of operating expenses over the last couple of quarters has been due to that.",neutral,0.1417,0.1797,0.6787,-0.038
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,But I would say that is not being done specifically in the context of this regulatory observation.,neutral,0.0376,0.0301,0.9323,0.0075
+ICICIBANK_FY26_Q3,Q&A,3.333,0.0,That is something we keep looking at on a totality basis and analysing what is the most efficient thing to do in terms of meeting the priority sector lending requirements.,neutral,0.1082,0.0121,0.8797,0.096
+ICICIBANK_FY26_Q3,Q&A,0.0,3.125,"As far as this particular observation is concerned, as I said, we would be working to kind of bring this portfolio into conformity with the regulatory expectations and thereby minimize the impact.",neutral,0.3225,0.0147,0.6628,0.3078
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"And so, I would not want to call out any additional cost, etc.",neutral,0.0362,0.0539,0.9098,-0.0177
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"We will assess it in totality and see where we go, and try to absorb it in the P&L.",neutral,0.1189,0.0101,0.871,0.1088
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"So, that was the first one.",neutral,0.0641,0.0503,0.8857,0.0138
+ICICIBANK_FY26_Q3,Q&A,16.667,0.0,Your second question was on growth.,neutral,0.0462,0.065,0.8888,-0.0188
+ICICIBANK_FY26_Q3,Q&A,10.0,0.0,"So, clearly we have seen a pickup in the sequential growth rate in the fourth quarter vis-à-vis the third quarter, despite the rundown in cards, which I will come to separately, certainly there has been a pickup in momentum.",positive,0.5299,0.381,0.0891,0.1489
+ICICIBANK_FY26_Q3,Q&A,8.333,0.0,And we see that momentum sustaining into the fourth quarter as well.,positive,0.9346,0.0153,0.0501,0.9194
+ICICIBANK_FY26_Q3,Q&A,4.167,0.0,"Even the year-on-year growth rate, which is impacted by the trailing four quarters has picked up in the current quarter, reflecting more recent trends.",positive,0.9518,0.0289,0.0193,0.923
+ICICIBANK_FY26_Q3,Q&A,0.0,9.091,And I would expect that to continue into Q4 as well.,neutral,0.3131,0.0159,0.671,0.2972
+ICICIBANK_FY26_Q3,Q&A,6.452,0.0,"On the credit card specifically, we had a very strong book growth sequentially in Q2 because of the last week festive spends, which were billed and repaid in the current quarter.",positive,0.9459,0.022,0.032,0.9239
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"So, that is the main reason for the movement in the current quarter.",neutral,0.1426,0.1226,0.7348,0.02
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,We feel that the book should grow from here on.,positive,0.784,0.0073,0.2087,0.7767
+ICICIBANK_FY26_Q3,Q&A,9.524,0.0,"In both credit cards and PL, one thing, as we have been saying, that the quality of credit has certainly improved.",positive,0.9308,0.0133,0.0559,0.9174
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"So, if you look at our aggregate retail NPLs, excluding the KCC, have come down in terms of NPL formation.",negative,0.0154,0.9545,0.0301,-0.9391
+ICICIBANK_FY26_Q3,Q&A,15.385,0.0,And we are pretty comfortable with the quality now across secured and unsecured.,positive,0.8102,0.0088,0.181,0.8013
+ICICIBANK_FY26_Q3,Q&A,8.333,0.0,"In personal loans also, a very small uptick, but there has been an uptick in Q3 on the year-on-year growth and the sequential growth.",positive,0.9183,0.0333,0.0484,0.885
+ICICIBANK_FY26_Q3,Q&A,10.0,0.0,"So, we are quite positive on what we are underwriting.",positive,0.7605,0.0109,0.2286,0.7497
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,And it's a question of leveraging our franchise to grow these businesses.,neutral,0.1945,0.0102,0.7953,0.1843
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"Of course, there is price competition across the board, but that's something we will have to keep optimizing and managing.",neutral,0.1911,0.0142,0.7948,0.1769
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"Rikin Shah: So, just a clarification on the first one.",neutral,0.0288,0.0323,0.9389,-0.0035
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"While you are not calling out any additional operating expenses-related costs due to this regulatory observation, there would be this Rs.",neutral,0.0919,0.0736,0.8345,0.0183
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,200 billion-250 billion of the loans which are now declassified as PSL.,neutral,0.0181,0.1209,0.861,-0.1027
+ICICIBANK_FY26_Q3,Q&A,-5.882,0.0,"So, to meet that shortfall, would you be requiring to do more of RIDF bonds or PSLC?",neutral,0.048,0.0175,0.9345,0.0306
+ICICIBANK_FY26_Q3,Q&A,-4.545,0.0,Or do you think that the organic PSL generation itself will take care of the shortfall and hence no additional cost impact?,neutral,0.0827,0.0171,0.9002,0.0657
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"Anindya Banerjee: So, the first step is that we will work to bring this portfolio into conformity with the PSL requirements.",neutral,0.4893,0.0103,0.5005,0.479
+ICICIBANK_FY26_Q3,Q&A,-7.692,0.0,And that is how we will minimize the shortfall and the impact thereof.,neutral,0.0945,0.0204,0.8852,0.0741
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,That would be the first objective.,neutral,0.0511,0.0161,0.9329,0.035
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"Thereafter, we will assess overall, as we do in any case on an ongoing basis, that to the extent after organic and inorganic generation of priority sector loans, whether we should buy PSLCs or we can live with some amount of RIDF call, that is an analysis that we anyway do on an ongoing basis.",neutral,0.1242,0.012,0.8638,0.1122
+ICICIBANK_FY26_Q3,Q&A,10.0,0.0,"And over the years, we have improved our PSL compliance.",positive,0.9561,0.0144,0.0294,0.9417
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"So, our RIDF book outstanding currently, on a relatively larger balance sheet, is down to one-third of its peak levels.",negative,0.0079,0.9712,0.0209,-0.9633
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"Rikin Shah: Got it, sir.",neutral,0.1501,0.0117,0.8381,0.1384
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,Next question is from the line of Kunal Shah from Citigroup.,neutral,0.029,0.0393,0.9316,-0.0103
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"Kunal Shah: A couple of questions, sorry, again, to harp upon on the credit card side.",neutral,0.0672,0.0593,0.8735,0.008
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"But even now, when we look at the portfolio, it is almost at a similar level to where we were in June.",neutral,0.081,0.0569,0.8621,0.0241
+ICICIBANK_FY26_Q3,Q&A,8.333,0.0,"In fact, like hardly any growth out there over and above June.",neutral,0.0663,0.0474,0.8862,0.0189
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,And this kind of a trend we had not seen in the earlier years during the festive wherein it tends to run down.,negative,0.0253,0.8063,0.1684,-0.781
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"So, any particular cohort or maybe like the transactor proportion significantly going up, which is leading to this?",neutral,0.1869,0.2347,0.5785,-0.0478
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"Anindya Banerjee: So, the transactor portion has gone up for across most players.",positive,0.9386,0.0137,0.0477,0.9249
+ICICIBANK_FY26_Q3,Q&A,7.143,0.0,"In our case, there is nothing specific other than the fact that we had an unusually strong growth in Q2, and that has got an offset in Q3.",positive,0.9355,0.0236,0.0409,0.9118
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,Kunal Shah: But how should we compare it with first quarter or maybe Q4 end?,neutral,0.0449,0.0408,0.9143,0.0041
+ICICIBANK_FY26_Q3,Q&A,-3.333,0.0,"Because since Q4 end also, there is a decline in the portfolio, and even from first quarter, it has just been flat over two quarters, despite this trend going up?",negative,0.0272,0.9381,0.0347,-0.9109
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"Anindya Banerjee: See, as we have said in the past, we are not looking at credit card just as a product portfolio in itself, but really as part of an overall customer offering, and most of our new launches are aimed at enriching the offering to attract good customers and really be able to bank them on a 360 basis.",neutral,0.4169,0.009,0.5741,0.4079
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"But as I said, in this quarter, the book decline is more one-off and we should see it gradually improve from here on.",positive,0.9244,0.0402,0.0354,0.8842
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"And secondly, on the corporate side, so significant traction on a quarter-on-quarter basis.",neutral,0.3116,0.0104,0.678,0.3012
+ICICIBANK_FY26_Q3,Q&A,8.824,2.941,"And within the risk framework or maybe on a risk-calibrated operating profit level, earlier it was thought that maybe PSU entities would not be giving us that kind of a benefit or operating profit.",neutral,0.0989,0.0316,0.8695,0.0673
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,And we are seeing the increase in the BBB proportion as well.,positive,0.954,0.0177,0.0284,0.9363
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"No doubt you have earlier alluded that, that's because of the business banking.",neutral,0.0625,0.0578,0.8796,0.0047
+ICICIBANK_FY26_Q3,Q&A,4.762,0.0,But is the larger part of the growth on the corporate also coming in that segment of BBB or not really?,neutral,0.0586,0.0166,0.9248,0.042
+ICICIBANK_FY26_Q3,Q&A,2.5,0.0,"If we look at our approach to the corporate sector - to the corporate loan growth, one, corporates are well-funded and have multiple sources of funding, to the extent that they are accessing bank funding, we are very happy to participate.",positive,0.6263,0.0084,0.3652,0.6179
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,It has been very price competitive.,neutral,0.2273,0.1431,0.6296,0.0841
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"So, we do look at what is the overall relationship with the corporate.",neutral,0.035,0.0234,0.9416,0.0115
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"And wherever we have a franchise and we want to build a franchise, we do participate quite actively.",neutral,0.3474,0.0091,0.6435,0.3383
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,One of the things that has changed maybe relative to the past couple of quarters is kind of the settling of the benchmark because a lot of the lending is happening at external benchmark linked rates.,neutral,0.0869,0.1588,0.7543,-0.0719
+ICICIBANK_FY26_Q3,Q&A,6.25,0.0,"So, the settling of the benchmark kind of gives us more confidence to price and lend.",neutral,0.4175,0.0145,0.5681,0.403
+ICICIBANK_FY26_Q3,Q&A,15.385,0.0,"From a credit quality perspective, we are quite comfortable with these rating grades.",positive,0.7407,0.0079,0.2514,0.7328
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"And, we have our own limits on BBB, for example, origination both in terms of aggregate and in terms of borrower size, and we are within those frameworks.",neutral,0.0403,0.0229,0.9369,0.0174
+ICICIBANK_FY26_Q3,Q&A,25.0,0.0,"So, we are quite comfortable with the quality.",neutral,0.4733,0.0098,0.5169,0.4635
+ICICIBANK_FY26_Q3,Q&A,7.407,0.0,"And lastly, on overall operating expenses growth, now getting closer to like, say, 13% odd, we had seen operating expenses growth being contained almost in a single digit.",negative,0.2358,0.3926,0.3716,-0.1568
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"So, you indicated some cost of compliance being there, but is there any other element?",neutral,0.0877,0.0232,0.889,0.0645
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,And would we see cost almost settling in a similar level?,neutral,0.1007,0.0278,0.8715,0.0728
+ICICIBANK_FY26_Q3,Q&A,5.263,0.0,Or there are maybe cost containment levers which are available and it should grow below the balance sheet growth?,neutral,0.1159,0.0159,0.8682,0.1
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,Anindya Banerjee: We will see whatever is necessary to maximize kind of the overall PPOP.,neutral,0.4133,0.0098,0.5769,0.4034
+ICICIBANK_FY26_Q3,Q&A,0.0,4.167,"I don't expect, cost to go up at the pace at which they had gone up maybe till a couple of quarters ago.",positive,0.8803,0.0405,0.0793,0.8398
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"If you would see, sequentially this quarter, other than the impact of the Labour Code, costs would have come down marginally on an absolute basis.",negative,0.1916,0.7538,0.0546,-0.5622
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"So, we will work towards maximizing the PPOP and not really cutting costs per se but definitely leveraging it as well as we can.",positive,0.8191,0.0093,0.1716,0.8098
+ICICIBANK_FY26_Q3,Q&A,0.0,3.333,"Of course, one thing is that, as far as the Labour Code is concerned, what we have accounted for is really the additional estimates of liability as they stand today.",neutral,0.0397,0.2666,0.6937,-0.2268
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"On an ongoing basis, for all companies and banks, the code will marginally increase the recurring operating costs, but that's something we'll have to just absorb as we go forward.",negative,0.4063,0.4923,0.1014,-0.086
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,And congratulations Bakhshi sir for the reappointment.,positive,0.7739,0.0128,0.2133,0.761
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,Next question is from Nitin Aggarwal from Motilal Oswal.,neutral,0.0322,0.058,0.9098,-0.0258
+ICICIBANK_FY26_Q3,Q&A,14.286,0.0,Good evening and thanks for the opportunity.,positive,0.7264,0.0147,0.2588,0.7117
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,I have a few questions.,neutral,0.0456,0.0567,0.8977,-0.0112
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,One is on the BB segment.,neutral,0.0315,0.0246,0.944,0.0069
+ICICIBANK_FY26_Q3,Q&A,5.0,0.0,And if I look at the growth in the business banking has been like moderating for quite some time now.,positive,0.5127,0.0316,0.4557,0.4811
+ICICIBANK_FY26_Q3,Q&A,7.692,0.0,We have earlier already talked about that it is a conscious kind of a moderation that we are showing to while the quality overall remains strong.,neutral,0.3686,0.0184,0.613,0.3502
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,But how are we looking at this on an incremental basis?,neutral,0.0549,0.0206,0.9245,0.0343
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,Do we now look to relax some filters?,neutral,0.0756,0.0222,0.9022,0.0534
+ICICIBANK_FY26_Q3,Q&A,14.286,0.0,Has the growth rate now bottomed out?,negative,0.0362,0.8202,0.1436,-0.7841
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"Anindya Banerjee: No, business banking, we are at full steam.",positive,0.8371,0.0113,0.1516,0.8258
+ICICIBANK_FY26_Q3,Q&A,6.667,0.0,"Actually, the moderation in the growth rate is really just a function of the base.",neutral,0.0394,0.0876,0.873,-0.0481
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"Even this quarter, on a year-on-year basis, we have grown at 22%, and even the accretion this quarter is close to the accretion we've seen on the corporate side probably.",positive,0.7715,0.0388,0.1896,0.7327
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,The portfolio in itself now is actually larger than the corporate portfolio slightly.,neutral,0.1316,0.0431,0.8253,0.0884
+ICICIBANK_FY26_Q3,Q&A,0.0,5.263,"So, we are not holding back, and we believe that there is enough untapped space for us to do.",positive,0.771,0.0097,0.2193,0.7613
+ICICIBANK_FY26_Q3,Q&A,10.0,0.0,"As the portfolio grows, the growth rate, will normally moderate.",positive,0.5966,0.0477,0.3557,0.5488
+ICICIBANK_FY26_Q3,Q&A,12.5,0.0,The portfolio quality has also held up well.,positive,0.9579,0.0206,0.0214,0.9373
+ICICIBANK_FY26_Q3,Q&A,11.111,0.0,"So, we are quite happy with growing this portfolio.",positive,0.8557,0.0079,0.1364,0.8479
+ICICIBANK_FY26_Q3,Q&A,5.0,0.0,"And likewise on the unsecured, Anindya when you said that growth rates in credit card and PL will get better.",positive,0.8094,0.009,0.1816,0.8005
+ICICIBANK_FY26_Q3,Q&A,4.348,0.0,Do you see this like now moving above the overall loan growth or it will just be a recovery from where we are?,neutral,0.2938,0.0534,0.6528,0.2404
+ICICIBANK_FY26_Q3,Q&A,-10.0,0.0,"Because we are currently at a very, very muted levels.",negative,0.0571,0.5393,0.4036,-0.4822
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,Anindya Banerjee: I think that will take some time.,neutral,0.094,0.0406,0.8654,0.0534
+ICICIBANK_FY26_Q3,Q&A,5.882,2.941,"When overall loan growth is 11.5% and personal loan is growing at 2%, it would be foolhardy to say that it will cross that level, but we definitely believe it should pick up from these levels.",positive,0.9511,0.0153,0.0337,0.9358
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"And one on this standard provision that has happened, like earlier also we have seen this happening in another bank.",neutral,0.0472,0.0377,0.9151,0.0095
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"So just curious to know, like, are large private banks more vulnerable to this RBI directive?",neutral,0.0607,0.0583,0.881,0.0024
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"I mean, whatever led to this directive from the RBI, are large private banks more vulnerable?",neutral,0.0616,0.2112,0.7272,-0.1496
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,Or you can see some things happening for PSU banks also?,neutral,0.0473,0.0187,0.934,0.0285
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,Anindya Banerjee: I really can't comment.,neutral,0.0411,0.2356,0.7233,-0.1945
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"We have to take the observation that has been given to us, comply with it and resolve it as best as we can.",neutral,0.1219,0.0217,0.8564,0.1003
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,Next question is from MB Mahesh from Kotak Securities.,neutral,0.0292,0.043,0.9278,-0.0138
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,MB Mahesh: There are just two questions.,neutral,0.038,0.0506,0.9114,-0.0125
+ICICIBANK_FY26_Q3,Q&A,7.692,0.0,One is on this low growth in deposits on the savings account side.,negative,0.0437,0.7447,0.2116,-0.701
+ICICIBANK_FY26_Q3,Q&A,0.0,9.091,If you could just kind of comment what's happening there?,neutral,0.0335,0.0514,0.915,-0.0179
+ICICIBANK_FY26_Q3,Q&A,7.407,0.0,"So actually, over the last two quarters, our growth in the retail savings account, the individual savings account has continued to be quite strong, adjusted for seasonality.",positive,0.9499,0.0184,0.0317,0.9315
+ICICIBANK_FY26_Q3,Q&A,7.143,0.0,That growth typically is much better in the first and second quarters because the salary accounts see a pickup in terms of the year-end payments and so on.,positive,0.6914,0.2631,0.0455,0.4283
+ICICIBANK_FY26_Q3,Q&A,11.765,0.0,"But we, even in this quarter, have seen a pretty strong growth in the retail savings account.",positive,0.9559,0.0212,0.0229,0.9347
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"Over the last two quarters, we have seen a reduction in balances in what we call the institutional banking savings accounts, which is essentially the government entities, the government schemes or departments that we bank.",negative,0.0916,0.8148,0.0935,-0.7232
+ICICIBANK_FY26_Q3,Q&A,4.167,0.0,"There the floats, the amounts have come down in absolute terms, which has resulted in a lower growth or flat on the overall savings.",negative,0.0107,0.9655,0.0238,-0.9548
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,But the retail savings continues to do quite well.,positive,0.9535,0.0208,0.0257,0.9326
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"In fact, both the retail savings and the retail term, as well as the current account, all have done we are quite happy with the way they are performing.",positive,0.9099,0.0147,0.0754,0.8952
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,The institutional SA has proved a bit of a dampener on the overall numbers.,negative,0.0164,0.9605,0.0232,-0.9441
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"That's not that large a proportion of our deposit base, and hopefully, this impact will moderate going forward, but it has been an issue in the last couple of quarters.",negative,0.0965,0.686,0.2176,-0.5895
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"When you say the corporate deposits are not a large number, it's more than a double-digit number that we are talking about here?",neutral,0.0289,0.0712,0.8999,-0.0423
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"Anindya Banerjee: Yes, the institutional savings account would be 10%-12% now or definitely less than 15% of the average SA base.",neutral,0.0434,0.0649,0.8917,-0.0215
+ICICIBANK_FY26_Q3,Q&A,0.0,3.333,"The second question is the share of AA and let's say, the high investment grade, how much are you willing to take it lower as per your internal expectations?",neutral,0.08,0.0865,0.8335,-0.0065
+ICICIBANK_FY26_Q3,Q&A,7.692,0.0,"Anindya Banerjee: See, we are quite comfortable with the A family and above.",neutral,0.4694,0.0095,0.5212,0.4599
+ICICIBANK_FY26_Q3,Q&A,4.545,0.0,"I think that historically, those ratings have proved to be reasonably stable and that is also where we find better risk-adjusted return.",positive,0.9251,0.0116,0.0632,0.9135
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"So, we are not hung up particularly on the AA, AAA part of it.",neutral,0.0659,0.03,0.9041,0.0358
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"And as I said, on the BBB, we have to do it selectively and really look at the counterparty carefully and operate within our limit framework.",neutral,0.0629,0.0155,0.9216,0.0473
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,We'll take our next question from the line of Param Subramanian from Investec.,neutral,0.0383,0.0284,0.9333,0.0099
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,Param Subramanian: Congratulations to Mr.,positive,0.7776,0.0147,0.2077,0.7629
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,But my first question is related to that.,neutral,0.0406,0.0336,0.9258,0.007
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"So, what is the thought process behind the Board seeking a two-year extension as opposed to a full three-year extension?",neutral,0.0489,0.0387,0.9123,0.0102
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,Because there is nothing holding us back from a regulatory perspective.,neutral,0.0746,0.0763,0.8491,-0.0017
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,So how should the stakeholders read into that?,neutral,0.0408,0.021,0.9382,0.0197
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"Yes, that's my first question.",neutral,0.0534,0.029,0.9175,0.0244
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"Anindya Banerjee: So, I think the Board in consultation with the CEO have decided on a two-year appointment.",neutral,0.13,0.0272,0.8429,0.1028
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,As you know the current term itself ends in October 2026.,neutral,0.0166,0.1662,0.8172,-0.1496
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"So, from now till the end of the renewed term is almost three years.",neutral,0.0263,0.0598,0.914,-0.0335
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,And nothing really further to add to that.,neutral,0.0962,0.0819,0.8218,0.0143
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,So just if I can follow up on that.,neutral,0.1559,0.0104,0.8337,0.1455
+ICICIBANK_FY26_Q3,Q&A,0.0,15.385,"So, one might read into it that this might be his last term.",neutral,0.0232,0.4125,0.5644,-0.3893
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"So that's sort of, that's the sort of signal that comes through.",neutral,0.0572,0.0329,0.9099,0.0243
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"So, anything you want to add to that?",neutral,0.0552,0.0209,0.9239,0.0343
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"Anindya Banerjee: No, as we said, we have three years to go.",neutral,0.0448,0.0432,0.912,0.0017
+ICICIBANK_FY26_Q3,Q&A,0.0,7.692,"So, in a lighter vein, we’ve hopefully addressed the speculation around October ‘26.",neutral,0.1135,0.0272,0.8594,0.0863
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,And I think it's too early to speculate about October ‘28.,neutral,0.0364,0.1099,0.8537,-0.0735
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"Second question, this is on the results.",neutral,0.0302,0.0542,0.9156,-0.0239
+ICICIBANK_FY26_Q3,Q&A,-7.692,0.0,"So, we saw a quarter-on-quarter yield on advances decline of about 21 basis points.",negative,0.0281,0.9364,0.0355,-0.9083
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,Is this almost entirely the KCC reversal impact?,neutral,0.0291,0.1449,0.826,-0.1159
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,This quarter impact would have been minimal.,neutral,0.1047,0.2197,0.6757,-0.115
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"Anindya Banerjee: No, there would have been multiple things.",neutral,0.0269,0.1728,0.8003,-0.1458
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"So, for example, if you look at the repo cut, which happened in June, while all loans would have repriced some in July, some in August, and some in September, the portion which repriced in September would have seen only one month of impact in Q2 and two months of impact or the full impact in Q3.",neutral,0.0756,0.2905,0.6339,-0.2149
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"Similarly, our MCLRs have also come down.",negative,0.0102,0.964,0.0259,-0.9538
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,We are down by about 75 basis points in this rate cut cycle.,negative,0.0085,0.9664,0.0251,-0.9579
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"So, that would also have progressively impacted the portfolio as it repriced.",negative,0.0217,0.8317,0.1466,-0.81
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"So, those would be equally relevant as far as the yield on advances is concerned.",neutral,0.0562,0.0213,0.9225,0.0348
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"So, it means the KCC is not as much?",neutral,0.0594,0.0288,0.9117,0.0306
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"Anindya Banerjee: As we said, just to be clear, to avoid confusion, the RBI observation on standard asset provisioning has no impact on asset classification.",neutral,0.0309,0.0372,0.9319,-0.0063
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"On a regular basis in Q1 and Q3 of every year, we see seasonally higher NPLs on the rural product, which is what leads to the non-accrual, and that has happened this year in Q3 as it happened in Q1 and as it happened in Q3 and Q1 of last year at the normal level.",negative,0.1097,0.7617,0.1286,-0.6521
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"In addition, of course, we have had this whole repricing impact of the loan book, both the external benchmark-linked book and the MCLR linked book.",neutral,0.3098,0.0715,0.6186,0.2383
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"Param Subramanian: Got that, Anindya.",neutral,0.1027,0.0177,0.8796,0.0849
+ICICIBANK_FY26_Q3,Q&A,0.0,11.111,"Last question, if I may, on the fees, right?",neutral,0.0291,0.0343,0.9366,-0.0052
+ICICIBANK_FY26_Q3,Q&A,-8.333,0.0,"So, I mean, core fee has been sort of soft at 6% YoY.",negative,0.0729,0.7615,0.1656,-0.6886
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"So, how should we look at it?",neutral,0.0317,0.0362,0.9322,-0.0045
+ICICIBANK_FY26_Q3,Q&A,7.692,0.0,Will this pick up when the retail loan growth eventually starts picking up?,neutral,0.1629,0.0128,0.8243,0.1501
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,Or is unsecured or credit cards the number to track?,neutral,0.0286,0.044,0.9274,-0.0154
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"Anindya Banerjee: So, in this quarter, the cards and payments piece has been something which has been a bit of a drag in terms of year-on-year growth in this number, that we hope will pick up.",positive,0.758,0.1816,0.0604,0.5763
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"Loan growth also should contribute, although a lot of the loan related fees, the processing fees and so on are under some competitive pressure.",positive,0.8757,0.0147,0.1096,0.861
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"But hopefully, we would want to grow this number from here on.",positive,0.7922,0.0079,0.1999,0.7843
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,One good thing is that it's an extremely granular number.,neutral,0.1476,0.0983,0.7541,0.0493
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"As we have said, 78% of the fees even in this quarter were from the retail, rural and business banking portfolios.",neutral,0.0292,0.0388,0.932,-0.0096
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,And even the corporate fees are transaction banking-oriented fees.,neutral,0.0274,0.042,0.9306,-0.0146
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,We'll take our next question from the line of Suresh Ganapathy from Macquarie Capital.,neutral,0.0402,0.0224,0.9374,0.0178
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"Suresh Ganapathy: Yes, Anindya, what is your LCR this quarter?",neutral,0.0469,0.0251,0.928,0.0219
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"And post the new April 2026 guidelines, would it go up or go down?",neutral,0.0737,0.1456,0.7807,-0.0719
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,Anindya Banerjee: It will be kind of similar.,neutral,0.1007,0.0153,0.884,0.0854
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,Flattish kind of a level.,neutral,0.0514,0.0443,0.9043,0.0071
+ICICIBANK_FY26_Q3,Q&A,0.0,5.882,"So, would you want to maintain around current levels LCR or what exactly do you guys consider?",neutral,0.0432,0.0208,0.9359,0.0224
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"I mean, the normative level.",neutral,0.0421,0.0473,0.9107,-0.0052
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,Anindya Banerjee: I think that we kind of have a certain funding structure and we maintain a certain amount of liquidity as a cushion.,positive,0.5769,0.0157,0.4074,0.5612
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,And that results in this number.,neutral,0.1425,0.0209,0.8366,0.1216
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"So, can it go up down 2-3 percentage points?",negative,0.0994,0.5279,0.3727,-0.4285
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"This is, of course, the number that we report is the average for the quarter.",neutral,0.0574,0.1981,0.7445,-0.1407
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"So, in every month, there would be periods when it, for example, goes down to 120 or something like that.",negative,0.0199,0.7493,0.2307,-0.7294
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"But yes, at an average level, this is probably an okay level, somewhere above 120 or higher.",neutral,0.1399,0.0211,0.839,0.1187
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"We don't have a strict policy on that, but that's where we've been operating.",neutral,0.0723,0.0285,0.8992,0.0439
+ICICIBANK_FY26_Q3,Q&A,8.0,0.0,"So, my final question is related to this, because if you look at it on a YoY basis, the deposit growth has lagged loan growth.",negative,0.1283,0.7161,0.1556,-0.5877
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,We have seen a rising LDR.,positive,0.5878,0.3711,0.0411,0.2167
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"So, is LDR a constraint or is just a mere outcome?",neutral,0.0338,0.1021,0.8641,-0.0683
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"As long as you maintain all these ratios intact, even if it goes up, it doesn't matter for the management or the Board.",neutral,0.0491,0.0487,0.9022,0.0003
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,Is that the way we should look at it?,neutral,0.0365,0.0431,0.9203,-0.0066
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"Anindya Banerjee: See, LDR is a function of what is the liability structure on the balance sheet and banks with higher capital ratios, higher capital levels, higher net worth as a proportion of loans can afford a higher LDR.",neutral,0.1117,0.0353,0.853,0.0764
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,And it's also a function of the regulatory pre-emption.,neutral,0.0268,0.0355,0.9377,-0.0086
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"So, this quarter, for the entire system and for us and most banks, the LDR would have gone up because of the CRR cut.",positive,0.7394,0.2202,0.0404,0.5192
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"Given the current level of capital that we hold and the regulatory requirements of liquidity, this is an okay level.",positive,0.6621,0.0181,0.3198,0.644
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,I don't see it going up from here.,neutral,0.1589,0.0693,0.7718,0.0897
+ICICIBANK_FY26_Q3,Q&A,8.333,0.0,"It can moderate marginally, but we are quite comfortable at this level.",positive,0.8644,0.0493,0.0863,0.8152
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"In terms of our funding side, as we always say, we want to maximize the retail deposits and CASA.",neutral,0.2356,0.0081,0.7564,0.2275
+ICICIBANK_FY26_Q3,Q&A,0.0,4.545,"And then we look at the different types of wholesale funding available, which could be refinance, bonds, wholesale deposits and so on.",neutral,0.0358,0.0211,0.9432,0.0147
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,And our reliance on wholesale deposits is pretty moderate.,positive,0.5573,0.0226,0.4201,0.5347
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"Ladies and gentlemen, we'll take that as the last question for today.",neutral,0.0292,0.0461,0.9247,-0.0168
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,I now hand the conference back to management for closing comments.,neutral,0.0257,0.0247,0.9496,0.0009
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"Anindya Banerjee: Thank you very much for joining us on a Saturday evening, and we'll be available to take other questions.",positive,0.5582,0.0124,0.4294,0.5457
+ICICIBANK_FY26_Q3,Q&A,0.0,0.0,"On behalf of ICICI Bank, that concludes this conference.",neutral,0.0333,0.0158,0.951,0.0175
+ICICIBANK_FY26_Q3,Q&A,0.0,8.333,"Thank you for joining us, and you may now disconnect your lines.",neutral,0.0343,0.1501,0.8155,-0.1158
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,"Moderator: Ladies and gentlemen, good day, and welcome to ICICI Bank Limited Q4-FY2026 Earnings Conference Call.",neutral,0.0951,0.0147,0.8901,0.0804
+ICICIBANK_FY26_Q4,Prepared,3.571,0.0,"As a reminder, all participant lines will be in the listen only mode and there will be an opportunity for you to ask questions after the presentation concludes.",neutral,0.0378,0.0166,0.9455,0.0212
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,"Should you need assistance during the conference call, please signal an operator by pressing “*” then “0” on your touch-tone phone.",neutral,0.0436,0.023,0.9334,0.0206
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,Please note that this conference is being recorded.,neutral,0.0202,0.0334,0.9464,-0.0132
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,Please note that this conference is being recorded.,neutral,0.0202,0.0334,0.9464,-0.0132
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,I now hand the conference over to Mr.,neutral,0.0613,0.0153,0.9234,0.046
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,"Sandeep Bakhshi, Managing Director and Chief Executive Officer of ICICI Bank.",neutral,0.0341,0.0207,0.9453,0.0134
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,"Thank you, and over to you, sir.",neutral,0.1592,0.0113,0.8295,0.148
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,Bakhshi’s opening remarks Thank you.,positive,0.5266,0.0131,0.4603,0.5134
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,Good evening to all of you and welcome to the ICICI Bank Earnings Call to discuss the results for Q4 of FY2026.,neutral,0.1731,0.0118,0.8151,0.1613
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,"Joining us today on this call are Sandeep Batra, Rakesh, Ajay, Anindya and Abhinek.",neutral,0.0576,0.0171,0.9253,0.0404
+ICICIBANK_FY26_Q4,Prepared,10.0,0.0,"At ICICI Bank, our strategic focus continues to be on growing profit before tax excluding treasury through the 360-degree customer centric approach and by serving opportunities across ecosystems and micro-markets.",positive,0.688,0.0068,0.3052,0.6811
+ICICIBANK_FY26_Q4,Prepared,7.143,0.0,We continue to operate within the framework of our values to strengthen our franchise.,positive,0.8604,0.0076,0.132,0.8529
+ICICIBANK_FY26_Q4,Prepared,10.714,3.571,"Maintaining high standards of governance, deepening coverage and enhancing delivery capabilities with a focus on simplicity and operational resilience, are key drivers for our risk calibrated profitable growth.",positive,0.8548,0.0077,0.1375,0.8471
+ICICIBANK_FY26_Q4,Prepared,8.696,0.0,The profit before tax excluding treasury grew by 10.1% year-on-year to 182.09 billion Rupees in this quarter and by 7.1% year-on-year to 650.21 billion Rupees in FY2026.,positive,0.9521,0.02,0.0279,0.9321
+ICICIBANK_FY26_Q4,Prepared,4.762,0.0,The core operating profit increased by 5.1% year-on-year to 183.05 billion Rupees in this quarter and by 7.7% year-on-year to 704.01 billion Rupees in FY2026.,positive,0.9555,0.0194,0.0251,0.9362
+ICICIBANK_FY26_Q4,Prepared,9.524,0.0,The profit after tax grew by 8.5% year-on-year to 137.02 billion Rupees in this quarter and by 6.2% year-on-year to 501.47 billion Rupees in FY2026.,positive,0.9503,0.0183,0.0314,0.9321
+ICICIBANK_FY26_Q4,Prepared,9.091,0.0,The consolidated profit after tax grew by 9.3% year-on-year to 147.55 billion Rupees in this quarter and by 6.2% year-on-year to 542.08 billion Rupees in FY2026.,positive,0.9527,0.0189,0.0284,0.9338
+ICICIBANK_FY26_Q4,Prepared,0.0,6.25,"The Board has recommended a dividend of 12 Rupees per share for FY2026, subject to requisite approvals.",neutral,0.0722,0.0188,0.909,0.0535
+ICICIBANK_FY26_Q4,Prepared,11.111,0.0,"Total deposits grew by 11.4% year-on-year and 8.1% sequentially at March 31, 2026.",positive,0.9159,0.0119,0.0722,0.904
+ICICIBANK_FY26_Q4,Prepared,7.143,0.0,Average current and savings account deposits grew by 11.3% year-on-year and 2.7% sequentially during this quarter.,positive,0.9515,0.0229,0.0256,0.9286
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,The Bank’s average LCR for the quarter was about 126%.,neutral,0.0282,0.1336,0.8382,-0.1054
+ICICIBANK_FY26_Q4,Prepared,6.25,0.0,"The overall loan portfolio including the international branches portfolio grew by 15.8% year-on-year and 6.0% sequentially at March 31, 2026.",positive,0.94,0.014,0.0461,0.926
+ICICIBANK_FY26_Q4,Prepared,11.111,0.0,The retail loan portfolio grew by 9.5% year-on-year and 4.2% sequentially.,positive,0.9512,0.0176,0.0311,0.9336
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,"Including non-fund based outstanding, the retail portfolio was 41.7% of the total portfolio.",neutral,0.0232,0.0407,0.9361,-0.0175
+ICICIBANK_FY26_Q4,Prepared,9.091,0.0,"The rural portfolio, including gold loan grew by 25.6% year-on-year and 18.0% sequentially.",positive,0.951,0.016,0.033,0.935
+ICICIBANK_FY26_Q4,Prepared,11.111,0.0,The business banking portfolio grew by 24.4% year-on-year and 7.6% sequentially.,positive,0.9507,0.0163,0.033,0.9344
+ICICIBANK_FY26_Q4,Prepared,11.111,0.0,The domestic corporate portfolio grew by 9.3% year-on-year and 3.1% sequentially.,positive,0.9517,0.0187,0.0296,0.933
+ICICIBANK_FY26_Q4,Prepared,9.091,0.0,"The domestic loan portfolio grew by 15.3% year-on-year and 5.6% sequentially at March 31, 2026.",positive,0.9157,0.0127,0.0716,0.903
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,"The overseas loan portfolio was 2.7% of the overall loan book at March 31, 2026.",neutral,0.02,0.0471,0.9329,-0.0271
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,"The net NPA ratio was 0.33% at March 31, 2026 compared to 0.37% at December 31, 2025 and 0.39% at March 31, 2025.",negative,0.0764,0.9033,0.0203,-0.8269
+ICICIBANK_FY26_Q4,Prepared,5.556,0.0,The total provisions during the quarter were 0.96 billion Rupees or 0.5% of core operating profit and 0.03% of average advances.,neutral,0.0598,0.4103,0.5299,-0.3505
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,"The provisioning coverage ratio on non-performing loans was 75.8% at March 31, 2026.",neutral,0.0655,0.0174,0.9171,0.0482
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,"In addition, the Bank continues to hold contingency provisions of 131.00 billion Rupees or about 0.9% of total advances at March 31, 2026.",neutral,0.0646,0.0224,0.913,0.0421
+ICICIBANK_FY26_Q4,Prepared,3.333,0.0,"The capital position of the Bank continued to be strong with a CET-1 ratio of 16.35% and total capital adequacy ratio of 17.18% at March 31, 2026, after reckoning the impact of proposed dividend.",positive,0.9427,0.0151,0.0421,0.9276
+ICICIBANK_FY26_Q4,Prepared,15.789,5.263,"Looking ahead, we see many opportunities to drive risk calibrated profitable growth and grow market share across key segments.",positive,0.89,0.0072,0.1028,0.8828
+ICICIBANK_FY26_Q4,Prepared,8.0,0.0,"We remain focused on maintaining a strong balance sheet, prudent provisioning and healthy levels of capital while delivering sustainable and predictable returns to our shareholders.",positive,0.8301,0.0092,0.1608,0.8209
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,I now hand the call over to Anindya.,neutral,0.043,0.0124,0.9446,0.0306
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,"Anindya’s opening remarks Thank you, Sandeep.",positive,0.4956,0.0133,0.4911,0.4824
+ICICIBANK_FY26_Q4,Prepared,11.111,0.0,"I will talk about loan growth, credit quality, P&L details, portfolio trends and the performance of subsidiaries.",neutral,0.0387,0.0165,0.9448,0.0221
+ICICIBANK_FY26_Q4,Prepared,20.0,0.0,Loan growth Sandeep covered the loan growth across various segments.,neutral,0.1651,0.0095,0.8254,0.1556
+ICICIBANK_FY26_Q4,Prepared,13.333,0.0,"Coming to the growth across retail products, the mortgage portfolio grew by 13.2% year-on-year and 4.7% sequentially.",positive,0.9502,0.0165,0.0333,0.9337
+ICICIBANK_FY26_Q4,Prepared,14.286,0.0,Auto loans grew by 1.7% year-on-year and 1.4% sequentially.,positive,0.946,0.0216,0.0323,0.9244
+ICICIBANK_FY26_Q4,Prepared,9.091,0.0,The commercial vehicles and equipment portfolio grew by 11.6% year-on-year and 6.4% sequentially.,positive,0.9537,0.0177,0.0286,0.9359
+ICICIBANK_FY26_Q4,Prepared,14.286,0.0,Personal loans grew by 7.2% year-on-year and 5.2% sequentially.,positive,0.9474,0.0201,0.0325,0.9274
+ICICIBANK_FY26_Q4,Prepared,-11.111,0.0,The credit card portfolio declined by 5.6% year-on-year and 1.3% sequentially.,negative,0.0085,0.9752,0.0162,-0.9667
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,"Within the corporate portfolio:  The total outstanding to NBFCs and HFCs was 859.04 billion Rupees at March 31, 2026 compared to 791.18 billion Rupees at December 31, 2025.",negative,0.1006,0.8793,0.0201,-0.7787
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,"The total outstanding loans to NBFCs and HFCs were about 4.6% of our advances at March 31, 2026.",neutral,0.0194,0.0342,0.9464,-0.0147
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0," The builder portfolio including construction finance, lease rental discounting, term loans and working capital was 714.21 billion Rupees at March 31, 2026 compared to 680.83 billion Rupees at December 31, 2025.",negative,0.0471,0.9392,0.0137,-0.892
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,The builder loan portfolio was 4.2% of our total loan portfolio.,neutral,0.0217,0.0414,0.9369,-0.0197
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,Our portfolio largely comprises well-established builders and this is also reflected in the sequential increase in the portfolio.,positive,0.9324,0.0136,0.054,0.9188
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,"About 0.9% of the builder portfolio at March 31, 2026 was either rated BB and below internally or was classified as non-performing.",neutral,0.0187,0.1444,0.8369,-0.1257
+ICICIBANK_FY26_Q4,Prepared,4.545,0.0,Credit quality The gross NPA additions were 42.42 billion Rupees in the current quarter compared to 51.42 billion Rupees in Q4 of last year.,negative,0.0638,0.9218,0.0144,-0.8579
+ICICIBANK_FY26_Q4,Prepared,-3.846,0.0,"Recoveries and upgrades from gross NPAs, excluding write-offs and sale, were 30.68 billion Rupees in the current quarter compared to 38.17 billion Rupees in Q4 of last year.",negative,0.1497,0.8337,0.0166,-0.684
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,The net additions to gross NPAs were 11.74 billion Rupees in the current quarter compared to 13.25 billion Rupees in Q4 of last year.,negative,0.138,0.8441,0.018,-0.7061
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,The gross NPA additions from the retail and rural portfolios were 31.45 billion Rupees in the current quarter compared to 43.39 billion Rupees in Q4 of last year.,negative,0.1038,0.8758,0.0204,-0.772
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,Recoveries and upgrades from the retail and rural portfolios were 22.93 billion Rupees in the current quarter compared to 30.39 billion Rupees in Q4 of last year.,negative,0.1116,0.8695,0.0189,-0.7579
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,The net additions to gross NPAs in the retail and rural portfolios were 8.52 billion Rupees in the current quarter compared to 13.00 billion Rupees in Q4 of last year.,negative,0.2142,0.7593,0.0265,-0.5451
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,The gross NPA additions from the corporate and business banking portfolios were 10.97 billion Rupees in the current quarter compared to 8.03 billion Rupees in Q4 of last year.,negative,0.1206,0.8564,0.023,-0.7358
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,Recoveries and upgrades from the corporate and business banking portfolios were 7.75 billion Rupees in the current quarter compared to 7.78 billion Rupees in Q4 of last year.,negative,0.0991,0.882,0.0189,-0.783
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,There were net additions to gross NPAs of 3.22 billion Rupees in the current quarter in the corporate and business banking portfolios compared to 0.25 billion Rupees in Q4 of last year.,positive,0.7983,0.1738,0.0279,0.6245
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,The gross NPAs written-off during the quarter were 17.68 billion Rupees.,negative,0.0107,0.9138,0.0754,-0.9031
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,"Further, there was sale of NPAs of 1.12 billion Rupees for cash in the current quarter.",neutral,0.0755,0.0176,0.9069,0.0579
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,"The non-fund based outstanding to borrowers classified as non-performing was 21.74 billion Rupees as of March 31, 2026 as compared to 22.29 billion Rupees as of December 31, 2025.",negative,0.1239,0.8518,0.0243,-0.728
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,"The loans and non-fund based outstanding to performing corporate borrowers rated BB and below was 35.19 billion Rupees at March 31, 2026 as compared to 33.92 billion Rupees at December 31, 2025.",negative,0.1358,0.838,0.0262,-0.7022
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,"This portfolio was about 0.2% of our advances at March 31, 2026.",neutral,0.0193,0.0539,0.9268,-0.0347
+ICICIBANK_FY26_Q4,Prepared,-3.846,0.0,"The total fund based outstanding to all standard borrowers under resolution as per various guidelines declined to 14.96 billion Rupees at March 31, 2026 from 16.66 billion Rupees at December 31, 2025.",negative,0.0384,0.9503,0.0113,-0.9119
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,"At the end of March, the total provisions, other than specific provisions on fund-based outstanding to borrowers classified as non-performing, were 227.10 billion Rupees or 1.5% of loans.",neutral,0.0248,0.0569,0.9184,-0.0321
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,"This includes the contingency provisions of 131.00 billion Rupees as well as general provision on standard assets, provisions held for non-fund based outstanding to borrowers classified as non-performing, fund and non-fund based outstanding to standard borrowers under resolution and BB and below portfolio.",neutral,0.0236,0.0272,0.9492,-0.0035
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,The Bank also continues to hold additional standard asset provision of 12.83 billion Rupees made in Q3 as directed by RBI in respect of the agricultural priority sector portfolio.,neutral,0.4754,0.011,0.5136,0.4644
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,Moving on to the P&L details: C.,neutral,0.0263,0.0263,0.9474,0.0
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,P&L details Net interest income increased by 8.4% year-on-year and 4.8% sequentially to 229.79 billion Rupees in this quarter.,positive,0.9549,0.0203,0.0248,0.9346
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,The net interest margin was 4.32% in this quarter compared to 4.30% in the previous quarter.,negative,0.0867,0.8945,0.0188,-0.8077
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,The cost of deposits was 4.43% in this quarter compared to 4.55% in the previous quarter.,negative,0.0396,0.9323,0.0282,-0.8927
+ICICIBANK_FY26_Q4,Prepared,4.545,0.0,The benefit of interest on tax refund was 5 basis points in the current quarter compared to 1 basis point in the previous quarter.,negative,0.1841,0.7825,0.0334,-0.5984
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,"The margins for the quarter reflect the impact of repricing of external benchmark linked loans, repricing of term deposits and seasonally lower interest reversal on the KCC portfolio.",negative,0.0277,0.9394,0.0328,-0.9117
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,"The net interest margin in FY2026 was 4.32%, similar to FY2025.",neutral,0.096,0.0278,0.8762,0.0682
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,"Of the total domestic loans, interest rates on about 56% of the loans are linked to the repo rate and other external benchmarks, 13% to MCLR and other older benchmarks and the remaining 31% of loans have fixed interest rates.",neutral,0.0296,0.027,0.9434,0.0026
+ICICIBANK_FY26_Q4,Prepared,7.143,0.0,"Non-interest income, excluding treasury, grew by 5.6% year-on-year to 74.15 billion Rupees in Q4 of FY2026.",positive,0.9487,0.0194,0.0319,0.9293
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0, Fee income increased by 7.5% year-on-year to 67.79 billion Rupees in this quarter.,positive,0.9545,0.0172,0.0284,0.9373
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,"Fees from retail, rural and business banking customers constituted about 78% of the total fees in this quarter.",neutral,0.0317,0.0332,0.9351,-0.0015
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0, Dividend income from subsidiaries was 6.31 billion Rupees in this quarter compared to 6.75 billion Rupees in Q4 of last year.,negative,0.0443,0.9402,0.0155,-0.8958
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,On Costs: The Bank’s operating expenses increased by 12.0% year-on-year in this quarter and 11.5% year-on-year in FY2026.,positive,0.9536,0.0275,0.0189,0.9261
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,Employee expenses increased by 8.8% year-on-year and non-employee expenses increased by 14.0% year-on-year in this quarter.,positive,0.9012,0.0692,0.0296,0.8321
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,Our branch count has increased by 126 in Q4 and 528 in FY2026.,positive,0.9533,0.0165,0.0302,0.9369
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,"We had 7,511 branches as of March 31, 2026.",neutral,0.0313,0.0167,0.9521,0.0146
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,The sequential increase in operating expenses primarily reflects the impact of market movements resulting in higher provisions for retiral benefits.,negative,0.3943,0.5421,0.0636,-0.1479
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,The technology expenses were about 11% of our operating expenses in FY2026.,neutral,0.0274,0.0806,0.8919,-0.0532
+ICICIBANK_FY26_Q4,Prepared,7.692,0.0,"The total provisions during the quarter were 0.96 billion Rupees or 0.5% of core operating profit and 0.03% of average advances compared to the provisions of 8.91 billion rupees in Q4 of last year, reflecting healthy asset quality and higher recoveries and write-backs.",positive,0.8065,0.1726,0.0209,0.6338
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,The credit cost was 38 basis points in FY2026.,neutral,0.0307,0.0905,0.8788,-0.0598
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,"Adjusted for the additional standard asset provision in respect of the agricultural priority sector portfolio and corporate recoveries, the credit cost was under 50 basis points in FY2026.",neutral,0.1457,0.3665,0.4878,-0.2208
+ICICIBANK_FY26_Q4,Prepared,8.0,0.0,The profit before tax excluding treasury grew by 10.1% year-on-year to 182.09 billion Rupees in Q4 of this year and by 7.1% year-on-year to 650.21 billion Rupees in FY2026.,positive,0.9523,0.0198,0.0279,0.9325
+ICICIBANK_FY26_Q4,Prepared,-1.786,0.0,There was a treasury loss of 1.06 billion Rupees in this quarter as compared to loss of 1.57 billion Rupees in the previous quarter and gain of 2.39 billion Rupees in Q4 of last year primarily reflecting market movements and includes the impact of capping of FX net open positions in the onshore market as per recent RBI guidelines.,negative,0.0358,0.9499,0.0143,-0.9141
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,The tax expense was 44.01 billion Rupees in this quarter compared to 41.43 billion Rupees in the corresponding quarter last year.,negative,0.0396,0.9444,0.016,-0.9049
+ICICIBANK_FY26_Q4,Prepared,15.385,0.0,The profit after tax grew by 8.5% year-on-year to 137.02 billion Rupees in this quarter.,positive,0.9488,0.0162,0.035,0.9327
+ICICIBANK_FY26_Q4,Prepared,16.667,0.0,The profit after tax grew by 6.2% year-on-year to 501.47 billion Rupees in FY2026.,positive,0.9466,0.0152,0.0382,0.9314
+ICICIBANK_FY26_Q4,Prepared,12.5,0.0,Consolidated results The consolidated profit after tax grew by 9.3% year-on-year to 147.55 billion Rupees in this quarter.,positive,0.9528,0.0182,0.029,0.9347
+ICICIBANK_FY26_Q4,Prepared,15.385,0.0,The consolidated profit after tax grew by 6.2% year-on-year to 542.08 billion Rupees in FY2026.,positive,0.9513,0.0161,0.0326,0.9352
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,The details of the financial performance of key subsidiaries are covered in slides 33 to 35 and 54 to 59 in the investor presentation.,neutral,0.0201,0.0337,0.9462,-0.0135
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,The annualised premium equivalent of ICICI Life increased to 106.41 billion Rupees in FY2026 from 104.07 billion Rupees in FY2025.,positive,0.9481,0.0242,0.0277,0.9239
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,The value of new business increased to 26.29 billion Rupees in FY2026 from 23.70 billion Rupees in FY2025.,positive,0.9469,0.0242,0.029,0.9227
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,The value of new business margin was 24.7% in FY2026 compared to 22.8% in FY2025.,negative,0.1417,0.8337,0.0246,-0.6919
+ICICIBANK_FY26_Q4,Prepared,3.125,0.0,The profit after tax of ICICI Life increased to 16.00 billion Rupees in FY2026 from 11.89 billion Rupees in FY2025 and 6.09 billion Rupees in this quarter from 3.86 billion Rupees in Q4 of last year.,positive,0.9493,0.0248,0.0259,0.9245
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,Gross Direct Premium Income of ICICI General increased to 287.12 billion Rupees in FY2026 from 268.33 billion Rupees in FY2025.,positive,0.9504,0.0247,0.0249,0.9257
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,The combined ratio stood at 103.4% in FY2026 compared to 102.8% in FY2025.,negative,0.4016,0.571,0.0274,-0.1694
+ICICIBANK_FY26_Q4,Prepared,6.667,0.0,The profit after tax increased to 27.72 billion Rupees in FY2026 from 25.08 billion Rupees in FY2025.,positive,0.9485,0.0244,0.0271,0.9241
+ICICIBANK_FY26_Q4,Prepared,5.263,0.0,The profit after tax increased to 5.47 billion Rupees in this quarter from 5.10 billion Rupees in Q4 of last year.,positive,0.9487,0.025,0.0263,0.9238
+ICICIBANK_FY26_Q4,Prepared,3.846,0.0,"The profit after tax of ICICI AMC, as per Ind AS, increased to 7.63 billion Rupees in this quarter from 6.92 billion Rupees in Q4 of last year.",positive,0.9501,0.0243,0.0255,0.9258
+ICICIBANK_FY26_Q4,Prepared,3.333,0.0,"The profit after tax of ICICI Securities, as per Ind AS on a consolidated basis, was 4.22 billion Rupees in this quarter compared to 3.81 billion Rupees in Q4 of last year.",negative,0.0782,0.9006,0.0212,-0.8224
+ICICIBANK_FY26_Q4,Prepared,2.564,0.0,ICICI Bank Canada had a profit after tax of 4.4 million Canadian dollars in this quarter compared to 12.5 million Canadian dollars in Q4 of last year primarily reflecting the impact of reduction in benchmark interest rates and lower business volumes.,negative,0.0911,0.8946,0.0144,-0.8035
+ICICIBANK_FY26_Q4,Prepared,4.0,0.0,ICICI Bank UK had a profit after tax of 8.0 million US dollars in this quarter compared to 6.0 million US dollars in Q4 of last year.,negative,0.1935,0.7863,0.0201,-0.5928
+ICICIBANK_FY26_Q4,Prepared,3.571,0.0,"As per Ind AS, ICICI Home Finance had a profit after tax of 2.49 billion Rupees in the current quarter compared to 2.41 billion Rupees in Q4 of last year.",negative,0.2783,0.7,0.0217,-0.4217
+ICICIBANK_FY26_Q4,Prepared,0.0,0.0,"With this, we conclude our opening remarks and we will now be happy to take your questions.",neutral,0.0835,0.0125,0.904,0.0711
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,take a first question from the line of Jayant Kharote from Axis Capital.,neutral,0.045,0.022,0.933,0.023
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,Jayant Kharote: Congratulations on a great set of numbers.,positive,0.89,0.0137,0.0963,0.8762
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"Moderator: Jayant, sorry, can you use your handset mode, please, your audio is not very clear.",neutral,0.0269,0.0508,0.9222,-0.0239
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,The first question is on the...,neutral,0.0477,0.0257,0.9266,0.022
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"Moderator: I'm sorry, his line is disconnected.",neutral,0.0315,0.4397,0.5287,-0.4082
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,We'll move on to the next question from the line of Kunal Shah from Citigroup.,neutral,0.0408,0.0225,0.9367,0.0183
+ICICIBANK_FY26_Q4,Q&A,10.0,0.0,Kunal Shah: The first question is on the growth side.,neutral,0.0511,0.0344,0.9145,0.0167
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"So, particularly on retail, we had seen the good uptick out there, particularly when we look at the mortgages, it's been up like almost 4.7-odd percent and we had seen the uptick even on the PL as well as the commercial vehicle side.",positive,0.9458,0.0194,0.0348,0.9263
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"On mortgages, is it like the competition is coming off, spreads are getting attractive?",neutral,0.1653,0.0444,0.7903,0.1208
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"Otherwise, we have always focused on ROA.",neutral,0.0572,0.025,0.9179,0.0322
+ICICIBANK_FY26_Q4,Q&A,7.143,0.0,"So, what is actually driving this growth on the mortgages side, in particular quarter-on-quarter?",neutral,0.0503,0.0331,0.9166,0.0172
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,And the second question is on deposits.,neutral,0.03,0.0515,0.9185,-0.0215
+ICICIBANK_FY26_Q4,Q&A,5.263,5.263,Deposits still seems to be slightly slower compared to the loan growth and we have losing the market share.,negative,0.0258,0.9507,0.0235,-0.925
+ICICIBANK_FY26_Q4,Q&A,5.263,0.0,"Maybe a couple of years back, we have gained quite a bit of market share on CASA and all.",positive,0.8405,0.0087,0.1507,0.8318
+ICICIBANK_FY26_Q4,Q&A,6.897,0.0,"But I think now the overall deposit growth is lower in the system, so what will be our stance on the overall deposit growth getting into the next year?",neutral,0.0582,0.3937,0.5481,-0.3356
+ICICIBANK_FY26_Q4,Q&A,12.5,0.0,Anindya Banerjee: First on the growth in mortgages.,neutral,0.1216,0.0116,0.8667,0.11
+ICICIBANK_FY26_Q4,Q&A,0.0,5.882,"As we may have discussed in the past, if we look back 2 to 3 quarters ago, we were probably holding back a little because of both the benchmark risk and the spreads over the benchmark.",negative,0.159,0.6758,0.1652,-0.5168
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"As the benchmark has settled, it has given us the space to grow that portfolio and that is what you have seen over the last 2 quarters and more particularly in this quarter.",positive,0.8667,0.0077,0.1256,0.859
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"It is a competitive market, but we are within that trying to operate and price appropriately across the spectrum, also focusing very much on the entire customer 360 aspect, which we do in all our businesses.",neutral,0.143,0.0086,0.8484,0.1344
+ICICIBANK_FY26_Q4,Q&A,7.143,0.0,"On the deposit side, I think while it looks like a loan growth of 15% and a deposit growth of 11%, on an average basis, they are pretty closely matched.",positive,0.8865,0.0144,0.099,0.8721
+ICICIBANK_FY26_Q4,Q&A,13.333,0.0,I mean average deposit growth would also be very similar to the average loan growth.,neutral,0.1095,0.0202,0.8703,0.0893
+ICICIBANK_FY26_Q4,Q&A,4.167,0.0,"So, if you look at it from an LCR perspective also, we are continuing to be very comfortable at about 125% average for the quarter.",positive,0.7199,0.0166,0.2635,0.7033
+ICICIBANK_FY26_Q4,Q&A,6.25,0.0,We are quite comfortable on the deposit side and CASA ratios are also holding up well.,positive,0.9487,0.019,0.0322,0.9297
+ICICIBANK_FY26_Q4,Q&A,20.0,0.0,So that should support a healthy level of loan growth.,positive,0.9224,0.0112,0.0664,0.9113
+ICICIBANK_FY26_Q4,Q&A,8.0,0.0,"Kunal Shah: Sorry, so you mentioned average, so average deposit growth is almost 10.8%, okay, so you mean to say that also for average loan growth?",neutral,0.0586,0.0509,0.8905,0.0076
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"Anindya Banerjee: The gap would not be like 11% to 15%, it will be a lower gap and that much is fine.",neutral,0.144,0.1047,0.7513,0.0393
+ICICIBANK_FY26_Q4,Q&A,10.0,0.0,"On overall liquidity and LCR basis, we are pretty comfortable.",positive,0.8117,0.0102,0.1781,0.8015
+ICICIBANK_FY26_Q4,Q&A,15.385,0.0,Deposit growth is not something that will constrain us from pursuing loan growth.,neutral,0.1018,0.0302,0.868,0.0715
+ICICIBANK_FY26_Q4,Q&A,11.111,0.0,The deposit flows are more than adequate and healthy.,positive,0.8937,0.0121,0.0942,0.8817
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"And lastly, in terms of the provisioning.",neutral,0.0384,0.0238,0.9378,0.0147
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,When we look at the overall provisioning quite low during the quarter.,negative,0.0192,0.8625,0.1184,-0.8433
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,Were there any write-backs which have happened or release which have been there during the quarter?,neutral,0.0275,0.2751,0.6974,-0.2475
+ICICIBANK_FY26_Q4,Q&A,0.0,6.25,Maybe the overall recoveries still seems to be pretty much in line with the last quarter.,positive,0.9146,0.0425,0.0429,0.8721
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,But was there any provisioning release in any of the line items?,neutral,0.0288,0.0559,0.9153,-0.027
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,Anindya Banerjee: A couple of things on the provisioning side.,neutral,0.0588,0.0372,0.904,0.0217
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"One, if you look at even on a year-on-year basis on the retail side, the net additions are lower and, in particular, over the last few quarters the additions to NPLs on the unsecured side, which get provided pretty aggressively, have been coming down.",negative,0.053,0.8986,0.0483,-0.8456
+ICICIBANK_FY26_Q4,Q&A,0.0,1.961,"So that has brought down the provisioning requirements even on the retail side, plus I would say we had a somewhat higher level of recoveries and write-backs on the corporate portfolio, including recoveries from written-off accounts, which has resulted in the provisioning for this quarter being at a pretty low level.",negative,0.0498,0.9259,0.0243,-0.876
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"Overall, for the year, as we said on the call, we were at 38 basis points.",neutral,0.0838,0.0432,0.873,0.0406
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"And if we kind of adjust the one-time KCC provision and also the corporate recoveries, we would be below 50 basis points.",neutral,0.0591,0.2579,0.683,-0.1988
+ICICIBANK_FY26_Q4,Q&A,12.5,0.0,"So, the underlying credit cost remains pretty stable.",positive,0.7988,0.0463,0.1549,0.7526
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"So maybe for Q4, nothing in particular, you're still alluding to full year.",neutral,0.0469,0.0631,0.89,-0.0163
+ICICIBANK_FY26_Q4,Q&A,0.0,4.348,"But Q4, because if I look at recoveries in corporate and business banking, it seems to be almost similar at 750 crores - 775 crores Rupees.",neutral,0.097,0.0568,0.8462,0.0402
+ICICIBANK_FY26_Q4,Q&A,0.0,6.667,"So, nothing appears to be there in terms of higher recoveries in Q4 in corporate.",positive,0.5989,0.311,0.0901,0.2879
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,Anindya Banerjee: So that's the recovery from the gross NPLs.,positive,0.8736,0.0689,0.0575,0.8047
+ICICIBANK_FY26_Q4,Q&A,0.0,3.03,"As I said, we would have also a recovery from the written-off accounts that gets netted-off in the provision line item, that would have been on the somewhat higher side in this quarter.",positive,0.8073,0.1067,0.086,0.7005
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,Thanks and all the best.,neutral,0.3171,0.0229,0.66,0.2942
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,Next question is from the line of Nitin Aggarwal from Motilal Oswal.,neutral,0.0352,0.0369,0.9278,-0.0017
+ICICIBANK_FY26_Q4,Q&A,10.0,0.0,"Hi, good evening and congrats on strong performance once again.",positive,0.9301,0.0199,0.0501,0.9102
+ICICIBANK_FY26_Q4,Q&A,10.0,0.0,"The first question, Anindya, is on the fee income growth.",neutral,0.0403,0.0228,0.9368,0.0175
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,How do you look at this over the coming year?,neutral,0.0322,0.0271,0.9407,0.0051
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,What steps are we taking to drive better traction on this line?,neutral,0.3099,0.0088,0.6813,0.3011
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"Anindya Banerjee: I guess if we look at the broad areas of fee income that we focus on, I think on the transaction banking in which I would include both trade aspects as well as forex and derivatives, and on the deposit account linked fees, deposit, demat, etc.",neutral,0.0504,0.0157,0.9339,0.0346
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,I think we are doing reasonably well.,positive,0.8318,0.016,0.1522,0.8158
+ICICIBANK_FY26_Q4,Q&A,-7.692,0.0,"On the cards and payment side, this year has been a little slow.",negative,0.0892,0.7906,0.1202,-0.7013
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,We have not grown as much there in terms of fees and that would be one area for us to focus on.,neutral,0.1273,0.0122,0.8605,0.1151
+ICICIBANK_FY26_Q4,Q&A,5.263,0.0,"I think more recently, as the loan growth has picked up, the lending-linked fees have also picked up and we will hopefully see that momentum sustain going forward, but this is something we'll have to keep calibrating.",positive,0.8477,0.0128,0.1395,0.8349
+ICICIBANK_FY26_Q4,Q&A,-1.613,0.0,And can you also give some color as to what has been the impact from RBI's recent foreign currency control regulations that they came up with in respect to the net open position and the NDF regulations as to how much has been the impact on the other income and any losses that we have incurred because of that this quarter?,neutral,0.0255,0.1178,0.8567,-0.0923
+ICICIBANK_FY26_Q4,Q&A,-3.333,0.0,"Anindya Banerjee: So we have a net treasury loss of 1.06 billion Rupees, that's after taking into account the impact of the mark-to-market as of March 31 on the outstanding forwards.",negative,0.0167,0.9492,0.0342,-0.9325
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,So that's factored into those numbers.,neutral,0.0544,0.0245,0.9211,0.0298
+ICICIBANK_FY26_Q4,Q&A,12.5,12.5,And the last question is around the growth.,neutral,0.0418,0.0381,0.9201,0.0036
+ICICIBANK_FY26_Q4,Q&A,10.714,0.0,"We have seen a very strong pickup in the system numbers, even ICICI Bank in the last two quarters have picked up very well on the growth front.",positive,0.9542,0.0216,0.0242,0.9325
+ICICIBANK_FY26_Q4,Q&A,10.0,0.0,How do you look at this momentum going into FY27?,neutral,0.0434,0.0255,0.9311,0.018
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,Is this like something that will pick steam further or is it kind of has already reached the high point?,neutral,0.0693,0.077,0.8537,-0.0078
+ICICIBANK_FY26_Q4,Q&A,3.509,0.0,"I mean, overall, the growth will broad base from here further in respect to unsecured loans and some of the other segments which are not contributing, like mortgages started to pick up now or you think that 16-odd percent growth where we are right now is like already on the upper end that we are looking at?",neutral,0.3758,0.024,0.6002,0.3519
+ICICIBANK_FY26_Q4,Q&A,9.091,0.0,Anindya Banerjee: We wouldn't get into giving a growth number.,neutral,0.0368,0.0361,0.9271,0.0006
+ICICIBANK_FY26_Q4,Q&A,2.564,0.0,"I think that post all the measures that were taken at a policy level through last year and from our own side, I think with some other factors like the interest rates stabilizing, benchmark stabilizing, growth has picked up.",positive,0.9211,0.0229,0.056,0.8982
+ICICIBANK_FY26_Q4,Q&A,10.0,0.0,And general outlook on the economy has been quite positive.,positive,0.9465,0.0179,0.0356,0.9286
+ICICIBANK_FY26_Q4,Q&A,0.0,3.846,"Of course, more recently, since March, the conflict in West Asia has clouded the outlook in the sense that it has created some amount of uncertainty.",negative,0.0195,0.9318,0.0487,-0.9124
+ICICIBANK_FY26_Q4,Q&A,15.789,5.263,"But from our side, we believe we have a strong franchise, healthy capital levels and strong funding and liquidity.",positive,0.9247,0.0103,0.0651,0.9144
+ICICIBANK_FY26_Q4,Q&A,0.0,5.882,"So, we would want to leverage that to grow the business within our parameters of risk acceptance.",positive,0.55,0.0082,0.4418,0.5418
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"And sorry, if I can squeeze one more.",neutral,0.1215,0.1467,0.7318,-0.0252
+ICICIBANK_FY26_Q4,Q&A,2.778,0.0,"And especially on the credit cost line, wherein I think everybody has been waiting for some normalization, some uptick in credit costs in the banking system and yet you've reported a sharp improvement here again.",positive,0.9488,0.0281,0.0231,0.9207
+ICICIBANK_FY26_Q4,Q&A,4.878,0.0,"While our guidance remains below 50 basis points, but in terms of your own confidence and assessment, do you feel more confident now versus how things were in the prior years because our guidance in general has been sub-50% over the years.",neutral,0.2401,0.1185,0.6414,0.1217
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"So, how do you see like and compare this now versus what you have guided in the past?",neutral,0.0708,0.0284,0.9008,0.0423
+ICICIBANK_FY26_Q4,Q&A,9.091,0.0,"Anindya Banerjee: I would think if you look at the different segments of the business, the corporate sector is pretty strong, and they are well funded with healthy balance sheets and significant resilience.",positive,0.9146,0.0119,0.0736,0.9027
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"And on the retail side, banks, including us, have been reasonably sensible about credit selection and the customers also have held up well.",positive,0.9222,0.0181,0.0597,0.9041
+ICICIBANK_FY26_Q4,Q&A,-3.03,0.0,"We had maybe 1 year, 1.5 year, 2 years ago, some increase in delinquencies on the personal loan side, but with regulatory action and with the steps taken by banks that also was fairly quickly contained.",neutral,0.2554,0.0715,0.6732,0.1839
+ICICIBANK_FY26_Q4,Q&A,9.091,0.0,So that is showing up in these very healthy credit numbers.,positive,0.7854,0.0229,0.1918,0.7625
+ICICIBANK_FY26_Q4,Q&A,-4.545,0.0,"And while there are these externalities to be monitored, we don't, at the moment, see any cause for concern as such.",neutral,0.0629,0.0403,0.8968,0.0226
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"The other portfolio, which is reasonably large now and has grown rapidly over the last few years, is the whole business banking portfolio.",neutral,0.1266,0.0082,0.8652,0.1184
+ICICIBANK_FY26_Q4,Q&A,0.0,12.5,"And again, one would have to monitor any potential impact of the external events on that.",neutral,0.0405,0.0522,0.9074,-0.0117
+ICICIBANK_FY26_Q4,Q&A,2.439,0.0,"But I would say, that is a portfolio that at least to the extent that we have a track record has been tested through COVID, the energy dislocation of 2022 and then the whole tariff issue and has held up reasonably well.",positive,0.934,0.0135,0.0525,0.9204
+ICICIBANK_FY26_Q4,Q&A,5.882,5.882,"So that gives us some degree of confidence, but we will monitor it as we go along.",neutral,0.2874,0.0116,0.701,0.2758
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,Next question is from Mahrukh Adajania from Tara Capital.,neutral,0.0305,0.0803,0.8892,-0.0499
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,I had a couple of questions.,neutral,0.0516,0.0438,0.9046,0.0078
+ICICIBANK_FY26_Q4,Q&A,3.125,0.0,"Firstly, after this war, would you have tightened any credit parameter or any credit rule going into FY27 or its business as usual or growth as usual across segments, even small segments?",neutral,0.0507,0.0473,0.902,0.0034
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,So that's my first question.,neutral,0.0516,0.043,0.9054,0.0086
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"Secondly, if you see your yield on advances, what you reported in the presentation, that's been coming off over the last 2 quarters.",negative,0.0952,0.6036,0.3012,-0.5084
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"Of course, there have been the impact of rate cuts as well.",positive,0.4291,0.1744,0.3965,0.2547
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,But can we say that yields have now bottomed because your cost of funds has also come down materially?,negative,0.0179,0.9558,0.0263,-0.9379
+ICICIBANK_FY26_Q4,Q&A,0.0,11.111,I believe most of the repricing is done there.,neutral,0.11,0.0235,0.8666,0.0865
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"So, in terms of yield, is this now close to the bottom?",neutral,0.0469,0.334,0.619,-0.2871
+ICICIBANK_FY26_Q4,Q&A,0.0,3.226,"Anindya Banerjee: On the first question side, we have looked at and continue to look at regularly all the potential sectoral impact as well as the impact at a client level.",neutral,0.0854,0.0219,0.8926,0.0635
+ICICIBANK_FY26_Q4,Q&A,0.0,4.348,"I would not say that we have specifically tightened anything or are excluding any segment, but we have our understanding of which are the segments that potentially need, require closer monitoring, and we are doing that, and we will calibrate our actions as we go along.",neutral,0.0628,0.0208,0.9164,0.042
+ICICIBANK_FY26_Q4,Q&A,6.667,0.0,"Overall, I think, as I said, we are continuing to focus on growing the business.",positive,0.7837,0.0076,0.2087,0.7761
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"On the yield, I think we have, of course, this quarter seen the impact of the December repo cut, and we'll just have to, as we go along, look at how incremental pricing, etc., play out in the market, and we'll have some amount of deposit repricing also.",neutral,0.1878,0.0678,0.7444,0.12
+ICICIBANK_FY26_Q4,Q&A,0.0,3.125,"So, I guess, at a margin level, we continue to look at sort of range-bound margins, unlikely to move up, but should be broadly in this range is what we would think.",positive,0.7765,0.0483,0.1752,0.7282
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,And I just have one last question.,neutral,0.0371,0.0631,0.8997,-0.026
+ICICIBANK_FY26_Q4,Q&A,-14.286,0.0,You explained the decline in credit cost.,positive,0.5174,0.287,0.1956,0.2304
+ICICIBANK_FY26_Q4,Q&A,-9.091,0.0,"Was it more driven by unsecured slippage coming down or more by corporate slippage this quarter, I mean, more by corporate recoveries?",negative,0.0312,0.6103,0.3585,-0.5791
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"So this quarter, we saw a higher level of recoveries and write-backs on the corporate portfolio, including recoveries from written-off accounts.",positive,0.6886,0.2546,0.0568,0.4341
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"But in general, the retail credit costs, as you can see from the retail net additions itself, have been coming down, so the retail credit costs have also been coming down.",negative,0.0304,0.9276,0.042,-0.8972
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"And within that, the unsecured has been moderating.",positive,0.7292,0.039,0.2318,0.6902
+ICICIBANK_FY26_Q4,Q&A,16.667,0.0,So secured was anyway pretty stable.,neutral,0.3952,0.0356,0.5691,0.3596
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,So that is having a beneficial impact on the provisions.,positive,0.495,0.0124,0.4926,0.4826
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,Moderator: Next question is from the line of Seshadri Sen from Emkay Global.,neutral,0.0259,0.0359,0.9383,-0.01
+ICICIBANK_FY26_Q4,Q&A,14.286,0.0,Seshadri Sen: Thank you for the opportunity.,positive,0.8375,0.0109,0.1516,0.8266
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,I have a couple of questions.,neutral,0.0456,0.05,0.9044,-0.0043
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"One is, for the second successive quarter, your credit card book is contracting.",negative,0.0135,0.9675,0.019,-0.954
+ICICIBANK_FY26_Q4,Q&A,4.545,0.0,"Is that just the nature of the business, seasonal, or are you taking any interventions in terms of trying to boost profitability?",neutral,0.069,0.0265,0.9045,0.0425
+ICICIBANK_FY26_Q4,Q&A,2.941,5.882,"And overall, if you could comment on how the profitability of the credit card business is trending because revolver rates are coming down, cost of acquisitions seems to be moving up a little bit?",positive,0.6194,0.1681,0.2125,0.4513
+ICICIBANK_FY26_Q4,Q&A,-2.778,0.0,"Anindya Banerjee: The decline we saw in Q3 was really seasonal because there was a sharp buildup of the book towards the end of Q2 due to the festive season spend, which ran off in Q3.",negative,0.0156,0.966,0.0184,-0.9503
+ICICIBANK_FY26_Q4,Q&A,-3.571,0.0,"The small decline in the fourth quarter, I would say, we can't really say that it is seasonal, it is really a function of spends and revolvers.",negative,0.0235,0.906,0.0706,-0.8825
+ICICIBANK_FY26_Q4,Q&A,12.0,0.0,"From our perspective, I think we are focused on growing the business and growing it with the right set of customers in a profitable way.",positive,0.8052,0.0071,0.1877,0.7982
+ICICIBANK_FY26_Q4,Q&A,10.0,0.0,And we have been seeing reasonably steady new customer acquisition.,positive,0.9209,0.0234,0.0558,0.8975
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"I think the level of revolvers, etc., has been an issue for the industry, so that is something that we'll have to deal with.",negative,0.0326,0.722,0.2454,-0.6895
+ICICIBANK_FY26_Q4,Q&A,8.333,0.0,But we would hope to see better numbers in terms of growth.,positive,0.9315,0.0121,0.0564,0.9194
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"And as I mentioned in a prior response, one of the analysts earlier asked about fees, on the fees as well.",neutral,0.0384,0.0274,0.9342,0.011
+ICICIBANK_FY26_Q4,Q&A,5.556,0.0,"Profitability, yes, I mean, at a very high level, if you look at over the last few years, the decline in the level of revolvers has impacted profitability, but it still remains a very profitable business, and it is a business with many levers of profitability, including on the cost side, reward side, etc.",positive,0.4623,0.0996,0.4381,0.3627
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,I think we keep tweaking those as well.,neutral,0.0496,0.0477,0.9027,0.002
+ICICIBANK_FY26_Q4,Q&A,6.25,0.0,"So overall, it's a business one would continue to have a very strong focus on.",neutral,0.4048,0.0082,0.587,0.3966
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,And my second question is on the corporate loan outlook.,neutral,0.0386,0.0523,0.909,-0.0137
+ICICIBANK_FY26_Q4,Q&A,3.846,0.0,"Both tactically in the short-term while the energy crisis and the war is on and also from a slightly medium perspective, what are your growth aspirations?",neutral,0.0533,0.0242,0.9225,0.029
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,What are the key drivers?,neutral,0.0375,0.0311,0.9313,0.0064
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,Are there any particular segments that you're looking at?,neutral,0.0342,0.0276,0.9383,0.0066
+ICICIBANK_FY26_Q4,Q&A,9.524,0.0,"Anindya Banerjee: So, we are very focused on the counterparty and in terms of the quality and the overall business opportunity.",neutral,0.1748,0.0093,0.816,0.1655
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"Our funnels are open, and we are in a constant dialogue with the clients.",neutral,0.2939,0.0107,0.6954,0.2832
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"Wherever there is a level at which it makes sense, both for the client and the bank, the business happens.",neutral,0.0302,0.0272,0.9426,0.003
+ICICIBANK_FY26_Q4,Q&A,4.348,0.0,"Over the last 2 quarters, we have seen a reasonably good accretion to the corporate book, and we continue to see opportunities going ahead.",positive,0.945,0.0167,0.0383,0.9283
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"I think with the better-rated clients, we will look through any short-term issues arising out of this crisis and see how we can work with them over the longer term.",positive,0.7367,0.0092,0.254,0.7275
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,Seshadri Sen: Thank you so much.,positive,0.8252,0.0155,0.1594,0.8097
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,We'll take our next question from the line of Rikin Shah from IIFL Capital.,neutral,0.0355,0.0241,0.9404,0.0114
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"Rikin Shah: Hi, good evening.",positive,0.6796,0.0174,0.303,0.6622
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,First one is on operating expenses.,neutral,0.0258,0.1517,0.8225,-0.1259
+ICICIBANK_FY26_Q4,Q&A,14.286,0.0,The operating expenses growth was about at 11.5%-12%.,neutral,0.1423,0.0293,0.8284,0.113
+ICICIBANK_FY26_Q4,Q&A,0.0,5.0,"This year has been higher than the peers, perhaps due to the increase in the average remuneration for the employees.",positive,0.9582,0.0228,0.019,0.9354
+ICICIBANK_FY26_Q4,Q&A,5.0,0.0,"So how should we think about it going into next year, especially when your volume growth is also picking up?",neutral,0.2043,0.0401,0.7556,0.1643
+ICICIBANK_FY26_Q4,Q&A,4.762,0.0,"So, does this further rise in terms of the overall expenses growth or are there certain levers to bring that down?",neutral,0.1804,0.0184,0.8012,0.1619
+ICICIBANK_FY26_Q4,Q&A,0.0,6.25,"Second, Anindya, could you comment on the government SA balances where we were seeing some outflows?",neutral,0.0739,0.0974,0.8286,-0.0235
+ICICIBANK_FY26_Q4,Q&A,7.143,0.0,And should we start seeing some growth even in the institutional SA going ahead?,positive,0.738,0.0106,0.2514,0.7274
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,So those are my two questions.,neutral,0.0462,0.047,0.9068,-0.0008
+ICICIBANK_FY26_Q4,Q&A,0.0,3.571,"Anindya Banerjee: So as far as the operating expenses are concerned, if we look at this year, more or less, it has been in line with our expectations.",positive,0.9102,0.055,0.0348,0.8552
+ICICIBANK_FY26_Q4,Q&A,0.0,9.524,"Couple of areas where the costs have been somewhat higher than what we would have expect, would have started out with.",positive,0.6001,0.0215,0.3784,0.5785
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"One is on the priority sector compliance and the second is, to some extent, on the remuneration because of the Labour Code and a couple of others, like the market movement impact that we saw in March.",neutral,0.0544,0.0558,0.8897,-0.0014
+ICICIBANK_FY26_Q4,Q&A,7.407,0.0,"And the final numbers on business growth are a little ahead of operating expenses growth, and we hope that, that will be sustained over the next year.",positive,0.9298,0.017,0.0532,0.9128
+ICICIBANK_FY26_Q4,Q&A,10.526,0.0,"So, definitely, we would want to have opex growth at a level which is below the top line growth.",neutral,0.1221,0.14,0.7379,-0.0179
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,That would be our objective.,neutral,0.0697,0.0154,0.9149,0.0543
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,And the government SA balances?,neutral,0.0492,0.0478,0.9029,0.0014
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"Anindya Banerjee: Yes, government SA balances.",positive,0.5644,0.0679,0.3678,0.4965
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"So, as we had said last time, those are in the low-teens as a proportion of the balances.",neutral,0.0283,0.1268,0.8449,-0.0985
+ICICIBANK_FY26_Q4,Q&A,0.0,6.25,"I think this quarter, it's been maybe the level of rundown has been somewhat lower.",negative,0.0975,0.8348,0.0677,-0.7373
+ICICIBANK_FY26_Q4,Q&A,2.941,0.0,"But really, that's something that we will have to just bake into our plans and really focus on growing the money in bank, as we call it, from the other set of customers.",neutral,0.1032,0.0136,0.8832,0.0897
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,And if I can just squeeze in one last question.,neutral,0.0531,0.0249,0.922,0.0282
+ICICIBANK_FY26_Q4,Q&A,0.0,7.143,Could you comment on how much residual deposit repricing is remaining in your case?,neutral,0.0246,0.1544,0.8211,-0.1298
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"Anindya Banerjee: Don't really give a number of that kind, but I guess maybe till the last summer, our peak rates were more in the 1-year kind of level.",neutral,0.0465,0.0535,0.8999,-0.007
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,So that's kind of the repricing horizon.,neutral,0.0813,0.0675,0.8512,0.0137
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"Rikin Shah: Okay, got it.",neutral,0.1082,0.0196,0.8722,0.0886
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,Next question is from Param Subramanian from Investec.,neutral,0.0319,0.0515,0.9166,-0.0196
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"Param Subramanian: Hi, good evening.",positive,0.7548,0.0194,0.2259,0.7354
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,Thanks for taking my question.,neutral,0.1808,0.0293,0.7899,0.1515
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"Firstly, on rural loans, so there is a sharp uptick in this quarter.",positive,0.9126,0.0533,0.0342,0.8593
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"So, what is driving that 18% quarter-on-quarter?",neutral,0.0478,0.1811,0.7711,-0.1333
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"Anindya Banerjee: So part of it is due to, I think, over the last couple of quarters, higher demand for gold loans and we have also geared up our machinery.",positive,0.935,0.0193,0.0457,0.9157
+ICICIBANK_FY26_Q4,Q&A,0.0,2.439,"I mean, some of it is not strictly rural, although we club it in that segment, it could be from a broader range of branches, but that would be one of the drivers in addition to other elements of the portfolio.",neutral,0.056,0.0137,0.9303,0.0423
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,And where are we in terms of the issue that came up in the last quarter on the priority sector related provisioning.,neutral,0.0459,0.0289,0.9251,0.017
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"We have been talking about, say, recoveries of those provisions gradually over the next year.",positive,0.5844,0.0405,0.3751,0.5439
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,So any update you want to give on that?,neutral,0.0403,0.0199,0.9398,0.0203
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"Anindya Banerjee: As we said earlier, as of March, we continue to hold those provisions.",neutral,0.1046,0.0234,0.8721,0.0812
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"We're in the process of working through that portfolio, as we said to try and bring it into conformity with the requirements of the agri lending classification.",neutral,0.2233,0.0097,0.767,0.2136
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,And maybe we will have an update on that a quarter-or-so from now.,neutral,0.0813,0.0152,0.9035,0.0661
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"And Anindya, broadly, where are we in terms of, say, our PSL compliance, say on SMFs, etc., since we are at the end of the year?",neutral,0.0479,0.0251,0.927,0.0228
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"Anindya Banerjee: So it's pretty much, I think, the same picture.",neutral,0.0635,0.0326,0.9039,0.0308
+ICICIBANK_FY26_Q4,Q&A,-5.882,0.0,"I mean, we would be compliant overall, we will have some shortfall on the small agri side.",neutral,0.1914,0.3783,0.4303,-0.1869
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,So that's pretty much the same picture.,neutral,0.0547,0.0555,0.8898,-0.0009
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,Thank you so much and congrats on the quarter.,positive,0.6942,0.018,0.2878,0.6763
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,Next question is from the line of Piran Engineer from CLSA.,neutral,0.0306,0.0269,0.9425,0.0036
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,Piran Engineer: Congratulations on the quarter.,positive,0.8486,0.0182,0.1331,0.8304
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,Moderator: Piran your audio is not very clear.,neutral,0.0255,0.101,0.8735,-0.0755
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"Can you use the handset mode, please.",neutral,0.0328,0.0243,0.9429,0.0086
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"Piran Engineer: Yes, one second.",neutral,0.0319,0.0328,0.9354,-0.0009
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,Piran Engineer: Congrats on the quarter.,positive,0.8694,0.0179,0.1128,0.8515
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"Firstly, just a clarification on the government deposits being in low-teens, it's low-teen share of total deposits or low-teen share of SA?",neutral,0.0234,0.0966,0.88,-0.0732
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,Government SA is a low-teen share of SA.,neutral,0.022,0.2689,0.7091,-0.2469
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,Moderator: Piran I am sorry you are sounding muffled.,negative,0.0339,0.748,0.2181,-0.7141
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,Piran Engineer: Can management hear me?,neutral,0.0485,0.0309,0.9206,0.0176
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"Moderator: Now, it is fine.",neutral,0.0626,0.1184,0.819,-0.0558
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,I got the answer to the first question.,neutral,0.0683,0.023,0.9087,0.0453
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"On the second question, just wanted to understand on home loans.",neutral,0.0575,0.025,0.9175,0.0326
+ICICIBANK_FY26_Q4,Q&A,6.977,0.0,"Firstly, is there also an element of lower prepayment rate driving the pickup in home loan growth for this quarter or is it just a question that now repo rate cuts have ended, as you said, and now you all are pushing growth?",neutral,0.1076,0.2935,0.5989,-0.1859
+ICICIBANK_FY26_Q4,Q&A,7.692,0.0,"Anindya Banerjee: So, I would say it's more a pickup in disbursements.",negative,0.0547,0.5382,0.4071,-0.4836
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"Like-for-like, Anindya, let's say, for the repo rate.",neutral,0.0504,0.0183,0.9314,0.0321
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"Moderator: Piran, sorry, we lost you, again.",negative,0.0414,0.7914,0.1672,-0.75
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"Piran Engineer: So just pre-repo cut cycle to today, how much incremental disbursements, of course?",neutral,0.0335,0.0298,0.9366,0.0037
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"Anindya Banerjee: I think we are not able to hear you, Piran.",neutral,0.0408,0.3353,0.6239,-0.2946
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,Maybe we can just take this offline?,neutral,0.0505,0.0367,0.9128,0.0138
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,We'll take our next question from the line of Chintan from Autonomous Research.,neutral,0.0426,0.0259,0.9314,0.0167
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,Thanks for taking my question.,neutral,0.1808,0.0293,0.7899,0.1515
+ICICIBANK_FY26_Q4,Q&A,8.333,0.0,How do we see the growth outlook for the coming few quarters?,neutral,0.0587,0.0195,0.9218,0.0393
+ICICIBANK_FY26_Q4,Q&A,8.333,0.0,We're talking about nice growth in the system in this quarter.,positive,0.9509,0.0151,0.034,0.9358
+ICICIBANK_FY26_Q4,Q&A,0.0,7.692,"But clearly, it's too early to incorporate the supply shock into expectations.",neutral,0.0543,0.0827,0.8629,-0.0284
+ICICIBANK_FY26_Q4,Q&A,2.632,0.0,"As you look forward, as you look into your books, as you see how corporates are getting impacted by this, how do you think both your book and system loan growth will develop over the next few quarters?",neutral,0.1953,0.0112,0.7936,0.1841
+ICICIBANK_FY26_Q4,Q&A,-5.882,0.0,"Anindya Banerjee: No, it's very difficult to answer that question because the outlook on the underlying...",neutral,0.0466,0.3692,0.5842,-0.3227
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"Moderator: I'm sorry, sir, you're not audible.",negative,0.0343,0.6076,0.3581,-0.5734
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"Ladies and gentlemen, please stay connected, we've lost the management line.",negative,0.022,0.9034,0.0746,-0.8814
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"Ladies and gentlemen, we have the management team back online.",neutral,0.1051,0.0127,0.8822,0.0924
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"Chintan Joshi Yes, I am still here.",neutral,0.0975,0.0212,0.8813,0.0763
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,I think Anindya was answering my question.,neutral,0.0711,0.0498,0.879,0.0213
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,I will let him finish.,neutral,0.0532,0.025,0.9219,0.0282
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,I don't know where you lost us.,neutral,0.0354,0.1949,0.7697,-0.1595
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,Chintan: Pretty much from the start.,neutral,0.0506,0.0273,0.9221,0.0233
+ICICIBANK_FY26_Q4,Q&A,0.0,5.128,"Anindya Banerjee: Essentially, it’s very difficult to make a prediction at the current time because this is an evolving situation, but as we said we believe the system is going into it with a reasonable degree of resilience.",positive,0.8365,0.0209,0.1426,0.8156
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"So, we will wait and see how the demand conditions pan out.",neutral,0.068,0.0231,0.9089,0.0449
+ICICIBANK_FY26_Q4,Q&A,2.778,0.0,"I think as far as we are concerned, we see that we have strong levels of capital, liquidity funding and a large franchise and we would continue to try to use that to grow the business.",positive,0.8934,0.0077,0.0989,0.8857
+ICICIBANK_FY26_Q4,Q&A,0.0,6.25,"Of course, we'll have to keep calibrating the risk acceptance levels as we go along.",neutral,0.0893,0.0205,0.8902,0.0689
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"Chintan: But are you seeing anything in your corporate or business banking book that looks like production is falling, slowing down, working capital limits are not getting utilized?",negative,0.0112,0.9533,0.0354,-0.9421
+ICICIBANK_FY26_Q4,Q&A,-11.111,0.0,Are you seeing any stress in your early indicators?,negative,0.0607,0.6845,0.2548,-0.6238
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,Anindya Banerjee: It's too early to make any call or generalization of that kind.,neutral,0.0315,0.0607,0.9079,-0.0292
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,And then a quick follow-up on your cost of deposit point.,neutral,0.0283,0.0293,0.9424,-0.0011
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"I think you said that there should be some more residual re-pricing left, but you also said that kind of take the duration as 1 year, which is slightly contradictory.",neutral,0.0732,0.098,0.8287,-0.0248
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,Is there kind of more to go on cost of deposit in terms of residual re-pricing?,neutral,0.0335,0.0536,0.9129,-0.0201
+ICICIBANK_FY26_Q4,Q&A,0.0,3.846,"Anindya Banerjee: I guess, if you look at where the deposit rates were a little more than a year ago, they are at somewhat lower levels.",negative,0.1125,0.7407,0.1469,-0.6282
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"And the large rate cut cycle happened in June and then there was some further cut, small cut in December.",neutral,0.0629,0.0881,0.849,-0.0251
+ICICIBANK_FY26_Q4,Q&A,0.0,5.263,"So, as I said, overall, on the margin side, we expect it to be range bound from here on.",neutral,0.2612,0.0193,0.7195,0.2419
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"And finally, on cost-to-income ratio.",neutral,0.0456,0.0348,0.9196,0.0108
+ICICIBANK_FY26_Q4,Q&A,22.222,0.0,This year operating expenses growth has led top-line growth.,positive,0.9549,0.017,0.0281,0.9379
+ICICIBANK_FY26_Q4,Q&A,8.333,8.333,Could we say we are committed to delivering positive jaws next year?,positive,0.8531,0.0088,0.1381,0.8443
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,Anindya Banerjee: We really look at the PPOP and the PBT post credit costs.,neutral,0.0541,0.0207,0.9252,0.0334
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"So, it's not that we are looking at managing or targeting a particular cost-to-income metric.",neutral,0.0544,0.0226,0.923,0.0318
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"So obviously, our objective would be to grow revenues ahead of costs.",positive,0.654,0.0107,0.3353,0.6434
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"So, we will see how it evolves.",neutral,0.0629,0.0135,0.9236,0.0494
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,That's certainly the way in which we would like to drive the bank.,neutral,0.1269,0.0098,0.8633,0.1172
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"Ladies and gentlemen, we'll take that as the last question for today.",neutral,0.0292,0.0461,0.9247,-0.0168
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,I would now like to hand the conference back to management for closing comments.,neutral,0.034,0.0198,0.9461,0.0142
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,Anindya Banerjee: Thank you very much and we'll be available to take questions if there are any follow-ups.,neutral,0.1571,0.0137,0.8292,0.1433
+ICICIBANK_FY26_Q4,Q&A,0.0,0.0,"On behalf of ICICI Bank, that concludes this conference.",neutral,0.0333,0.0158,0.951,0.0175
+ICICIBANK_FY26_Q4,Q&A,0.0,8.333,Thank you for joining us and you may now disconnect your lines.,neutral,0.0308,0.1952,0.774,-0.1643
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,"Moderator: Ladies and gentlemen, good day, and welcome to ICICI Bank Limited Q1-FY2027 Earnings Conference Call.",neutral,0.0869,0.0156,0.8975,0.0712
+ICICIBANK_FY27_Q1,Prepared,3.571,0.0,"As a reminder, all participant lines will be in the listen only mode and there will be an opportunity for you to ask questions after the presentation concludes.",neutral,0.0378,0.0166,0.9455,0.0212
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,"Should you need assistance during the conference call, please signal an operator by pressing “*” then “0” on your touch-tone phone.",neutral,0.0436,0.023,0.9334,0.0206
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,Please note that this conference is being recorded.,neutral,0.0202,0.0334,0.9464,-0.0132
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,Please note that this conference is being recorded.,neutral,0.0202,0.0334,0.9464,-0.0132
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,I now hand the conference over to Mr.,neutral,0.0613,0.0153,0.9234,0.046
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,"Sandeep Bakhshi, Managing Director and Chief Executive Officer of ICICI Bank.",neutral,0.0341,0.0207,0.9453,0.0134
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,"Thank you, and over to you, sir.",neutral,0.1592,0.0113,0.8295,0.148
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,Bakhshi’s opening remarks Thank you.,positive,0.5266,0.0131,0.4603,0.5134
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,Good evening to all of you and welcome to the ICICI Bank Earnings Call to discuss the results for Q1 of FY2027.,neutral,0.1695,0.0117,0.8188,0.1577
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,"Joining us today on this call are Sandeep Batra, Rakesh, Ajay, Anindya and Abhinek.",neutral,0.0576,0.0171,0.9253,0.0404
+ICICIBANK_FY27_Q1,Prepared,10.0,0.0,"At ICICI Bank, our strategic focus continues to be on growing profit before tax excluding treasury through the 360-degree customer centric approach and by serving opportunities across ecosystems and micro-markets.",positive,0.688,0.0068,0.3052,0.6811
+ICICIBANK_FY27_Q1,Prepared,13.333,0.0,The profit before tax excluding treasury grew by 20.9% year-on-year to 189.75 billion Rupees in this quarter.,positive,0.9517,0.0186,0.0297,0.9332
+ICICIBANK_FY27_Q1,Prepared,7.692,0.0,The core operating profit increased by 15.6% year-on-year to 202.35 billion Rupees in this quarter.,positive,0.9557,0.018,0.0263,0.9377
+ICICIBANK_FY27_Q1,Prepared,5.882,0.0,The core operating profit excluding dividend from subsidiaries increased by 18.3% year-on-year to 191.25 billion Rupees in this quarter.,positive,0.9549,0.0194,0.0257,0.9355
+ICICIBANK_FY27_Q1,Prepared,15.385,0.0,The profit after tax grew by 15.9% year-on-year to 148.05 billion Rupees in this quarter.,positive,0.9493,0.0163,0.0344,0.933
+ICICIBANK_FY27_Q1,Prepared,11.111,0.0,"Total deposits grew by 14.0% year-on-year and 2.2% sequentially at June 30, 2026.",positive,0.9222,0.0123,0.0655,0.9099
+ICICIBANK_FY27_Q1,Prepared,9.091,0.0,Average deposits grew by 14.0% year-on-year and 6.1% sequentially and average current and savings account deposits grew by 12.1% year-on-year and 4.7% sequentially during this quarter.,positive,0.9372,0.0206,0.0422,0.9166
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,The Bank’s average liquidity coverage ratio for the quarter was about 124%.,neutral,0.0529,0.0234,0.9237,0.0296
+ICICIBANK_FY27_Q1,Prepared,6.25,0.0,"The overall loan portfolio including the international branches portfolio grew by 19.6% year-on-year and 5.0% sequentially at June 30, 2026.",positive,0.9421,0.0141,0.0438,0.928
+ICICIBANK_FY27_Q1,Prepared,11.111,0.0,The retail loan portfolio grew by 12.0% year-on-year and 2.7% sequentially.,positive,0.9521,0.0177,0.0303,0.9344
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,"Including non-fund based outstanding, the retail portfolio was 41.1% of the total portfolio.",neutral,0.0233,0.0394,0.9372,-0.0161
+ICICIBANK_FY27_Q1,Prepared,9.091,0.0,"The rural portfolio, including gold loan grew by 35.4% year-on-year and 6.2% sequentially.",positive,0.9503,0.0162,0.0335,0.9341
+ICICIBANK_FY27_Q1,Prepared,11.111,0.0,The business banking portfolio grew by 28.2% year-on-year and 6.9% sequentially.,positive,0.9513,0.0163,0.0324,0.935
+ICICIBANK_FY27_Q1,Prepared,11.111,0.0,The domestic corporate portfolio grew by 18.5% year-on-year and 6.9% sequentially.,positive,0.9523,0.0186,0.0291,0.9337
+ICICIBANK_FY27_Q1,Prepared,9.091,0.0,"The domestic loan portfolio grew by 18.8% year-on-year and 4.6% sequentially at June 30, 2026.",positive,0.92,0.0134,0.0666,0.9066
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,"The overseas loan portfolio was 3.1% of the overall loan book at June 30, 2026.",neutral,0.0214,0.0411,0.9376,-0.0197
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,"The net NPA ratio was 0.35% at June 30, 2026 compared to 0.33% at March 31, 2026 and 0.41% at June 30, 2025.",negative,0.0976,0.8807,0.0217,-0.783
+ICICIBANK_FY27_Q1,Prepared,-5.882,0.0,"During the quarter, there were net additions of 27.07 billion Rupees to gross NPAs, excluding write-offs and sale.",positive,0.5889,0.0226,0.3885,0.5662
+ICICIBANK_FY27_Q1,Prepared,5.556,0.0,The total provisions during the quarter were 12.60 billion Rupees or 6.2% of core operating profit and 0.32% of average advances.,neutral,0.0587,0.3254,0.6159,-0.2667
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,"The provisioning coverage ratio on non-performing loans was 74.7% at June 30, 2026.",neutral,0.0534,0.0191,0.9275,0.0343
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,"In addition, the Bank continues to hold contingency provisions of 131.00 billion Rupees or about 0.8% of total advances at June 30, 2026.",neutral,0.073,0.0211,0.9059,0.0519
+ICICIBANK_FY27_Q1,Prepared,4.348,0.0,"The capital position of the Bank continued to be strong with a CET-1 ratio of 16.19% and total capital adequacy ratio of 16.84% at June 30, 2026.",positive,0.937,0.0127,0.0503,0.9244
+ICICIBANK_FY27_Q1,Prepared,15.789,5.263,"Looking ahead, we see many opportunities to drive risk calibrated profitable growth and grow market share across key segments.",positive,0.89,0.0072,0.1028,0.8828
+ICICIBANK_FY27_Q1,Prepared,8.0,0.0,"We remain focused on maintaining a strong balance sheet, prudent provisioning and healthy levels of capital while delivering sustainable and predictable returns to our shareholders.",positive,0.8301,0.0092,0.1608,0.8209
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,I now hand the call over to Anindya.,neutral,0.043,0.0124,0.9446,0.0306
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,"Anindya’s opening remarks Thank you, Sandeep.",positive,0.4956,0.0133,0.4911,0.4824
+ICICIBANK_FY27_Q1,Prepared,12.5,0.0,"I will talk about loan growth, credit quality, P&L details, and the performance of subsidiaries.",neutral,0.0376,0.0165,0.9459,0.0211
+ICICIBANK_FY27_Q1,Prepared,20.0,0.0,Loan growth Sandeep covered the loan growth across various segments.,neutral,0.1651,0.0095,0.8254,0.1556
+ICICIBANK_FY27_Q1,Prepared,13.333,0.0,"Coming to the growth across retail products, the mortgage portfolio grew by 14.6% year-on-year and 3.2% sequentially.",positive,0.9498,0.0163,0.0339,0.9336
+ICICIBANK_FY27_Q1,Prepared,14.286,0.0,Auto loans grew by 3.6% year-on-year and 1.2% sequentially.,positive,0.9441,0.0217,0.0342,0.9224
+ICICIBANK_FY27_Q1,Prepared,9.091,0.0,The commercial vehicles and equipment portfolio grew by 12.8% year-on-year and 2.2% sequentially.,positive,0.9532,0.018,0.0287,0.9352
+ICICIBANK_FY27_Q1,Prepared,14.286,0.0,Personal loans grew by 12.9% year-on-year and 4.0% sequentially.,positive,0.9482,0.0199,0.0319,0.9284
+ICICIBANK_FY27_Q1,Prepared,-11.111,0.0,The credit card portfolio declined by 1.9% year-on-year and 1.7% sequentially.,negative,0.0086,0.9754,0.016,-0.9668
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,"Within the corporate portfolio: • The total outstanding to NBFCs and HFCs was 920.52 billion Rupees at June 30, 2026 compared to 859.04 billion Rupees at March 31, 2026.",negative,0.1209,0.8569,0.0222,-0.7361
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,"The total outstanding loans to NBFCs and HFCs were about 4.5% of our advances at June 30, 2026.",neutral,0.02,0.0337,0.9463,-0.0137
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,"• The builder portfolio including construction finance, lease rental discounting, term loans and working capital was 747.21 billion Rupees at June 30, 2026 compared to 714.21 billion Rupees at March 31, 2026.",negative,0.0683,0.9152,0.0165,-0.8469
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,The builder loan portfolio was 4.3% of our total loan portfolio.,neutral,0.0217,0.0419,0.9365,-0.0202
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,Our portfolio largely comprises well-established builders and this is also reflected in the sequential increase in the portfolio.,positive,0.9324,0.0136,0.054,0.9188
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,"About 0.7% of the builder portfolio at June 30, 2026 was either rated BB and below internally or was classified as non-performing.",neutral,0.019,0.1437,0.8373,-0.1247
+ICICIBANK_FY27_Q1,Prepared,4.545,0.0,Credit quality The gross NPA additions were 55.52 billion Rupees in the current quarter compared to 62.45 billion Rupees in Q1 of last year.,negative,0.0618,0.9235,0.0147,-0.8617
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,There were gross NPA additions of 7.06 billion Rupees from the kisan credit card portfolio in the current quarter.,neutral,0.136,0.0205,0.8435,0.1155
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,We typically see higher NPA additions from the kisan credit card portfolio in the first and third quarter of a fiscal year.,positive,0.919,0.0492,0.0318,0.8699
+ICICIBANK_FY27_Q1,Prepared,-3.846,0.0,"Recoveries and upgrades from gross NPAs, excluding write-offs and sale, were 28.45 billion Rupees in the current quarter compared to 32.11 billion Rupees in Q1 of last year.",negative,0.1544,0.8286,0.0171,-0.6742
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,The net additions to gross NPAs were 27.07 billion Rupees in the current quarter compared to 30.34 billion Rupees in Q1 of last year.,negative,0.1548,0.8265,0.0187,-0.6717
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,The gross NPA additions from the retail and rural portfolios were 43.31 billion Rupees in the current quarter compared to 51.93 billion Rupees in Q1 of last year.,negative,0.0988,0.8799,0.0213,-0.7812
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,These include the KCC NPAs mentioned earlier.,neutral,0.0223,0.0323,0.9454,-0.0099
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,Recoveries and upgrades from the retail and rural portfolios were 22.10 billion Rupees in the current quarter compared to 25.25 billion Rupees in Q1 of last year.,negative,0.104,0.8776,0.0185,-0.7736
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,The net additions to gross NPAs in the retail and rural portfolios were 21.21 billion Rupees in the current quarter compared to 26.68 billion Rupees in Q1 of last year.,negative,0.2207,0.7522,0.027,-0.5315
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,The gross NPA additions from the corporate and business banking portfolios were 12.21 billion Rupees in the current quarter compared to 10.52 billion Rupees in Q1 of last year.,negative,0.1228,0.8534,0.0238,-0.7306
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,Recoveries and upgrades from the corporate and business banking portfolios were 6.35 billion Rupees in the current quarter compared to 6.86 billion Rupees in Q1 of last year.,negative,0.1053,0.8752,0.0194,-0.7699
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,There were net additions to gross NPAs of 5.86 billion Rupees in the current quarter in the corporate and business banking portfolios compared to 3.66 billion Rupees in Q1 of last year.,positive,0.8253,0.1487,0.026,0.6765
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,The gross NPAs written-off during the quarter were 16.73 billion Rupees.,negative,0.0107,0.9141,0.0752,-0.9034
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,"Further, there was sale of NPAs of 2.39 billion Rupees for cash in the current quarter.",neutral,0.073,0.0182,0.9089,0.0548
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,"The non-fund based outstanding to borrowers classified as non-performing was 22.07 billion Rupees as of June 30, 2026 as compared to 21.74 billion Rupees as of March 31, 2026 and 32.98 billion Rupees as of June 30, 2025.",negative,0.0803,0.8948,0.0249,-0.8145
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,"The loans and non-fund based outstanding to performing corporate borrowers rated BB and below was 34.85 billion Rupees at June 30, 2026 as compared to 35.19 billion Rupees at March 31, 2026 and 29.95 billion Rupees at June 30, 2025.",negative,0.0937,0.8827,0.0236,-0.7889
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,"This portfolio was about 0.2% of our advances at June 30, 2026.",neutral,0.0203,0.0515,0.9283,-0.0312
+ICICIBANK_FY27_Q1,Prepared,-3.226,0.0,"The total fund based outstanding to all standard borrowers under resolution as per various guidelines declined to 13.63 billion Rupees at June 30, 2026 from 14.96 billion Rupees at March 31, 2026 and 17.88 billion Rupees at June 30, 2025.",negative,0.0182,0.9718,0.01,-0.9536
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,"At the end of June, the total provisions, other than specific provisions on fund-based outstanding to borrowers classified as non-performing, were 229.63 billion Rupees or 1.4% of loans.",neutral,0.0257,0.0548,0.9196,-0.0291
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,"This includes the contingency provisions of 131.00 billion Rupees as well as general provision on standard assets, provisions held for non-fund based outstanding to borrowers classified as non-performing, fund and non-fund based outstanding to standard borrowers under resolution and BB and below portfolio.",neutral,0.0236,0.0272,0.9492,-0.0035
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,The Bank also continues to hold additional standard asset provision of 12.83 billion Rupees made in Q3 of FY2026 as directed by RBI in respect of the agricultural priority sector portfolio.,neutral,0.3428,0.0106,0.6466,0.3322
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,Moving on to the P&L details: C.,neutral,0.0263,0.0263,0.9474,0.0
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,P&L details Net interest income increased by 12.7% year-on-year and 6.1% sequentially to 243.84 billion Rupees in this quarter.,positive,0.9546,0.0201,0.0253,0.9346
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,The net interest margin was 4.36% in this quarter compared to 4.32% in the previous quarter and 4.34% in Q1 of last year.,negative,0.1133,0.8677,0.0189,-0.7544
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,The cost of deposits was 4.41% in this quarter compared to 4.43% in the previous quarter and 4.85% in Q1 of last year.,negative,0.034,0.9423,0.0236,-0.9083
+ICICIBANK_FY27_Q1,Prepared,3.333,0.0,The benefit of interest on tax refund was 8 basis points in the current quarter compared to 5 basis points in the previous quarter and 7 basis points in Q1 of last year.,negative,0.1755,0.7867,0.0378,-0.6113
+ICICIBANK_FY27_Q1,Prepared,3.704,0.0,"Excluding the benefit of interest on tax refund, the net interest margin would have been 4.28% in this quarter, 4.27% in previous quarter and 4.27% in Q1 of last year.",neutral,0.0438,0.0747,0.8816,-0.0309
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,"Of the total domestic loans, interest rates on about 57% of the loans are linked to the repo rate and other external benchmarks, 13% to MCLR and other older benchmarks and the remaining 30% of loans have fixed interest rates.",neutral,0.0294,0.0273,0.9433,0.0021
+ICICIBANK_FY27_Q1,Prepared,7.143,0.0,"Non-interest income, excluding treasury, grew by 16.0% year-on-year to 84.25 billion Rupees in Q1 of FY2027.",positive,0.9488,0.0192,0.0319,0.9296
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,• Fee income increased by 23.5% year-on-year to 72.86 billion Rupees in this quarter off a low base of Q1 of last year.,positive,0.9556,0.0219,0.0225,0.9338
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,"Fees from retail, rural and business banking customers constituted about 72% of the total fees in this quarter.",neutral,0.0321,0.0352,0.9326,-0.0031
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,• Dividend income from subsidiaries was 11.10 billion Rupees in this quarter compared to 13.36 billion Rupees in Q1 of last year.,negative,0.0591,0.9246,0.0163,-0.8655
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,On Costs: The Bank’s operating expenses increased by 10.4% year-on-year in this quarter compared to 11.5% year-on-year in FY2026.,positive,0.9314,0.0534,0.0152,0.8781
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,"Employee expenses increased by 5.5% year-on-year in this quarter, reflecting mainly the impact of annual increments and promotions that take place during the first quarter of every fiscal year.",positive,0.8784,0.0983,0.0233,0.7802
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,Non-employee expenses increased by 13.8% year-on-year in this quarter.,positive,0.92,0.0596,0.0204,0.8603
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,Our branch count has increased by 97 in the first quarter.,positive,0.9539,0.0139,0.0322,0.9401
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,"We had 7,608 branches as of June 30, 2026.",neutral,0.0294,0.0183,0.9523,0.0112
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,The technology expenses were about 11.4% of our operating expenses in this quarter.,neutral,0.0324,0.2269,0.7407,-0.1945
+ICICIBANK_FY27_Q1,Prepared,3.333,0.0,The total provisions during the quarter were 12.60 billion Rupees or 6.2% of core operating profit and 0.32% of average advances compared to the provisions of 18.15 billion rupees in Q1 of last year.,negative,0.1573,0.816,0.0267,-0.6588
+ICICIBANK_FY27_Q1,Prepared,11.765,0.0,The profit before tax excluding treasury grew by 20.9% year-on-year to 189.75 billion Rupees in Q1 of this year.,positive,0.9518,0.0186,0.0296,0.9332
+ICICIBANK_FY27_Q1,Prepared,3.03,0.0,There was a treasury gain of 1.51 billion Rupees in this quarter as compared to loss of 1.06 billion Rupees in the previous quarter and a gain of 12.41 billion Rupees in Q1 of last year.,positive,0.9139,0.0593,0.0268,0.8545
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,The tax expense was 43.21 billion Rupees in this quarter compared to 41.63 billion Rupees in the corresponding quarter last year.,negative,0.041,0.9435,0.0155,-0.9025
+ICICIBANK_FY27_Q1,Prepared,6.667,0.0,"The Bank has written back tax provision of 4.46 billion Rupees, pursuant to favourable tax orders.",negative,0.1237,0.613,0.2633,-0.4893
+ICICIBANK_FY27_Q1,Prepared,15.385,0.0,The profit after tax grew by 15.9% year-on-year to 148.05 billion Rupees in this quarter.,positive,0.9493,0.0163,0.0344,0.933
+ICICIBANK_FY27_Q1,Prepared,12.5,0.0,Consolidated results The consolidated profit after tax grew by 13.9% year-on-year to 154.40 billion Rupees in this quarter.,positive,0.9527,0.018,0.0293,0.9348
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,The details of the financial performance of key subsidiaries are covered in slides 33 to 35 and 54 to 59 in the investor presentation.,neutral,0.0201,0.0337,0.9462,-0.0135
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,The annualised premium equivalent of ICICI Life increased to 21.36 billion Rupees in Q1-2027 from 18.64 billion Rupees in Q1-2026.,positive,0.9498,0.0248,0.0254,0.925
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,The value of new business increased to 5.71 billion Rupees in Q1-2027 from 4.57 billion Rupees in Q1-2026.,positive,0.9478,0.0251,0.0271,0.9228
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,The value of new business margin was 26.7% in Q1-2027 compared to 24.7% in FY2026.,negative,0.1343,0.8445,0.0213,-0.7102
+ICICIBANK_FY27_Q1,Prepared,5.556,0.0,The profit after tax of ICICI Life increased to 3.86 billion Rupees in Q1-2027 from 3.02 billion Rupees in Q1-2026.,positive,0.9504,0.0244,0.0253,0.926
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,Gross Direct Premium Income of ICICI General increased to 83.18 billion Rupees in Q1-2027 from 77.35 billion Rupees in Q1-2026.,positive,0.9508,0.0248,0.0244,0.926
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,The combined ratio stood at 107.2% in Q1-2027 compared to 102.9% in Q1-2026.,negative,0.3178,0.6574,0.0248,-0.3396
+ICICIBANK_FY27_Q1,Prepared,6.667,0.0,The profit after tax was 4.03 billion Rupees in Q1-2027 compared to 7.47 billion Rupees in Q1-2026.,negative,0.0678,0.9165,0.0157,-0.8486
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,The results for the quarter include the impact of an increase in reserves pursuant to a recent judicial pronouncement.,positive,0.8077,0.0384,0.1539,0.7694
+ICICIBANK_FY27_Q1,Prepared,3.846,0.0,"The profit after tax of ICICI AMC, as per Ind AS, increased to 9.65 billion Rupees in this quarter from 7.84 billion Rupees in Q1 of last year.",positive,0.95,0.0244,0.0256,0.9257
+ICICIBANK_FY27_Q1,Prepared,3.333,0.0,"The profit after tax of ICICI Securities, as per Ind AS on a consolidated basis, was 4.19 billion Rupees in this quarter compared to 3.91 billion Rupees in Q1 of last year.",negative,0.081,0.8983,0.0207,-0.8173
+ICICIBANK_FY27_Q1,Prepared,4.0,0.0,ICICI Bank Canada had a profit after tax of 5.3 million Canadian dollars in this quarter compared to 7.8 million Canadian dollars in Q1 of last year.,negative,0.0974,0.8843,0.0183,-0.787
+ICICIBANK_FY27_Q1,Prepared,4.0,0.0,ICICI Bank UK had a profit after tax of 7.2 million US dollars in this quarter compared to 5.9 million US dollars in Q1 of last year.,negative,0.1548,0.8263,0.0189,-0.6715
+ICICIBANK_FY27_Q1,Prepared,3.571,0.0,"As per Ind AS, ICICI Home Finance had a profit after tax of 2.00 billion Rupees in the current quarter compared to 2.14 billion Rupees in Q1 of last year.",negative,0.3013,0.6767,0.022,-0.3754
+ICICIBANK_FY27_Q1,Prepared,0.0,0.0,"With this, we conclude our opening remarks, and we will now be happy to take your questions.",neutral,0.0832,0.0131,0.9037,0.0701
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,take our first question from the line of Mahrukh Adajania from Tara Capital.,neutral,0.0461,0.0261,0.9277,0.02
+ICICIBANK_FY27_Q1,Q&A,4.348,0.0,"I had a question on your loan growth outlook, given that you already achieved such good loan growth in a seasonally weak quarter.",negative,0.0837,0.8412,0.0751,-0.7576
+ICICIBANK_FY27_Q1,Q&A,7.692,0.0,"Do you find this sustaining, say, a high-teen loan growth through the year?",positive,0.6607,0.0176,0.3216,0.6431
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,Is there enough visible demand across your segments?,neutral,0.2904,0.0138,0.6958,0.2766
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,So that's my first question.,neutral,0.0516,0.043,0.9054,0.0086
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"And then on FCNR (B), if you have a target in mind and how much you've already mobilized?",neutral,0.0558,0.0177,0.9265,0.0382
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,And what is the cost effectiveness of FCNR (B) relative to your domestic term deposits?,neutral,0.0509,0.02,0.9291,0.031
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"And also, just one more question.",neutral,0.0366,0.027,0.9364,0.0096
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"The foreign loans, they've grown quite aggressively this quarter.",positive,0.9202,0.0117,0.0681,0.9086
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"So, any comments on that?",neutral,0.0467,0.0273,0.9261,0.0194
+ICICIBANK_FY27_Q1,Q&A,2.174,0.0,"So, on the first one, I think it's partly really reflective of what has happened in the system where loan growth has picked up over the last 2-3 quarters as the various policy measures, both on the fiscal side and the monetary side have taken effect.",neutral,0.3908,0.0647,0.5445,0.3261
+ICICIBANK_FY27_Q1,Q&A,16.667,0.0,"And I think not just loan growth, but a range of other high-frequency indicators are showing positive momentum.",positive,0.9341,0.0168,0.0491,0.9173
+ICICIBANK_FY27_Q1,Q&A,5.882,0.0,"We are sort of participating in that, and we will keep looking at opportunities as they come.",neutral,0.1978,0.0135,0.7887,0.1843
+ICICIBANK_FY27_Q1,Q&A,6.667,0.0,And the momentum continues to be pretty good as far as we can see it.,positive,0.9389,0.0171,0.044,0.9218
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"On the second question on FCNR (B), we don't really have any target or so on that we put out.",neutral,0.033,0.0361,0.9309,-0.0031
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"I think it's a good scheme, and we will look to mobilize as much as we can, but it is very early days yet.",neutral,0.2191,0.1395,0.6414,0.0795
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,This is something that will really play out over the next maybe 8 -10 weeks or so.,neutral,0.0546,0.0302,0.9152,0.0243
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"So, nothing that can be said on that just now.",neutral,0.0394,0.0686,0.892,-0.0292
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"From a cost effectiveness perspective, 6%.",positive,0.5822,0.0202,0.3975,0.562
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"If you look at kind of the all-in cost after hedging the coupon, etc., it will be somewhere maybe 6.30-6.40%, which is, of course, lower than wholesale rates and it will be competitive compared to the wholesale rates.",neutral,0.1188,0.0596,0.8216,0.0593
+ICICIBANK_FY27_Q1,Q&A,11.765,0.0,"Of course, there will be an incremental loan growth opportunity also as these funds start getting deployed.",positive,0.8896,0.0085,0.1019,0.881
+ICICIBANK_FY27_Q1,Q&A,10.526,0.0,"Lastly, on the international branches growth, even if you look at the previous quarter, we had a decent momentum.",positive,0.9357,0.0158,0.0486,0.9199
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"We have been seen both increase in the trade-related book as well as some borrowing by the overseas operations of Indian well-rated companies, and we have been participating in that.",positive,0.926,0.0144,0.0595,0.9116
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"As we go forward, there will be some amount of loans against FCNR deposits that will also keep adding to the loan book overseas.",neutral,0.1994,0.035,0.7656,0.1644
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,Next question is from the line of Kunal Shah from Citigroup.,neutral,0.029,0.0393,0.9316,-0.0103
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"Kunal Shah: So firstly, just a clarification on the NIMs.",neutral,0.0386,0.0205,0.9409,0.0181
+ICICIBANK_FY27_Q1,Q&A,8.333,0.0,The overall yields have held on steady despite the reversals on agri.,positive,0.9224,0.052,0.0256,0.8704
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"So, was there any offsetting recoveries also during the quarter, which has helped that in terms of sustaining the yields?",positive,0.7978,0.0382,0.164,0.7596
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,Anindya Banerjee: That's something that keeps happening on an ongoing basis.,neutral,0.0983,0.056,0.8457,0.0424
+ICICIBANK_FY27_Q1,Q&A,7.143,0.0,"Overall, the NIM reflects the healthy funding franchise, our disciplined approach consistently on both deposit and loan pricing as well as our management of the government securities book.",positive,0.8287,0.0088,0.1625,0.8199
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,That is what really held the NIM up.,neutral,0.1043,0.0809,0.8148,0.0235
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"And as for other factors, there is always some amount of collection less or more in each quarter.",neutral,0.0403,0.1299,0.8298,-0.0896
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"There was interest on income tax refund, which we have as always specifically called out.",neutral,0.0956,0.0225,0.8819,0.0731
+ICICIBANK_FY27_Q1,Q&A,5.263,0.0,"But even if adjusting for that, the NIM is stable both on a year-on-year and on a quarter-on-quarter basis.",neutral,0.3712,0.0263,0.6025,0.345
+ICICIBANK_FY27_Q1,Q&A,5.263,0.0,"So, question was more on yield because the growth is also coming in from the corporate and all, okay?",neutral,0.0871,0.0203,0.8926,0.0668
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"So, to that extent, yields are still sustained.",positive,0.6511,0.019,0.3299,0.6321
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,So that was the question.,neutral,0.0575,0.1533,0.7892,-0.0958
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"And secondly, on the agri, so now maybe larger part of the regularization, we have been working all through and would have been interacting with the regulator as well.",neutral,0.0864,0.012,0.9017,0.0744
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,So how is the approach?,neutral,0.0588,0.0198,0.9213,0.039
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,And when do we see the recoveries coming through or maybe the reversals of the provision?,neutral,0.0859,0.0462,0.8679,0.0397
+ICICIBANK_FY27_Q1,Q&A,0.0,6.667,Is it expected to come through in the second quarter or maybe it might take some time and we should see it more towards the end of the fiscal year?,neutral,0.0977,0.0213,0.8811,0.0764
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,Anindya Banerjee: I wouldn't really be able to comment on the timing.,neutral,0.0323,0.0627,0.9049,-0.0304
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"But yes, we have been working on the required remediation of the portfolio.",neutral,0.2169,0.0167,0.7664,0.2002
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,We just want to make sure that whatever we have done is correct and signed off and validated before we discuss a write-back of the provision.,neutral,0.0991,0.0284,0.8725,0.0707
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"So, we are in the process and will hopefully work it out over the next few months, but I don't want to give a timeline.",neutral,0.064,0.0319,0.9041,0.032
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,So that process is already on in terms of the validation and getting the sign-off on?,neutral,0.0538,0.0209,0.9253,0.0329
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"Anindya Banerjee: Yes, very much so.",neutral,0.2331,0.0115,0.7554,0.2216
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"We want to make sure that we are getting it right, and then we want to get it appropriately validated, the work that the field teams have done, and that process is on.",neutral,0.219,0.0146,0.7665,0.2044
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,Next question is from the line of Rikin Shah from IIFL Capital.,neutral,0.0298,0.0279,0.9423,0.0019
+ICICIBANK_FY27_Q1,Q&A,16.667,0.0,Rikin Shah: Thanks for the opportunity.,positive,0.6717,0.0141,0.3142,0.6576
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,First one is on fee income.,neutral,0.0251,0.0318,0.9431,-0.0066
+ICICIBANK_FY27_Q1,Q&A,8.333,0.0,It has accelerated significantly from 8% Y-o-Y last year to 23% Y-o-Y this quarter.,positive,0.9492,0.0232,0.0276,0.926
+ICICIBANK_FY27_Q1,Q&A,0.0,8.333,If you could just throw some colour on what is driving this?,neutral,0.0341,0.0524,0.9135,-0.0183
+ICICIBANK_FY27_Q1,Q&A,6.25,6.25,And should one expect it to remain closer to the overall balance sheet growth here onwards?,neutral,0.3654,0.0121,0.6225,0.3532
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"Anindya Banerjee: So, as I briefly mentioned in our opening remarks, there is some amount of a base effect.",neutral,0.0712,0.027,0.9019,0.0442
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"Last year, the absolute fee income in Q1 was sequentially lower over the preceding quarters, so there is some amount of base effect as well.",negative,0.0592,0.8424,0.0984,-0.7831
+ICICIBANK_FY27_Q1,Q&A,7.692,0.0,"And I think other than that, it really reflects the underlying business momentum.",neutral,0.1713,0.0137,0.815,0.1575
+ICICIBANK_FY27_Q1,Q&A,5.556,0.0,"We've seen growth pick up across all business segments, retail and corporate, while business banking has sustained.",positive,0.952,0.0145,0.0336,0.9375
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,We would continue to focus on the fee income line item as we go forward.,neutral,0.1227,0.0088,0.8685,0.1139
+ICICIBANK_FY27_Q1,Q&A,2.778,0.0,"The second question on margins, you've managed it extremely well in this cycle and now with loan growth accelerating meaningfully for you, would you continue to maintain your guidance on range-bound margins even going ahead?",neutral,0.3805,0.0133,0.6062,0.3672
+ICICIBANK_FY27_Q1,Q&A,0.0,4.762,"Anindya Banerjee: There are a lot of moving parts to it because it really depends to some extent on systemic liquidity and interest rates where, for example, in the month of May, we had seen a lot of hardening of wholesale rates.",neutral,0.1341,0.0945,0.7714,0.0397
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,That has come off substantially.,positive,0.5233,0.4254,0.0513,0.0978
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"Based on current conditions and assuming no policy rate movements, I would say it should be range bound.",neutral,0.0501,0.0341,0.9158,0.0159
+ICICIBANK_FY27_Q1,Q&A,0.0,2.273,"As we go along, we'll also have to factor in sort of the impact of the FCNR deposit mobilization and the related leverage where there could be some impact on margins, but that is something that will happen over a period of time.",neutral,0.073,0.0536,0.8734,0.0194
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"In any case, the program itself has significant advantages.",positive,0.8884,0.0083,0.1033,0.8801
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,So that's something we'll see.,neutral,0.0821,0.024,0.8939,0.0581
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"But other things being equal, I would still say range bound.",neutral,0.0585,0.0266,0.9149,0.032
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,Rikin Shah: That exactly was my third question.,neutral,0.0425,0.0596,0.8979,-0.0171
+ICICIBANK_FY27_Q1,Q&A,3.846,7.692,"So, could you talk a bit more about potential NIM and profitability profile for FCNR raised via self-leverage and versus via tie-ups with the foreign banks?",neutral,0.1444,0.008,0.8476,0.1364
+ICICIBANK_FY27_Q1,Q&A,7.692,0.0,Is it materially different in terms of the implications on margins and profitability?,neutral,0.0461,0.0387,0.9151,0.0074
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,Anindya Banerjee: I think we have just about started that whole process.,neutral,0.1299,0.0216,0.8486,0.1083
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,We'll have to wait and see.,neutral,0.033,0.1579,0.809,-0.1249
+ICICIBANK_FY27_Q1,Q&A,0.0,3.704,"It will be a combination of unleveraged deposits, the deposits where we are providing leverage and there may be some fund-raising requirement at our end as well.",neutral,0.0547,0.0163,0.929,0.0384
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,And there will be other banks providing leverage for deposits into us.,neutral,0.2394,0.0102,0.7504,0.2292
+ICICIBANK_FY27_Q1,Q&A,2.0,2.0,"As I said, the best guess we have now is that there could be some impact on the NIM, particularly because, as I mentioned in response to Mahrukh's question, the balance sheet of the international branches will expand materially if we indeed are able to mobilize a significant amount.",positive,0.935,0.0164,0.0487,0.9186
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,So that will happen and we'll see it as it comes.,neutral,0.1096,0.0159,0.8745,0.0937
+ICICIBANK_FY27_Q1,Q&A,11.111,0.0,"But from an earnings perspective, it is quite positive.",positive,0.8666,0.0138,0.1197,0.8528
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,The fourth one is on recoveries.,neutral,0.0298,0.0822,0.888,-0.0524
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,Was there any one-off recovery in this quarter from any accounts?,negative,0.0947,0.7539,0.1514,-0.6592
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"Anindya Banerjee: Most of you would all be aware that in one particular case, there was an NCLT judgment, where the company was taken over.",neutral,0.0272,0.1506,0.8223,-0.1234
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,So that recovery did come through this quarter.,positive,0.846,0.0263,0.1277,0.8197
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,This is an asset that had been previously sold to NARCL.,neutral,0.0241,0.0223,0.9535,0.0018
+ICICIBANK_FY27_Q1,Q&A,0.0,2.222,"And then there are some other things in the regular course, but from a credit cost perspective, the reported of 32 basis points, and as we always say, a more normalised level, adjusting for chunky recoveries would be around 50 bps, and that is where it stays.",neutral,0.0524,0.0281,0.9194,0.0243
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,The last question is on ECL.,neutral,0.0191,0.0744,0.9066,-0.0553
+ICICIBANK_FY27_Q1,Q&A,0.0,3.704,"If you could just talk about the impact on transition from next year, both on onetime basis on net worth and on the recurring credit cost, please?",neutral,0.0383,0.0263,0.9354,0.0119
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"Anindya Banerjee: On the net worth, we will not really have any impact.",neutral,0.0501,0.026,0.9239,0.0241
+ICICIBANK_FY27_Q1,Q&A,0.0,2.778,Our assessment based on whatever proforma estimates we have done based on the existing position of the balance sheet or the portfolio is that whatever impact is there will be well absorbed by our provisioning buffers.,positive,0.7729,0.0104,0.2167,0.7625
+ICICIBANK_FY27_Q1,Q&A,0.0,5.556,"Of course, it always depends on what is the situation of the portfolio at that point in time.",neutral,0.0249,0.0989,0.8762,-0.074
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"On an ongoing basis, the fact that we will be providing for Stage 2 will obviously, that is a provision that is currently not made by any bank.",neutral,0.0274,0.0444,0.9282,-0.017
+ICICIBANK_FY27_Q1,Q&A,-2.564,0.0,"So that will result in higher provisions, which will be partly offset by lower provisions on the Stage 3, where currently we follow this percentage-based approach and there it will be much more on a predicted loss kind of approach.",neutral,0.3922,0.0293,0.5784,0.3629
+ICICIBANK_FY27_Q1,Q&A,0.0,10.526,"Rikin Shah: Proforma estimate that you may want to call out, like is it 5 bps, 10 bps or meaningfully higher?",neutral,0.0564,0.0233,0.9203,0.0331
+ICICIBANK_FY27_Q1,Q&A,-4.348,4.348,"Anindya Banerjee: No, very difficult to make that estimate because we then actually have to run it based on the new ECL guidelines.",neutral,0.0522,0.0774,0.8703,-0.0252
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,We have some assessment of the transition impact.,neutral,0.0952,0.0152,0.8895,0.08
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"The ongoing impact is something that will come, but it will be a uniform impact across the sector adjusted for portfolio composition.",neutral,0.0998,0.0137,0.8865,0.0861
+ICICIBANK_FY27_Q1,Q&A,11.111,0.0,"Thanks, Anindya, and congrats on a very strong quarter.",positive,0.9307,0.0192,0.05,0.9115
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,Anindya Banerjee: Thank you very much.,positive,0.8095,0.0125,0.178,0.797
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,Next question is from the line of Chintan from Autonomous Research.,neutral,0.0325,0.0244,0.9431,0.0081
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,Thank you for taking my question.,neutral,0.1501,0.0169,0.833,0.1331
+ICICIBANK_FY27_Q1,Q&A,18.182,0.0,"We have seen some very strong loan growth, particularly business banking.",positive,0.9462,0.0139,0.0398,0.9323
+ICICIBANK_FY27_Q1,Q&A,3.846,0.0,"I'm just wondering, is this the right time to accelerate given we are going through the energy shock and El Niño is upon us.",neutral,0.0904,0.0631,0.8465,0.0273
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,We are coasting a little bit on the kind of macro tailwinds from last year.,negative,0.0694,0.8918,0.0388,-0.8224
+ICICIBANK_FY27_Q1,Q&A,8.333,4.167,But I'm just wondering how you think about the growth opportunity and the evolving environment over the next kind of year or two?,neutral,0.0392,0.0231,0.9376,0.0161
+ICICIBANK_FY27_Q1,Q&A,0.0,4.167,"Anindya Banerjee: We are monitoring this portfolio very closely and factoring in some of these West Asia, etcetera, into our customer selection and onboarding.",neutral,0.3994,0.0097,0.5909,0.3897
+ICICIBANK_FY27_Q1,Q&A,16.667,0.0,"But fundamentally, we feel quite comfortable with the portfolio and growing it.",positive,0.7285,0.0084,0.2632,0.7201
+ICICIBANK_FY27_Q1,Q&A,11.111,0.0,The NPL performance is also pretty good and stable.,positive,0.9217,0.014,0.0643,0.9077
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,And we will keep adjusting it as we go along.,neutral,0.1367,0.0124,0.8509,0.1243
+ICICIBANK_FY27_Q1,Q&A,12.5,0.0,"But it is a granular portfolio, reasonably secured portfolio, and we are quite comfortable growing it.",positive,0.5816,0.0117,0.4068,0.5699
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"Chintan: Are you leaning on these credit guarantee funds, like are you leaning on these government schemes to help you grow better or there is no need?",neutral,0.1495,0.0111,0.8393,0.1384
+ICICIBANK_FY27_Q1,Q&A,3.448,0.0,"Anindya Banerjee: When applications come under that, we are assessing and going ahead, I mean, it is a scheme that has been created for the benefit of the customers.",neutral,0.07,0.0139,0.9161,0.0561
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,We are quite open to it.,neutral,0.1922,0.0114,0.7964,0.1808
+ICICIBANK_FY27_Q1,Q&A,5.882,0.0,But we are also adding new customers and growing with existing customers in line with their business.,positive,0.88,0.0071,0.1129,0.8728
+ICICIBANK_FY27_Q1,Q&A,9.091,0.0,What would the average loan growth be on a year-on-year basis?,neutral,0.0393,0.0252,0.9355,0.0141
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,I'm just wondering if there's any lumpiness that will run off in this 19.6% number?,negative,0.0402,0.5185,0.4413,-0.4783
+ICICIBANK_FY27_Q1,Q&A,6.0,2.0,"Anindya Banerjee: Average loan growth on a year-on-year basis will be somewhat lower, but as I mentioned earlier, higher loan growth this quarter is reflective of the increase in loan growth in the system and both the banks and the system is off the base of Q1 of last year.",negative,0.3332,0.5974,0.0694,-0.2642
+ICICIBANK_FY27_Q1,Q&A,13.333,6.667,"So, there could be some base effect, but incremental momentum continues to be pretty strong.",positive,0.916,0.0237,0.0603,0.8923
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,And the final question is just on competitive dynamics.,neutral,0.0317,0.0593,0.9091,-0.0276
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,Have you seen any easing off of competitive dynamics from the PSU banks?,neutral,0.261,0.3327,0.4063,-0.0717
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,Or does it remain intense as ever?,neutral,0.0476,0.0738,0.8786,-0.0262
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,They've used up their LCR and LDR buffer substantially.,positive,0.4962,0.3658,0.138,0.1305
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,Just wondering if there's been any change in recent months?,neutral,0.0608,0.288,0.6511,-0.2272
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,Anindya Banerjee: The way we look at it is what is our existing market share and what is the franchise capable of delivering.,neutral,0.0963,0.0101,0.8935,0.0862
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,Our belief is that our franchise should deliver more.,positive,0.9139,0.0079,0.0782,0.906
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,And there is always some set of competition that you have to deal with.,neutral,0.0392,0.2623,0.6985,-0.2231
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"But I think there is enough business for us to do within our frameworks, and we keep calibrating based on sort of the interest rate environment and the competitive environment.",neutral,0.1245,0.0103,0.8651,0.1142
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"We will keep looking at that as we go along, but that is not sort of something that is holding us back currently.",neutral,0.0811,0.1752,0.7437,-0.094
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,Chintan: I appreciate looking at yourself and not at others.,neutral,0.0761,0.0353,0.8886,0.0408
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"But the asset pricing kind of gets impacted by those things, right?",neutral,0.0337,0.1197,0.8466,-0.086
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,That's why I was asking that question.,neutral,0.0598,0.063,0.8772,-0.0032
+ICICIBANK_FY27_Q1,Q&A,14.286,0.0,"So, are you seeing asset pricing improve?",positive,0.8978,0.026,0.0762,0.8718
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,Anindya Banerjee: It's a large market and there is enough for us to do.,neutral,0.2117,0.0115,0.7768,0.2002
+ICICIBANK_FY27_Q1,Q&A,2.564,0.0,"We are, for example, some of the rates that get quoted, we are not doing that kind of business, but there is enough other business where we are comfortable with risk-adjusted returns on a customer basis, which we do.",neutral,0.0787,0.0181,0.9032,0.0606
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,Next question is from the line of Abhishek Murarka from HSBC.,neutral,0.0272,0.044,0.9289,-0.0168
+ICICIBANK_FY27_Q1,Q&A,10.0,0.0,Abhishek Murarka: Good evening and congratulations for the strong quarter.,positive,0.9301,0.0236,0.0463,0.9065
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,I just wanted to go back to the fee income question.,neutral,0.0382,0.0987,0.8631,-0.0606
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,And you mentioned that it is largely disbursement linked and disbursements have gone up.,positive,0.7462,0.0499,0.2039,0.6964
+ICICIBANK_FY27_Q1,Q&A,4.0,0.0,"But if I just look at the overall growth of 23%, assuming card fees is also a chunk of your fee and card balances are lower.",neutral,0.1804,0.4043,0.4153,-0.224
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,Is the rest of it just disbursement linked?,neutral,0.0344,0.0448,0.9208,-0.0104
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,Or is there any other fee line item that has picked up significantly?,neutral,0.2457,0.0206,0.7337,0.2251
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,So that's my first question.,neutral,0.0516,0.043,0.9054,0.0086
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,I did not say that it is disbursement linked.,neutral,0.0369,0.0264,0.9367,0.0106
+ICICIBANK_FY27_Q1,Q&A,7.692,0.0,I just said that overall business volumes and business growth has gone up.,positive,0.9607,0.02,0.0193,0.9407
+ICICIBANK_FY27_Q1,Q&A,7.143,0.0,"So that will partly reflect in it, particularly the increase, for example, on the corporate side, continued growth on the business banking side and the pickup in retail.",positive,0.8955,0.0164,0.0881,0.8791
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"Our fee income has a range of components, cards, as you mentioned, the loan processing fees, transaction banking and trade, forex and derivatives.",neutral,0.0278,0.0214,0.9507,0.0064
+ICICIBANK_FY27_Q1,Q&A,7.143,0.0,"There is all those elements, the deposit-linked fees, all those have seen a growth.",positive,0.7153,0.017,0.2678,0.6983
+ICICIBANK_FY27_Q1,Q&A,4.878,4.878,"And at different times, there may be more opportunity in one segment than the other, which we have to keep making sure that we are there across the opportunity spectrum within our kind of risk framework, which is what we do.",neutral,0.1015,0.0135,0.8851,0.088
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"And also, as I said, there is some base effect last year because last year, the Q1 was indeed not a good quarter from a fee perspective.",negative,0.0978,0.6713,0.231,-0.5735
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"Anindya Banerjee: If you look at it sequentially, the increase in the fee line June quarter over March quarter is about Rs.",neutral,0.1383,0.0463,0.8154,0.092
+ICICIBANK_FY27_Q1,Q&A,5.882,0.0,"Because sequential seasonality would be there, but I'm just trying to wonder in these 5 or 6 buckets that you have highlighted, which are the ones where you see significant opportunity or pickup right now?",neutral,0.0408,0.1168,0.8424,-0.076
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,Are there any 1 or 2 buckets which are contributing a lot right now just because of the market?,neutral,0.1051,0.0366,0.8583,0.0686
+ICICIBANK_FY27_Q1,Q&A,12.5,0.0,Anindya Banerjee: Opportunity is there across the board.,neutral,0.3806,0.012,0.6074,0.3686
+ICICIBANK_FY27_Q1,Q&A,2.564,0.0,"As you said, maybe cards is one area where fee growth is less than what we would want it to be, although at a PBT level, the business has done very well because of the reduction in credit costs.",positive,0.9392,0.0206,0.0402,0.9187
+ICICIBANK_FY27_Q1,Q&A,14.286,0.0,But there is opportunity across the board.,neutral,0.4869,0.011,0.5021,0.476
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,And I wanted to check on cards and PL.,neutral,0.0495,0.0477,0.9028,0.0018
+ICICIBANK_FY27_Q1,Q&A,8.696,0.0,"How we've been saying that overall, we are comfortable with the environment, but growth has not picked up a whole lot, right?",neutral,0.3829,0.0433,0.5737,0.3396
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"So, in cards, you were also trying to sort of clean up the portfolio a bit, if I remember correctly.",neutral,0.0934,0.088,0.8186,0.0055
+ICICIBANK_FY27_Q1,Q&A,4.348,0.0,"So, can you give an update on how you see the growth in these 2 businesses, let's say, from a next 12-15 months perspective?",neutral,0.0858,0.0106,0.9036,0.0752
+ICICIBANK_FY27_Q1,Q&A,7.143,0.0,"Anindya Banerjee: PL has picked up quite a bit actually, 12% year-on-year and 4% sequential growth.",positive,0.9487,0.0158,0.0355,0.933
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,I think it's after a long time that we are seeing those kinds of numbers.,neutral,0.1361,0.0296,0.8344,0.1065
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"Cards, the revolver rates are lower.",neutral,0.2185,0.0862,0.6953,0.1323
+ICICIBANK_FY27_Q1,Q&A,14.286,0.0,So that is impacting the book growth.,negative,0.0104,0.9464,0.0432,-0.936
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,But we'll see how to optimize that as we go along.,neutral,0.1559,0.0098,0.8343,0.1461
+ICICIBANK_FY27_Q1,Q&A,8.333,0.0,"Abhishek Murarka: PL, the growth is sustainable, 4% Q-o-Q kind of run rate?",positive,0.5134,0.0117,0.4749,0.5017
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,Anindya Banerjee: I don't want to really give an outlook per se.,neutral,0.042,0.0597,0.8983,-0.0178
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"We had gone down to a declining portfolio from that, we are at 4% sequential growth.",negative,0.1081,0.7084,0.1835,-0.6004
+ICICIBANK_FY27_Q1,Q&A,5.556,0.0,"I don't see anything today that will reduce growth, but we will take it as it comes.",negative,0.1136,0.4791,0.4072,-0.3655
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"And just finally, on ECLGS, how is the offtake?",neutral,0.0421,0.0525,0.9054,-0.0105
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,How much disbursements have you done?,neutral,0.0533,0.0453,0.9014,0.0079
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,Can you just give some sort of an update on what kind of uptake you're seeing on that product?,neutral,0.0864,0.0156,0.898,0.0708
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"Anindya Banerjee: No, I think I answered that.",neutral,0.0896,0.0439,0.8665,0.0457
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"We are getting some inquiries, and we are doing some of that.",neutral,0.1296,0.03,0.8404,0.0996
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,It's part of the increase in the business banking book.,neutral,0.1196,0.0162,0.8641,0.1034
+ICICIBANK_FY27_Q1,Q&A,4.348,0.0,"So that is something that has been done for the benefit of the customer and wherever it is appropriate, we are doing it.",neutral,0.1036,0.0126,0.8838,0.091
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,Thank you and all the best.,positive,0.5326,0.0145,0.4529,0.5181
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,Next question is from the line of M.B.,neutral,0.0291,0.0382,0.9326,-0.0091
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"Mahesh: Anindya, just a couple of questions.",neutral,0.0416,0.0329,0.9255,0.0087
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,First is on this corporate loans.,neutral,0.0374,0.0207,0.9419,0.0167
+ICICIBANK_FY27_Q1,Q&A,4.762,0.0,This recovery in growth that we are seeing in your bank and also in some of the other banks as well.,positive,0.9305,0.0125,0.057,0.9179
+ICICIBANK_FY27_Q1,Q&A,2.381,2.381,If you could just kind of give us some colour as to how much of it is a demand-led growth that one is seeing because of capex versus probably a credit substitution or a short-term working capital demand that has come through?,neutral,0.0713,0.0245,0.9042,0.0468
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"Anindya Banerjee: See, the corporates were always doing what they were doing.",neutral,0.0401,0.1012,0.8587,-0.0611
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,They are doing capex to the extent that they were doing capex.,neutral,0.0312,0.036,0.9328,-0.0049
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"But certainly, bond markets this quarter have not favoured the corporate sector.",negative,0.2493,0.6803,0.0704,-0.431
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"If you see, we have a reasonable increase in our NBFC portfolio as well.",positive,0.9432,0.0117,0.0451,0.9316
+ICICIBANK_FY27_Q1,Q&A,2.083,4.167,"So, part of it is a shift from bond markets, part of it is working capital utilization, part of it may be corporates taking on some borrowings and just maintaining some liquidity buffers as they also want to be sort of have greater resilience in this uncertain environment.",neutral,0.1678,0.0292,0.8029,0.1386
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"And to the extent that they are investing or were investing, that also continues, maybe the source of financing has shifted a little.",neutral,0.2228,0.0876,0.6896,0.1352
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"Mahesh: But you don't see any meaningful increase in, let's say, loan proposals relating to fresh capex over what you've seen earlier?",positive,0.8907,0.0347,0.0746,0.856
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,Anindya Banerjee: I'm hesitant to make a comment which can get extrapolated at a system level.,neutral,0.0339,0.0586,0.9076,-0.0247
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,We are dealing with our customer base and catering to their needs.,neutral,0.2212,0.0085,0.7703,0.2126
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"The customers are doing a range of things, and they were doing and are doing capex and new investments as well.",neutral,0.0501,0.0221,0.9278,0.028
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"But obviously, in addition to that, some shift in funding mix is also there.",neutral,0.2932,0.0458,0.661,0.2474
+ICICIBANK_FY27_Q1,Q&A,7.692,0.0,"And this quarter, in particular, we saw a healthy pipeline at reasonable rates.",positive,0.9481,0.0175,0.0344,0.9306
+ICICIBANK_FY27_Q1,Q&A,11.111,0.0,So that is what has led to this growth.,neutral,0.1333,0.0144,0.8523,0.1189
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"Second question, this pertains to retail side.",neutral,0.0328,0.0293,0.9379,0.0035
+ICICIBANK_FY27_Q1,Q&A,6.667,0.0,I know you've done well on loan growth on that part of the market.,positive,0.9169,0.0099,0.0732,0.907
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"If you can just kind of comment on this entire IT corridor, both on the asset side as well as on the liability side.",neutral,0.0523,0.0147,0.933,0.0376
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,How is the demand for retail assets?,neutral,0.0445,0.038,0.9175,0.0065
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,And have you seen any change on the liability side?,neutral,0.0772,0.1263,0.7965,-0.0492
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"Anindya Banerjee: No, we have not seen any change actually.",neutral,0.1158,0.052,0.8321,0.0638
+ICICIBANK_FY27_Q1,Q&A,8.333,0.0,"In terms of inflows into the savings, etc., they are quite stable.",positive,0.6696,0.0158,0.3146,0.6538
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,We've not seen any change.,neutral,0.1388,0.2325,0.6288,-0.0937
+ICICIBANK_FY27_Q1,Q&A,7.143,0.0,"And as you can see, the performance of the retail portfolio has only improved.",positive,0.8819,0.0836,0.0345,0.7982
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"In fact, additions have come off and in particular, if you look at it on a year-on-year basis, unsecured additions have come off.",neutral,0.2242,0.0819,0.6939,0.1422
+ICICIBANK_FY27_Q1,Q&A,11.111,0.0,I think things are quite stable from that perspective.,positive,0.5648,0.0245,0.4107,0.5404
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"Ladies and gentlemen, we'll take that as the last question for today.",neutral,0.0292,0.0461,0.9247,-0.0168
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,I would now like to hand the conference back to management for closing comments.,neutral,0.034,0.0198,0.9461,0.0142
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"Anindya Banerjee: Thank you very much for making time for the call, and we'll take any other questions that you have as we interact going forward.",neutral,0.1442,0.012,0.8437,0.1322
+ICICIBANK_FY27_Q1,Q&A,0.0,0.0,"On behalf of ICICI Bank, that concludes this conference.",neutral,0.0333,0.0158,0.951,0.0175
+ICICIBANK_FY27_Q1,Q&A,0.0,7.692,"Thank you all for joining us, and you may now disconnect your lines.",neutral,0.0409,0.0965,0.8626,-0.0556

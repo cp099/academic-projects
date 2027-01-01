@@ -1,0 +1,31 @@
+quarter,section,theme,total_words,mentions,mentions_per_1k
+ICICIBANK_FY26_Q3,Prepared,NIM & Margins,2548,3,1.18
+ICICIBANK_FY26_Q3,Prepared,Deposits & Liquidity,2548,7,2.75
+ICICIBANK_FY26_Q3,Prepared,Loan Growth & Credit,2548,37,14.52
+ICICIBANK_FY26_Q3,Prepared,Asset Quality & Credit Cost,2548,36,14.13
+ICICIBANK_FY26_Q3,Prepared,"OpEx, Digital & Capital",2548,8,3.14
+ICICIBANK_FY26_Q3,Q&A,NIM & Margins,4146,17,4.1
+ICICIBANK_FY26_Q3,Q&A,Deposits & Liquidity,4146,15,3.62
+ICICIBANK_FY26_Q3,Q&A,Loan Growth & Credit,4146,36,8.68
+ICICIBANK_FY26_Q3,Q&A,Asset Quality & Credit Cost,4146,6,1.45
+ICICIBANK_FY26_Q3,Q&A,"OpEx, Digital & Capital",4146,6,1.45
+ICICIBANK_FY26_Q4,Prepared,NIM & Margins,2293,7,3.05
+ICICIBANK_FY26_Q4,Prepared,Deposits & Liquidity,2293,5,2.18
+ICICIBANK_FY26_Q4,Prepared,Loan Growth & Credit,2293,34,14.83
+ICICIBANK_FY26_Q4,Prepared,Asset Quality & Credit Cost,2293,31,13.52
+ICICIBANK_FY26_Q4,Prepared,"OpEx, Digital & Capital",2293,9,3.92
+ICICIBANK_FY26_Q4,Q&A,NIM & Margins,4279,14,3.27
+ICICIBANK_FY26_Q4,Q&A,Deposits & Liquidity,4279,27,6.31
+ICICIBANK_FY26_Q4,Q&A,Loan Growth & Credit,4279,32,7.48
+ICICIBANK_FY26_Q4,Q&A,Asset Quality & Credit Cost,4279,26,6.08
+ICICIBANK_FY26_Q4,Q&A,"OpEx, Digital & Capital",4279,9,2.1
+ICICIBANK_FY27_Q1,Prepared,NIM & Margins,2194,4,1.82
+ICICIBANK_FY27_Q1,Prepared,Deposits & Liquidity,2194,5,2.28
+ICICIBANK_FY27_Q1,Prepared,Loan Growth & Credit,2194,35,15.95
+ICICIBANK_FY27_Q1,Prepared,Asset Quality & Credit Cost,2194,30,13.67
+ICICIBANK_FY27_Q1,Prepared,"OpEx, Digital & Capital",2194,8,3.65
+ICICIBANK_FY27_Q1,Q&A,NIM & Margins,3564,13,3.65
+ICICIBANK_FY27_Q1,Q&A,Deposits & Liquidity,3564,11,3.09
+ICICIBANK_FY27_Q1,Q&A,Loan Growth & Credit,3564,30,8.42
+ICICIBANK_FY27_Q1,Q&A,Asset Quality & Credit Cost,3564,15,4.21
+ICICIBANK_FY27_Q1,Q&A,"OpEx, Digital & Capital",3564,2,0.56
