@@ -21,15 +21,14 @@
 | 8 | Portfolio Construction & Optimisation | `portfolio-construction-optimisation/` | `Pure Quant (No PDF)` | Completed | Python (`pandas`, `numpy`, `scipy`, `matplotlib`, `pytest`) + Markdown | MPT covariance math, SLSQP optimisation (Min-Var, Max-Sharpe, Risk-Parity), OOS validation, `pytest` 7/7 | Ready to Post | Not Updated |
 | 9 | Portfolio Rebalancer | `portfolio-rebalancer/` | `Pure Quant (No PDF)` | Completed | Python (`pandas`, `numpy`, `matplotlib`, `pytest`) + Markdown | Drift math, whole-share/cash-flow-only rebalancing, DP/tax flags, policy backtester, `pytest` 8/8 | Ready to Post | Not Updated |
 | 10 | Earnings Call Analyser (ICICI Bank Ltd) | `earnings-call-analyser/` | `Report Required` | Completed | Python (`pypdf`, `pandas`, `matplotlib`, `pytest`, `torch`, `transformers` — `FinBERT` + LM) + Apple Pages PDF | Transcript parsing, dual-engine NLP (`FinBERT` + Loughran–McDonald), hedging & banking KPI tracking, error audit, `pytest` 9/9 | Ready to Post | Not Updated |
-| 11 | Fraud Detection Model | *TBD* | `Pure Quant (No PDF)` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
-| 12 | Financial Model Audit | *TBD* | `Report Required` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
-| 13 | Monte Carlo Portfolio Risk | *TBD* | `Pure Quant (No PDF)` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
-| 14 | LBO Model | *TBD* | `Report Required` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
-| 15 | Market Regime Clustering | *TBD* | `Pure Quant (No PDF)` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
-| 16 | Pairs Trading Statistical Arbitrage | *TBD* | `Pure Quant (No PDF)` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
-| 17 | Merger Model | *TBD* | `Report Required` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
-| 18 | Event-Driven Backtester | *TBD* | `Pure Quant (No PDF)` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
-| 19 | Implied Volatility Surface Builder | *TBD* | `Pure Quant (No PDF)` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
+| 11 | Financial Model Audit | *TBD* | `Report Required` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
+| 12 | Monte Carlo Portfolio Risk | *TBD* | `Pure Quant (No PDF)` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
+| 13 | LBO Model | *TBD* | `Report Required` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
+| 14 | Market Regime Clustering | *TBD* | `Pure Quant (No PDF)` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
+| 15 | Pairs Trading Statistical Arbitrage | *TBD* | `Pure Quant (No PDF)` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
+| 16 | Merger Model | *TBD* | `Report Required` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
+| 17 | Event-Driven Backtester | *TBD* | `Pure Quant (No PDF)` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
+| 18 | Implied Volatility Surface Builder | *TBD* | `Pure Quant (No PDF)` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
 
 ## Cumulative Skill Profile
 
