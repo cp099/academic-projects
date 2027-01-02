@@ -21,7 +21,6 @@
 | 8 | Portfolio Construction & Optimisation | `portfolio-construction-optimisation/` | `Pure Quant (No PDF)` | Completed | Python (`pandas`, `numpy`, `scipy`, `matplotlib`, `pytest`) + Markdown | MPT covariance math, SLSQP optimisation (Min-Var, Max-Sharpe, Risk-Parity), OOS validation, `pytest` 7/7 | Ready to Post | Not Updated |
 | 9 | Portfolio Rebalancer | `portfolio-rebalancer/` | `Pure Quant (No PDF)` | Completed | Python (`pandas`, `numpy`, `matplotlib`, `pytest`) + Markdown | Drift math, whole-share/cash-flow-only rebalancing, DP/tax flags, policy backtester, `pytest` 8/8 | Ready to Post | Not Updated |
 | 10 | Earnings Call Analyser (ICICI Bank Ltd) | `earnings-call-analyser/` | `Report Required` | Completed | Python (`pypdf`, `pandas`, `matplotlib`, `pytest`, `torch`, `transformers` — `FinBERT` + LM) + Apple Pages PDF | Transcript parsing, dual-engine NLP (`FinBERT` + Loughran–McDonald), hedging & banking KPI tracking, error audit, `pytest` 9/9 | Ready to Post | Not Updated |
-| 11 | Credit Risk Model | *TBD* | `Pure Quant (No PDF)` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
 | 12 | Fraud Detection Model | *TBD* | `Pure Quant (No PDF)` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
 | 13 | Financial Model Audit | *TBD* | `Report Required` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
 | 14 | Monte Carlo Portfolio Risk | *TBD* | `Pure Quant (No PDF)` | Planned | *TBD* | *TBD* | Not Ready | Not Updated |
