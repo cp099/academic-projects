@@ -38,6 +38,7 @@ academic-projects/
 | 8 | [Portfolio Construction & Optimisation (India)](./portfolio-construction-optimisation/) | Python (`pandas`, `numpy`, `scipy`, `matplotlib`, `pytest`) | Completed |
 | 9 | [Portfolio Rebalancer (Indian Multi-Asset Retail)](./portfolio-rebalancer/) | Python (`pandas`, `numpy`, `matplotlib`, `pytest`) | Completed |
 | 10 | [Earnings Call Analyser — ICICI Bank Ltd](./earnings-call-analyser/) | Python (`FinBERT`, `torch`, `transformers`, `pypdf`, `pytest`) · PDF | Completed |
+| 11 | [Financial Model Audit — Coal India Ltd](./financial-model-audit/) | Excel (`.xlsx`) · Python (`openpyxl`, `pandas`, `numpy`, `matplotlib`, `pytest`) · PDF | Completed |
 
 > See [PROJECT_TRACKER.md](./PROJECT_TRACKER.md) for detailed scope, skills learned, and audit verdicts.
 
